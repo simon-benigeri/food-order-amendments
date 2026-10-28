@@ -1,0 +1,74 @@
+{
+  "_description": "Item similarity mapping for difficulty analysis. For zero anaphora / ellipsis cases, the distance between the replacement item and the target item in the order determines how obvious the substitution is. Distance levels: 0 = same item (size change only), 1 = same subcategory, 2 = different subcategory (same category). Cross-category substitution is impossible (enforced by constraint C1).",
+
+  "categories": {
+    "main": {
+      "subcategories": {
+        "nuggets": ["chicken nuggets"],
+        "sandwich": ["Big Mac", "McChicken", "Filet-O-Fish"],
+        "cheeseburger": [
+          "cheeseburger",
+          "double cheeseburger",
+          "quarter pounder with cheese",
+          "double quarter pounder with cheese",
+          "double quarter pounder with cheese and bacon"
+        ]
+      }
+    },
+    "side": {
+      "_note": "Each side is its own subcategory — no two sides are closely related.",
+      "subcategories": {
+        "fries": ["fries"],
+        "salad": ["salad"],
+        "apple_slices": ["apple slices"]
+      }
+    },
+    "drink": {
+      "subcategories": {
+        "water": ["water"],
+        "soft_drink": ["Coca-Cola", "Dr. Pepper", "Lemonade", "Sweet Tea", "Sprite"]
+      }
+    },
+    "dessert": {
+      "_note": "All desserts are considered close to each other — single subcategory.",
+      "subcategories": {
+        "dessert": [
+          "McFlurry with OREO Cookies",
+          "McFlurry with M&M's Candies",
+          "Vanilla Cone",
+          "Vanilla Shake",
+          "Chocolate Shake",
+          "Strawberry Shake"
+        ]
+      }
+    }
+  },
+
+  "distance_levels": {
+    "0": {
+      "label": "same_item",
+      "description": "Same item, different size only (e.g., 6-piece nuggets → 20-piece nuggets). Trivially obvious substitution.",
+      "expected_difficulty": "easy"
+    },
+    "1": {
+      "label": "same_subcategory",
+      "description": "Different item in same subcategory (e.g., Chocolate Shake → Vanilla Shake, Coca-Cola → Sprite, cheeseburger → double cheeseburger). Substitution type is obvious from shared properties.",
+      "expected_difficulty": "moderate"
+    },
+    "2": {
+      "label": "different_subcategory",
+      "description": "Different subcategory within the same menu category (e.g., chicken nuggets → Big Mac, water → Sprite). The category match is the only cue; requires category-level reasoning.",
+      "expected_difficulty": "hard"
+    }
+  },
+
+  "_examples": {
+    "distance_0": "Order: 6-piece chicken nuggets. 'No wait. 20-piece nuggets.' → same item, size change. Obvious.",
+    "distance_1_cheeseburger": "Order: cheeseburger. 'No wait. A double cheeseburger.' → both cheeseburgers. Fairly obvious.",
+    "distance_1_soft_drink": "Order: Coca-Cola. 'No wait. A Sprite.' → both soft drinks. Fairly obvious.",
+    "distance_1_dessert": "Order: Chocolate Shake. 'No wait. A McFlurry.' → both desserts (single subcategory). Fairly obvious.",
+    "distance_2_main": "Order: chicken nuggets. 'No wait. A Big Mac.' → nuggets→sandwich. Same main category but different subcategory. Hard.",
+    "distance_2_drink": "Order: water. 'No wait. A Coca-Cola.' → water→soft drink. Same drink category but different subcategory. Moderate-hard.",
+    "distance_2_side": "Order: fries. 'No wait. A salad.' → each side is its own subcategory, so always distance 2."
+  }
+}

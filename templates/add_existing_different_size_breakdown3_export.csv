@@ -1,0 +1,90 @@
+index,amendment_type,amendment_offer,amendment_offer_breakdown,amendment_type_value,recency_heuristic,target_item,target_field,target_field_value,new_item,new_item_size,template,unique,filter_ambiguous_alts
+0,add_existing_different_size,explicit,explicitly_mentioned,explicit,0,explicit,N/A,N/A,N/A,explicit,"I'm changing my order. I want to add another {name}, but make that {size}.",1,0
+1,add_existing_different_size,explicit,explicitly_mentioned,explicit,0,explicit,N/A,N/A,N/A,explicit,I'd like to change my order. I want to add another {name}. Make that {size} though.,1,0
+2,add_existing_different_size,explicit,explicitly_mentioned,explicit,0,explicit,N/A,N/A,N/A,explicit,I'm changing my order. I'd like to add {item_with_article}.,1,0
+3,add_existing_different_size,explicit,explicitly_mentioned,explicit,0,explicit,N/A,N/A,N/A,explicit,Can I change my order? I want to add {item_with_article}.,1,0
+4,add_existing_different_size,explicit,explicitly_mentioned,implicit,0,explicit,N/A,N/A,N/A,explicit,I'm changing my order. I want one more {name}. Make that {size}.,1,0
+5,add_existing_different_size,explicit,explicitly_mentioned,explicit,0,explicit,N/A,N/A,N/A,explicit,I'd like to change my order. Give me one more {name}. Make that {size}.,1,0
+6,add_existing_different_size,explicit,explicitly_mentioned,implicit,0,explicit,N/A,N/A,N/A,explicit,I'm changing my order. I'll have one more {name}. {size} please.,1,0
+7,add_existing_different_size,implicit,not_mentioned,explicit,0,explicit,N/A,N/A,N/A,explicit,I want to add another {name}. Make that {size} though.,1,0
+8,add_existing_different_size,implicit,not_mentioned,explicit,0,explicit,N/A,N/A,N/A,explicit,I'd like to add an extra {name}. {size} please.,1,0
+9,add_existing_different_size,implicit,not_mentioned,explicit,0,explicit,N/A,N/A,N/A,explicit,I'd like to add {item_with_article} to my order.,1,0
+10,add_existing_different_size,implicit,not_mentioned,explicit,0,explicit,N/A,N/A,N/A,explicit,I want to add {item_with_article}.,1,0
+11,add_existing_different_size,implicit,requires_inference,implicit,0,explicit,N/A,N/A,N/A,explicit,I want one more {name}. Make that {size}.,1,0
+12,add_existing_different_size,implicit,requires_inference,implicit,0,explicit,N/A,N/A,N/A,explicit,I'd like one more {name}. Make that {size}.,1,0
+13,add_existing_different_size,implicit,not_mentioned,explicit,0,explicit,N/A,N/A,N/A,explicit,Give me one more {name}. Make that {size}.,1,0
+14,add_existing_different_size,implicit,requires_inference,implicit,0,explicit,N/A,N/A,N/A,explicit,I'll have one more {name}. {size} please.,1,0
+15,add_existing_different_size,explicit,explicitly_mentioned,implicit,0,explicit,N/A,N/A,N/A,explicit,"I'm changing my order. Let me have another {name}, but make that {size}.",1,0
+16,add_existing_different_size,explicit,explicitly_mentioned,explicit,0,explicit,N/A,N/A,N/A,explicit,I'd like to change my order. Give me one more {name}. {size}.,1,0
+17,add_existing_different_size,explicit,explicitly_mentioned,explicit,0,explicit,N/A,N/A,N/A,explicit,I'm changing my order. Also give me {item_with_article}.,1,0
+18,add_existing_different_size,explicit,explicitly_mentioned,implicit,0,explicit,N/A,N/A,N/A,explicit,Can I change my order? Let me also have {item_with_article}.,1,0
+19,add_existing_different_size,explicit,explicitly_mentioned,implicit,0,explicit,N/A,N/A,N/A,explicit,I'd like to change my order. I'll have one more {name}. {size} please.,1,0
+20,add_existing_different_size,explicit,explicitly_mentioned,implicit,0,explicit,N/A,N/A,N/A,explicit,I'm changing my order. One more {name}. But make that {size}.,1,0
+21,add_existing_different_size,explicit,explicitly_mentioned,explicit,0,explicit,N/A,N/A,N/A,explicit,Can I change my order? Give me one more {name}. Make that {size}.,1,0
+22,add_existing_different_size,implicit,requires_inference,implicit,0,explicit,N/A,N/A,N/A,explicit,"Let me have another {name}, but make that {size}.",1,0
+23,add_existing_different_size,implicit,not_mentioned,explicit,0,explicit,N/A,N/A,N/A,explicit,Give me one more {name}. {size}.,1,0
+24,add_existing_different_size,implicit,not_mentioned,explicit,0,explicit,N/A,N/A,N/A,explicit,Give me one more {name}. A {size} one.,1,0
+25,add_existing_different_size,implicit,not_mentioned,explicit,0,explicit,N/A,N/A,N/A,explicit,Also give me {item_with_article}.,1,0
+26,add_existing_different_size,implicit,requires_inference,implicit,0,explicit,N/A,N/A,N/A,explicit,Let me also have {item_with_article}.,1,0
+27,add_existing_different_size,implicit,requires_inference,implicit,0,explicit,N/A,N/A,N/A,explicit,Wait there's more. I want {item_with_article}.,1,0
+28,add_existing_different_size,implicit,requires_inference,implicit,0,explicit,N/A,N/A,N/A,explicit,One more {name}. But make that {size}.,1,0
+29,add_existing_different_size,implicit,requires_inference,implicit,0,explicit,N/A,N/A,N/A,explicit,Let me have one more {name}. Make that {size}.,1,0
+30,add_existing_different_size,explicit,explicitly_mentioned,explicit,0,implicit__indirect,N/A,N/A,N/A,explicit,"I'm changing my order. I want to add another of {indirect_item_with_article}, but make that {size}.",1,0
+31,add_existing_different_size,explicit,explicitly_mentioned,explicit,0,implicit__indirect,N/A,N/A,N/A,explicit,I'd like to change my order. I want to add a {size} {indirect_item_reference}.,1,1
+32,add_existing_different_size,explicit,explicitly_mentioned,explicit,0,implicit__indirect,N/A,N/A,N/A,explicit,Can I change my order? I'd like to add an extra of {indirect_item_with_article}. {size} please.,1,0
+33,add_existing_different_size,explicit,explicitly_mentioned,implicit,0,implicit__indirect,N/A,N/A,N/A,explicit,I'm changing my order. I want one more of {indirect_item_with_article}. Make that {size}.,1,0
+34,add_existing_different_size,explicit,explicitly_mentioned,explicit,0,implicit__indirect,N/A,N/A,N/A,explicit,I'd like to change my order. Give me one more of {indirect_item_with_article}. Make that {size}.,1,0
+35,add_existing_different_size,explicit,explicitly_mentioned,implicit,0,implicit__indirect,N/A,N/A,N/A,explicit,I'm changing my order. I'll have one more of {indirect_item_with_article}. {size} please.,1,0
+36,add_existing_different_size,implicit,not_mentioned,explicit,0,implicit__indirect,N/A,N/A,N/A,explicit,I want to add another of {indirect_item_with_article}. Make that {size} though.,1,0
+37,add_existing_different_size,implicit,not_mentioned,explicit,0,implicit__indirect,N/A,N/A,N/A,explicit,I'd like to add an extra of {indirect_item_with_article}. {size} please.,1,0
+38,add_existing_different_size,implicit,not_mentioned,explicit,0,implicit__indirect,N/A,N/A,N/A,explicit,I want to add a {size} {indirect_item_reference} to my order.,1,1
+39,add_existing_different_size,implicit,not_mentioned,explicit,0,implicit__indirect,N/A,N/A,N/A,explicit,I'd like to add a {size} {indirect_item_reference}.,1,1
+40,add_existing_different_size,implicit,requires_inference,implicit,0,implicit__indirect,N/A,N/A,N/A,explicit,I want one more of {indirect_item_with_article}. Make that {size}.,1,0
+41,add_existing_different_size,implicit,requires_inference,implicit,0,implicit__indirect,N/A,N/A,N/A,explicit,I'd like one more of {indirect_item_with_article}. Make that {size}.,1,0
+42,add_existing_different_size,implicit,not_mentioned,explicit,0,implicit__indirect,N/A,N/A,N/A,explicit,Give me one more of {indirect_item_with_article}. Make that {size}.,1,0
+43,add_existing_different_size,implicit,requires_inference,implicit,0,implicit__indirect,N/A,N/A,N/A,explicit,I'll have one more of {indirect_item_with_article}. {size} please.,1,0
+44,add_existing_different_size,explicit,explicitly_mentioned,implicit,0,implicit__indirect,N/A,N/A,N/A,explicit,"I'm changing my order. Let me have another of {indirect_item_with_article}, but make that {size}.",1,0
+45,add_existing_different_size,explicit,explicitly_mentioned,explicit,0,implicit__indirect,N/A,N/A,N/A,explicit,I'd like to change my order. Give me one more of {indirect_item_with_article}. {size}.,1,0
+46,add_existing_different_size,explicit,explicitly_mentioned,explicit,0,implicit__indirect,N/A,N/A,N/A,explicit,I'm changing my order. Also give me a {size} {indirect_item_reference}.,1,1
+47,add_existing_different_size,explicit,explicitly_mentioned,implicit,0,implicit__indirect,N/A,N/A,N/A,explicit,Can I change my order? Let me also have a {size} {indirect_item_reference}.,1,1
+48,add_existing_different_size,explicit,explicitly_mentioned,implicit,0,implicit__indirect,N/A,N/A,N/A,explicit,I'd like to change my order. I'll have one more of {indirect_item_with_article}. {size} please.,1,0
+49,add_existing_different_size,explicit,explicitly_mentioned,implicit,0,implicit__indirect,N/A,N/A,N/A,explicit,I'm changing my order. One more of {indirect_item_with_article}. But make that {size}.,1,0
+50,add_existing_different_size,explicit,explicitly_mentioned,explicit,0,implicit__indirect,N/A,N/A,N/A,explicit,Can I change my order? Give me one more of {indirect_item_with_article}. Make that {size}.,1,0
+51,add_existing_different_size,implicit,requires_inference,implicit,0,implicit__indirect,N/A,N/A,N/A,explicit,"Let me have another of {indirect_item_with_article}, but make that {size}.",1,0
+52,add_existing_different_size,implicit,not_mentioned,explicit,0,implicit__indirect,N/A,N/A,N/A,explicit,Give me one more of {indirect_item_with_article}. {size}.,1,0
+53,add_existing_different_size,implicit,not_mentioned,explicit,0,implicit__indirect,N/A,N/A,N/A,explicit,Give me one more of {indirect_item_with_article}. A {size} one.,1,0
+54,add_existing_different_size,implicit,not_mentioned,explicit,0,implicit__indirect,N/A,N/A,N/A,explicit,Also give me a {size} {indirect_item_reference}.,1,1
+55,add_existing_different_size,implicit,requires_inference,implicit,0,implicit__indirect,N/A,N/A,N/A,explicit,Let me also have a {size} {indirect_item_reference}.,1,1
+56,add_existing_different_size,implicit,requires_inference,implicit,0,implicit__indirect,N/A,N/A,N/A,explicit,Wait there's more. One more of {indirect_item_with_article}. Make that {size}.,1,0
+57,add_existing_different_size,implicit,requires_inference,implicit,0,implicit__indirect,N/A,N/A,N/A,explicit,One more of {indirect_item_with_article}. But make that {size}.,1,0
+58,add_existing_different_size,implicit,requires_inference,implicit,0,implicit__indirect,N/A,N/A,N/A,explicit,Let me have one more of {indirect_item_with_article}. Make that {size}.,1,0
+59,add_existing_different_size,implicit,requires_inference,implicit,1,implicit__that,N/A,N/A,N/A,explicit,I'll have another one of {that_those}. Make that {size}.,1,0
+60,add_existing_different_size,implicit,requires_inference,implicit,1,implicit__that,N/A,N/A,N/A,explicit,"Give me another order of {that_those}, but {size}.",1,0
+61,add_existing_different_size,implicit,requires_inference,implicit,1,implicit__that,N/A,N/A,N/A,explicit,Can I get another of {that_those}? {size} please.,1,0
+62,add_existing_different_size,explicit,explicitly_mentioned,implicit,1,implicit__that,N/A,N/A,N/A,explicit,"I'm changing my order. Another one of {that_those}, but make that {size}.",1,0
+63,add_existing_different_size,implicit,not_mentioned,implicit,1,implicit__that,N/A,N/A,N/A,explicit,Also another one of {that_those}. {size} please.,1,0
+64,add_existing_different_size,implicit,requires_inference,implicit,1,implicit__that,N/A,N/A,N/A,explicit,"Actually, another order of {that_those}. But {size} this time.",1,0
+65,add_existing_different_size,implicit,requires_inference,implicit,1,implicit__that,N/A,N/A,N/A,explicit,You know what? One more order of {that_those}. {size} though.,1,0
+66,add_existing_different_size,implicit,requires_inference,implicit,1,implicit__that,N/A,N/A,N/A,explicit,Hold on. Give me another order of {that_those}. Make it {size}.,1,0
+67,add_existing_different_size,implicit,requires_inference,implicit,1,implicit__that,N/A,N/A,N/A,explicit,"Wait. I want another order of {that_those}, but {size}.",1,0
+68,add_existing_different_size,implicit,not_mentioned,implicit,1,implicit__that,N/A,N/A,N/A,explicit,"Oh, one more order of {that_those}. {size} please.",1,0
+69,add_existing_different_size,implicit,requires_inference,implicit,0,explicit,N/A,N/A,N/A,implicit__up,"Wait. I want another {name}, but one size bigger.",1,0
+70,add_existing_different_size,implicit,not_mentioned,explicit,0,explicit,N/A,N/A,N/A,implicit__up,"Actually, give me another {name}. But a bigger size.",1,0
+71,add_existing_different_size,implicit,requires_inference,implicit,0,explicit,N/A,N/A,N/A,implicit__up,"Hold on. One more {name}, but make it a size up.",1,0
+72,add_existing_different_size,implicit,requires_inference,implicit,0,explicit,N/A,N/A,N/A,implicit__up,Can I get another {name}? But in a bigger size.,1,0
+73,add_existing_different_size,implicit,requires_inference,implicit,0,explicit,N/A,N/A,N/A,implicit__up,"You know what? Another {name}, but one size larger.",1,0
+74,add_existing_different_size,implicit,requires_inference,implicit,0,explicit,N/A,N/A,N/A,implicit__down,"Wait. I want another {name}, but one size smaller.",1,0
+75,add_existing_different_size,implicit,not_mentioned,explicit,0,explicit,N/A,N/A,N/A,implicit__down,"Actually, give me another {name}. But a smaller size.",1,0
+76,add_existing_different_size,implicit,requires_inference,implicit,0,explicit,N/A,N/A,N/A,implicit__down,"Hold on. One more {name}, but make it a size down.",1,0
+77,add_existing_different_size,implicit,requires_inference,implicit,0,explicit,N/A,N/A,N/A,implicit__down,Can I get another {name}? But in a smaller size.,1,0
+78,add_existing_different_size,implicit,requires_inference,implicit,0,explicit,N/A,N/A,N/A,implicit__down,"You know what? Another {name}, but one size smaller.",1,0
+79,add_existing_different_size,implicit,requires_inference,implicit,0,implicit__indirect,N/A,N/A,N/A,implicit__up,"Wait. I want one more of {indirect_item_with_article}, but a bigger size.",1,0
+80,add_existing_different_size,implicit,not_mentioned,explicit,0,implicit__indirect,N/A,N/A,N/A,implicit__up,"Actually, give me another of {indirect_item_with_article}. One size up though.",1,0
+81,add_existing_different_size,implicit,requires_inference,implicit,0,implicit__indirect,N/A,N/A,N/A,implicit__up,"Hold on. One more of {indirect_item_with_article}, but make it bigger.",1,0
+82,add_existing_different_size,implicit,requires_inference,implicit,0,implicit__indirect,N/A,N/A,N/A,implicit__up,Can I get another of {indirect_item_with_article}? But in a larger size.,1,0
+83,add_existing_different_size,implicit,requires_inference,implicit,0,implicit__indirect,N/A,N/A,N/A,implicit__up,Let me have another of {indirect_item_with_article}. But one size bigger.,1,0
+84,add_existing_different_size,implicit,requires_inference,implicit,0,implicit__indirect,N/A,N/A,N/A,implicit__down,"Wait. I want one more of {indirect_item_with_article}, but a smaller size.",1,0
+85,add_existing_different_size,implicit,not_mentioned,explicit,0,implicit__indirect,N/A,N/A,N/A,implicit__down,"Actually, give me another of {indirect_item_with_article}. One size down though.",1,0
+86,add_existing_different_size,implicit,requires_inference,implicit,0,implicit__indirect,N/A,N/A,N/A,implicit__down,"Hold on. One more of {indirect_item_with_article}, but make it smaller.",1,0
+87,add_existing_different_size,implicit,requires_inference,implicit,0,implicit__indirect,N/A,N/A,N/A,implicit__down,Can I get another of {indirect_item_with_article}? But in a smaller size.,1,0
+88,add_existing_different_size,implicit,requires_inference,implicit,0,implicit__indirect,N/A,N/A,N/A,implicit__down,Let me have another of {indirect_item_with_article}. But one size smaller.,1,0

@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+title: "Amendments in Order Specification"
+message: "If you use this code or data, please cite the paper."
+type: dataset
+authors:
+  - family-names: Benigeri
+    given-names: Simon
+    affiliation: Northwestern University
+  - family-names: Birnbaum
+    given-names: Larry
+    affiliation: Northwestern University
+license: CC-BY-4.0
+repository-code: "https://github.com/simon-benigeri/food-order-amendments"
+preferred-citation:
+  type: conference-paper
+  title: "Characterizing and assessing robust conversational interaction: Amendments in order specification"
+  authors:
+    - family-names: Benigeri
+      given-names: Simon
+      affiliation: Northwestern University
+    - family-names: Birnbaum
+      given-names: Larry
+      affiliation: Northwestern University
+  collection-title: "Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing"
+  publisher:
+    name: "Association for Computational Linguistics"
+  year: 2026

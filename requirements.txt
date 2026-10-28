@@ -1,0 +1,28 @@
+# Python version 3.11
+# Core data processing
+pandas>=1.3.0
+numpy>=1.20.0
+pyarrow>=7.0.0  # For parquet files
+scikit-learn>=1.0.0
+fastparquet>=0.8.0
+pydantic>=1.9.0
+tabulate>=0.9.0
+
+# API clients
+openai>=1.0.0
+anthropic>=0.5.0
+google-generativeai>=0.1.0
+
+# Visualization
+matplotlib>=3.5.0
+seaborn>=0.11.0
+
+# Environment & settings
+python-dotenv>=0.19.0
+
+# Progress reporting
+tqdm>=4.62.0
+
+# Development tools
+jupyterlab>=3.0.0
+black>=21.0

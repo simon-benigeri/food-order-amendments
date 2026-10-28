@@ -1,0 +1,30 @@
+index,amendment_type,amendment_offer,amendment_offer_breakdown,amendment_type_value,target_item,target_field,target_field_value,new_item,new_item_size,template,unique,filter_ambiguous_alts
+0,add_new,explicit,explicitly_mentioned,explicit,explicit,N/A,N/A,N/A,explicit,I'm changing my order. I want to add {item_with_article}.,1,0
+1,add_new,explicit,explicitly_mentioned,explicit,explicit,N/A,N/A,N/A,explicit,I'd like to change my order. Add {item_with_article}.,1,0
+2,add_new,explicit,explicitly_mentioned,explicit,explicit,N/A,N/A,N/A,explicit,I'm changing my order. Add {item_with_article} on top of that.,1,0
+3,add_new,implicit,not_mentioned,explicit,explicit,N/A,N/A,N/A,explicit,I want to add {item_with_article} to my order.,1,0
+4,add_new,implicit,not_mentioned,explicit,explicit,N/A,N/A,N/A,explicit,I want to add {item_with_article}.,1,0
+5,add_new,implicit,not_mentioned,explicit,explicit,N/A,N/A,N/A,explicit,I'd like to add {item_with_article}.,1,0
+6,add_new,explicit,explicitly_mentioned,implicit,explicit,N/A,N/A,N/A,explicit,I'm changing my order. I also want {item_with_article}.,1,0
+7,add_new,explicit,explicitly_mentioned,implicit,explicit,N/A,N/A,N/A,explicit,Can I change my order? I also want {item_with_article}.,1,0
+8,add_new,explicit,explicitly_mentioned,implicit,explicit,N/A,N/A,N/A,explicit,I'm changing my order. Let me also have {item_with_article}.,1,0
+9,add_new,explicit,explicitly_mentioned,implicit,explicit,N/A,N/A,N/A,explicit,I'd like to change my order. I also want {item_with_article}.,1,0
+10,add_new,explicit,explicitly_mentioned,implicit,explicit,N/A,N/A,N/A,explicit,"I'd like to change my order. In addition, I'd like {item_with_article}.",1,0
+11,add_new,explicit,explicitly_mentioned,implicit,explicit,N/A,N/A,N/A,explicit,I'd like to change my order. I'll have {item_with_article} as well.,1,0
+12,add_new,explicit,explicitly_mentioned,implicit,explicit,N/A,N/A,N/A,explicit,Can I change my order? I want {item_with_article} too.,1,0
+13,add_new,explicit,explicitly_mentioned,implicit,explicit,N/A,N/A,N/A,explicit,"I'm changing my order. On top of that, I want {item_with_article}.",1,0
+14,add_new,implicit,requires_inference,implicit,explicit,N/A,N/A,N/A,explicit,I also want {item_with_article}.,1,0
+15,add_new,implicit,requires_inference,implicit,explicit,N/A,N/A,N/A,explicit,Wait. I also want {item_with_article}.,1,0
+16,add_new,implicit,requires_inference,implicit,explicit,N/A,N/A,N/A,explicit,Wait. I also want {item_with_article} in my order.,1,0
+17,add_new,implicit,requires_inference,implicit,explicit,N/A,N/A,N/A,explicit,I want {item_with_article} too.,1,0
+18,add_new,implicit,requires_inference,implicit,explicit,N/A,N/A,N/A,explicit,I'd like {item_with_article} in addition.,1,0
+19,add_new,implicit,requires_inference,implicit,explicit,N/A,N/A,N/A,explicit,Let me have {item_with_article}.,1,0
+20,add_new,implicit,requires_inference,implicit,explicit,N/A,N/A,N/A,explicit,I'd also like {item_with_article}.,1,0
+21,add_new,implicit,not_mentioned,explicit,explicit,N/A,N/A,N/A,explicit,You know what? Give me {item_with_article} too.,1,0
+22,add_new,implicit,not_mentioned,explicit,explicit,N/A,N/A,N/A,explicit,Also give me {item_with_article}.,1,0
+23,add_new,implicit,requires_inference,implicit,explicit,N/A,N/A,N/A,explicit,"In addition to that, I want {item_with_article}.",1,0
+24,add_new,implicit,requires_inference,implicit,explicit,N/A,N/A,N/A,explicit,"On top of that, I'd like {item_with_article}.",1,0
+25,add_new,implicit,requires_inference,implicit,explicit,N/A,N/A,N/A,explicit,I'll have {item_with_article} as well.,1,0
+26,add_new,implicit,requires_inference,implicit,explicit,N/A,N/A,N/A,explicit,I'll take {item_with_article} as well.,1,0
+27,add_new,implicit,not_mentioned,explicit,explicit,N/A,N/A,N/A,explicit,Give me {item_with_article} too.,1,0
+28,add_new,implicit,requires_inference,implicit,explicit,N/A,N/A,N/A,explicit,And {item_with_article} too.,1,0

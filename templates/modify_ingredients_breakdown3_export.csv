@@ -1,0 +1,106 @@
+index,amendment_type,amendment_offer,amendment_offer_breakdown,amendment_type_value,target_item,target_field,target_field_value,new_item,new_item_size,template,unique,filter_ambiguous_alts
+0,modify_ingredients,explicit,explicitly_mentioned,explicit,explicit,implicit,explicit,N/A,N/A,Can I change my order? I want my {name} without {ingredient_list}.,1,0
+1,modify_ingredients,explicit,explicitly_mentioned,implicit,explicit,implicit,explicit,N/A,N/A,Can I change my order? Can I get my {name} without {ingredient_list}?,1,0
+2,modify_ingredients,explicit,explicitly_mentioned,explicit,explicit,implicit,explicit,N/A,N/A,I'm changing my order. Make my {name} without {ingredient_list}.,1,0
+3,modify_ingredients,explicit,explicitly_mentioned,implicit,explicit,implicit,explicit,N/A,N/A,I'm changing my order. Let me have my {name} without {ingredient_list}.,1,0
+4,modify_ingredients,explicit,explicitly_mentioned,explicit,explicit,implicit,explicit,N/A,N/A,I don't want that actually. Remove the {ingredient_list} from my {name}.,1,0
+5,modify_ingredients,explicit,explicitly_mentioned,implicit,explicit,implicit,explicit,N/A,N/A,I don't want that actually. I'd prefer my {name} without {ingredient_list}.,1,0
+6,modify_ingredients,explicit,explicitly_mentioned,explicit,explicit,implicit,explicit,N/A,N/A,I'm making a change. Hold the {ingredient_list} on my {name}.,1,0
+7,modify_ingredients,explicit,explicitly_mentioned,implicit,explicit,implicit,explicit,N/A,N/A,I'm making a change. Can you make sure my {name} is without {ingredient_list}?,1,0
+8,modify_ingredients,implicit,requires_inference,implicit,explicit,implicit,explicit,N/A,N/A,Hold on. No {ingredient_list} on that {name}.,1,0
+9,modify_ingredients,implicit,requires_inference,implicit,explicit,implicit,explicit,N/A,N/A,Hold on. I'd rather have my {name} without {ingredient_list}.,1,0
+10,modify_ingredients,explicit,explicitly_mentioned,implicit,explicit,implicit,explicit,N/A,N/A,I don't want that actually. Is it possible to have my {name} without {ingredient_list}?,1,0
+11,modify_ingredients,explicit,explicitly_mentioned,implicit,explicit,implicit,explicit,N/A,N/A,I don't want that actually. Can you make sure my {name} doesn’t include {ingredient_list}?,1,0
+12,modify_ingredients,implicit,requires_inference,implicit,explicit,implicit,explicit,N/A,N/A,Can you make sure my {name} doesn't include {ingredient_list}?,1,0
+13,modify_ingredients,implicit,not_mentioned,implicit,explicit,implicit,explicit,N/A,N/A,Let me have that {name} without {ingredient_list}.,1,0
+14,modify_ingredients,implicit,not_mentioned,explicit,explicit,implicit,explicit,N/A,N/A,Make that {name} without {ingredient_list}.,1,0
+15,modify_ingredients,implicit,not_mentioned,explicit,explicit,implicit,explicit,N/A,N/A,I want {item_with_article} without {ingredient_list}.,1,0
+16,modify_ingredients,implicit,requires_inference,implicit,explicit,implicit,explicit,N/A,N/A,I'd like that {name} without {ingredient_list}.,1,0
+17,modify_ingredients,implicit,requires_inference,implicit,explicit,implicit,explicit,N/A,N/A,Make my {name} without {ingredient_list}.,1,0
+18,modify_ingredients,implicit,not_mentioned,explicit,explicit,implicit,explicit,N/A,N/A,I want my {name} without {ingredient_list}.,1,0
+19,modify_ingredients,implicit,requires_inference,implicit,explicit,implicit,explicit,N/A,N/A,Remove the {ingredient_list} from my {name}.,1,0
+20,modify_ingredients,implicit,not_mentioned,explicit,explicit,implicit,explicit,N/A,N/A,Hold the {ingredient_list} on my {name}.,1,0
+21,modify_ingredients,implicit,not_mentioned,explicit,explicit,implicit,explicit,N/A,N/A,Don't add {ingredient_list} to my {name}.,1,0
+22,modify_ingredients,implicit,not_mentioned,explicit,explicit,implicit,explicit,N/A,N/A,Don't include {ingredient_list} in my {name}.,1,0
+23,modify_ingredients,implicit,requires_inference,explicit,explicit,implicit,explicit,N/A,N/A,Please hold the {ingredient_list} on that {name}.,1,0
+24,modify_ingredients,implicit,not_mentioned,explicit,explicit,implicit,explicit,N/A,N/A,Skip the {ingredient_list} on my {name}.,1,0
+25,modify_ingredients,implicit,not_mentioned,explicit,explicit,implicit,explicit,N/A,N/A,Leave the {ingredient_list} off my {name}.,1,0
+26,modify_ingredients,implicit,requires_inference,implicit,explicit,implicit,explicit,N/A,N/A,No {ingredient_list} on that {name}.,1,0
+27,modify_ingredients,implicit,requires_inference,implicit,explicit,implicit,explicit,N/A,N/A,I don't want the {name} with any {ingredient_list}.,1,0
+28,modify_ingredients,implicit,requires_inference,explicit,explicit,implicit,explicit,N/A,N/A,Can I get my {name} without {ingredient_list}?,1,0
+29,modify_ingredients,implicit,requires_inference,implicit,explicit,implicit,explicit,N/A,N/A,I'd like my {name} without {ingredient_list}.,1,0
+30,modify_ingredients,implicit,requires_inference,implicit,explicit,implicit,explicit,N/A,N/A,I'd prefer my {name} without {ingredient_list}.,1,0
+31,modify_ingredients,implicit,requires_inference,implicit,explicit,implicit,explicit,N/A,N/A,I'd rather have my {name} without {ingredient_list}.,1,0
+32,modify_ingredients,implicit,requires_inference,implicit,explicit,implicit,explicit,N/A,N/A,Is it possible to have my {name} without {ingredient_list}?,1,0
+33,modify_ingredients,implicit,requires_inference,implicit,explicit,implicit,explicit,N/A,N/A,I'd rather not have {ingredient_list} on my {name}.,1,0
+34,modify_ingredients,implicit,requires_inference,implicit,explicit,implicit,explicit,N/A,N/A,I'm not a fan of {ingredient_list} on my {name}.,1,0
+35,modify_ingredients,implicit,requires_inference,implicit,explicit,implicit,explicit,N/A,N/A,I don't really want {ingredient_list} on my {name}.,1,0
+36,modify_ingredients,implicit,requires_inference,implicit,explicit,implicit,explicit,N/A,N/A,I prefer no {ingredient_list} on my {name}.,1,0
+37,modify_ingredients,implicit,requires_inference,implicit,explicit,implicit,explicit,N/A,N/A,"Actually, no {ingredient_list} on my {name}.",1,0
+38,modify_ingredients,implicit,requires_inference,implicit,explicit,implicit,explicit,N/A,N/A,"Hold on, no {ingredient_list} on that {name}.",1,0
+39,modify_ingredients,explicit,explicitly_mentioned,implicit,implicit__that,implicit,explicit,N/A,N/A,I'm changing my order. Can you make sure that doesn't include {ingredient_list}?,1,0
+40,modify_ingredients,explicit,explicitly_mentioned,implicit,implicit__that,implicit,explicit,N/A,N/A,Can I change my order? Let me have that without {ingredient_list}.,1,0
+41,modify_ingredients,implicit,not_mentioned,explicit,implicit__that,implicit,explicit,N/A,N/A,Make that without {ingredient_list}.,1,0
+42,modify_ingredients,explicit,explicitly_mentioned,implicit,implicit__that,implicit,explicit,N/A,N/A,I don't want that actually. I want that without {ingredient_list}.,1,0
+43,modify_ingredients,implicit,requires_inference,implicit,implicit__that,implicit,explicit,N/A,N/A,Hold on. I'd like that without {ingredient_list}.,1,0
+44,modify_ingredients,explicit,explicitly_mentioned,explicit,implicit__that,implicit,explicit,N/A,N/A,I'm making a change. Remove the {ingredient_list} from that.,1,0
+45,modify_ingredients,implicit,not_mentioned,explicit,implicit__that,implicit,explicit,N/A,N/A,Hold the {ingredient_list} on that.,1,0
+46,modify_ingredients,implicit,requires_inference,implicit,implicit__that,implicit,explicit,N/A,N/A,Don't add {ingredient_list} to that.,1,0
+47,modify_ingredients,implicit,requires_inference,implicit,implicit__that,implicit,explicit,N/A,N/A,Don't include {ingredient_list} in that.,1,0
+48,modify_ingredients,implicit,not_mentioned,explicit,implicit__that,implicit,explicit,N/A,N/A,Please hold the {ingredient_list} on that.,1,0
+49,modify_ingredients,implicit,not_mentioned,explicit,implicit__that,implicit,explicit,N/A,N/A,Skip the {ingredient_list} on that.,1,0
+50,modify_ingredients,implicit,not_mentioned,explicit,implicit__that,implicit,explicit,N/A,N/A,Leave the {ingredient_list} off that.,1,0
+51,modify_ingredients,implicit,requires_inference,implicit,implicit__that,implicit,explicit,N/A,N/A,No {ingredient_list} on that.,1,0
+52,modify_ingredients,implicit,requires_inference,implicit,implicit__that,implicit,explicit,N/A,N/A,I don't want that with any {ingredient_list}.,1,0
+53,modify_ingredients,implicit,requires_inference,implicit,implicit__that,implicit,explicit,N/A,N/A,Can I get that without {ingredient_list}?,1,0
+54,modify_ingredients,explicit,explicitly_mentioned,implicit,implicit__that,implicit,explicit,N/A,N/A,Can I change my order? I'd prefer that without {ingredient_list}.,1,0
+55,modify_ingredients,implicit,requires_inference,implicit,implicit__that,implicit,explicit,N/A,N/A,I'd rather have that without {ingredient_list}.,1,0
+56,modify_ingredients,implicit,requires_inference,implicit,implicit__that,implicit,explicit,N/A,N/A,Hold on. Is it possible to have that without {ingredient_list}?,1,0
+57,modify_ingredients,implicit,requires_inference,implicit,implicit__that,implicit,explicit,N/A,N/A,I'd rather not have {ingredient_list} on that.,1,0
+58,modify_ingredients,implicit,requires_inference,implicit,implicit__that,implicit,explicit,N/A,N/A,I'm not a fan of {ingredient_list} on that.,1,0
+59,modify_ingredients,explicit,explicitly_mentioned,implicit,implicit__that,implicit,explicit,N/A,N/A,I'm changing my order. I don't really want {ingredient_list} on that.,1,0
+60,modify_ingredients,explicit,explicitly_mentioned,implicit,implicit__that,implicit,explicit,N/A,N/A,I'm making a change. I prefer no {ingredient_list} on that.,1,0
+61,modify_ingredients,explicit,explicitly_mentioned,implicit,implicit__that,implicit,explicit,N/A,N/A,I don't want that actually. No {ingredient_list} on that.,1,0
+62,modify_ingredients,implicit,requires_inference,implicit,implicit__that,implicit,explicit,N/A,N/A,Hold on. No {ingredient_list} on that.,1,0
+63,modify_ingredients,explicit,explicitly_mentioned,implicit,implicit__indirect,implicit,explicit,N/A,N/A,I'm changing my order. Can you make sure {indirect_item_with_article} doesn't include {ingredient_list}?,1,0
+64,modify_ingredients,explicit,explicitly_mentioned,implicit,implicit__indirect,implicit,explicit,N/A,N/A,Can I change my order? Let me have {indirect_item_with_article} without {ingredient_list}.,1,0
+65,modify_ingredients,implicit,not_mentioned,explicit,implicit__indirect,implicit,explicit,N/A,N/A,Make {indirect_item_with_article} without {ingredient_list}.,1,0
+66,modify_ingredients,explicit,explicitly_mentioned,implicit,implicit__indirect,implicit,explicit,N/A,N/A,I don't want that actually. I want {indirect_item_with_article} without {ingredient_list}.,1,0
+67,modify_ingredients,implicit,requires_inference,implicit,implicit__indirect,implicit,explicit,N/A,N/A,Hold on. I'd like {indirect_item_with_article} without {ingredient_list}.,1,0
+68,modify_ingredients,explicit,explicitly_mentioned,explicit,implicit__indirect,implicit,explicit,N/A,N/A,I'm making a change. Remove the {ingredient_list} from {indirect_item_with_article}.,1,0
+69,modify_ingredients,implicit,not_mentioned,explicit,implicit__indirect,implicit,explicit,N/A,N/A,Hold the {ingredient_list} on {indirect_item_with_article}.,1,0
+70,modify_ingredients,implicit,requires_inference,implicit,implicit__indirect,implicit,explicit,N/A,N/A,Don't add {ingredient_list} to {indirect_item_with_article}.,1,0
+71,modify_ingredients,implicit,requires_inference,implicit,implicit__indirect,implicit,explicit,N/A,N/A,Don't include {ingredient_list} in {indirect_item_with_article}.,1,0
+72,modify_ingredients,implicit,not_mentioned,explicit,implicit__indirect,implicit,explicit,N/A,N/A,Please hold the {ingredient_list} on {indirect_item_with_article}.,1,0
+73,modify_ingredients,implicit,not_mentioned,explicit,implicit__indirect,implicit,explicit,N/A,N/A,Skip the {ingredient_list} on {indirect_item_with_article}.,1,0
+74,modify_ingredients,implicit,not_mentioned,explicit,implicit__indirect,implicit,explicit,N/A,N/A,Leave the {ingredient_list} off {indirect_item_with_article}.,1,0
+75,modify_ingredients,implicit,requires_inference,implicit,implicit__indirect,implicit,explicit,N/A,N/A,No {ingredient_list} on {indirect_item_with_article}.,1,0
+76,modify_ingredients,implicit,requires_inference,implicit,implicit__indirect,implicit,explicit,N/A,N/A,I don't want {indirect_item_with_article} with any {ingredient_list}.,1,0
+77,modify_ingredients,implicit,requires_inference,implicit,implicit__indirect,implicit,explicit,N/A,N/A,Can I get {indirect_item_with_article} without {ingredient_list}?,1,0
+78,modify_ingredients,explicit,explicitly_mentioned,implicit,implicit__indirect,implicit,explicit,N/A,N/A,Can I change my order? I'd prefer {indirect_item_with_article} without {ingredient_list}.,1,0
+79,modify_ingredients,implicit,requires_inference,implicit,implicit__indirect,implicit,explicit,N/A,N/A,I'd rather have {indirect_item_with_article} without {ingredient_list}.,1,0
+80,modify_ingredients,implicit,requires_inference,implicit,implicit__indirect,implicit,explicit,N/A,N/A,Hold on. Is it possible to have {indirect_item_with_article} without {ingredient_list}?,1,0
+81,modify_ingredients,implicit,requires_inference,implicit,implicit__indirect,implicit,explicit,N/A,N/A,I'd rather not have {ingredient_list} on {indirect_item_with_article}.,1,0
+82,modify_ingredients,implicit,requires_inference,implicit,implicit__indirect,implicit,explicit,N/A,N/A,I'm not a fan of {ingredient_list} on {indirect_item_with_article}.,1,0
+83,modify_ingredients,explicit,explicitly_mentioned,implicit,implicit__indirect,implicit,explicit,N/A,N/A,I'm changing my order. I don't really want {ingredient_list} on {indirect_item_with_article}.,1,0
+84,modify_ingredients,explicit,explicitly_mentioned,implicit,implicit__indirect,implicit,explicit,N/A,N/A,I'm making a change. I prefer no {ingredient_list} on {indirect_item_with_article}.,1,0
+85,modify_ingredients,explicit,explicitly_mentioned,implicit,implicit__indirect,implicit,explicit,N/A,N/A,I don't want that actually. No {ingredient_list} on {indirect_item_with_article}.,1,0
+86,modify_ingredients,implicit,requires_inference,implicit,implicit__indirect,implicit,explicit,N/A,N/A,Hold on. No {ingredient_list} on {indirect_item_with_article}.,1,0
+87,modify_ingredients,implicit,requires_inference,implicit,implicit__not_mentioned,implicit,explicit,N/A,N/A,Hold on. No {ingredient_list}.,1,0
+88,modify_ingredients,implicit,not_mentioned,explicit,implicit__not_mentioned,implicit,explicit,N/A,N/A,Hold the {ingredient_list}.,1,0
+89,modify_ingredients,implicit,not_mentioned,explicit,implicit__not_mentioned,implicit,explicit,N/A,N/A,Skip the {ingredient_list}.,1,0
+90,modify_ingredients,implicit,requires_inference,implicit,implicit__not_mentioned,implicit,explicit,N/A,N/A,No {ingredient_list} please.,1,0
+91,modify_ingredients,implicit,requires_inference,implicit,implicit__not_mentioned,implicit,explicit,N/A,N/A,Without {ingredient_list}.,1,0
+92,modify_ingredients,implicit,not_mentioned,explicit,implicit__not_mentioned,implicit,explicit,N/A,N/A,Leave off the {ingredient_list}.,1,0
+93,modify_ingredients,implicit,requires_inference,implicit,implicit__not_mentioned,implicit,explicit,N/A,N/A,Don't include {ingredient_list}.,1,0
+94,modify_ingredients,implicit,requires_inference,implicit,implicit__not_mentioned,implicit,explicit,N/A,N/A,Can you hold the {ingredient_list}?,1,0
+95,modify_ingredients,implicit,requires_inference,implicit,implicit__not_mentioned,implicit,explicit,N/A,N/A,I don't want {ingredient_list}.,1,0
+96,modify_ingredients,implicit,requires_inference,implicit,implicit__not_mentioned,implicit,explicit,N/A,N/A,I'd rather not have {ingredient_list}.,1,0
+97,modify_ingredients,explicit,explicitly_mentioned,implicit,implicit__not_mentioned,implicit,explicit,N/A,N/A,Can I change my order? I'm not a fan of {ingredient_list}.,1,0
+98,modify_ingredients,implicit,requires_inference,implicit,implicit__not_mentioned,implicit,explicit,N/A,N/A,I prefer to have no {ingredient_list}.,1,0
+99,modify_ingredients,explicit,explicitly_mentioned,implicit,implicit__not_mentioned,implicit,explicit,N/A,N/A,I don't want that actually. No {ingredient_list}.,1,0
+100,modify_ingredients,explicit,explicitly_mentioned,implicit,implicit__not_mentioned,implicit,explicit,N/A,N/A,Wait. I'm making a change. No {ingredient_list}.,1,0
+101,modify_ingredients,implicit,requires_inference,implicit,implicit__not_mentioned,implicit,explicit,N/A,N/A,You know what? No {ingredient_list}.,1,0
+102,modify_ingredients,explicit,explicitly_mentioned,explicit,implicit__not_mentioned,implicit,explicit,N/A,N/A,"I don't want that actually. On second thought, hold the {ingredient_list}.",1,0
+103,modify_ingredients,implicit,requires_inference,implicit,implicit__not_mentioned,implicit,explicit,N/A,N/A,Can you make sure there's no {ingredient_list}?,1,0
+104,modify_ingredients,implicit,requires_inference,implicit,implicit__not_mentioned,implicit,explicit,N/A,N/A,Don't add {ingredient_list}.,1,0

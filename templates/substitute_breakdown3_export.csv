@@ -1,0 +1,126 @@
+index,index_map,amendment_type,amendment_offer,amendment_offer_breakdown,amendment_type_value,is_compound,recency_heuristic,delete,add,target_item,target_field,target_field_value,new_item,new_item_size,size_pattern,template,unique,filter_ambiguous_alts
+0,0,substitute,explicit,explicitly_mentioned,explicit,0,,,,explicit,N/A,N/A,explicit,depends,flexible,I'm changing my order. Change my {item_template} to {new_item_with_article}.,1,0
+1,1,substitute,explicit,explicitly_mentioned,explicit,0,,,,explicit,N/A,N/A,explicit,depends,flexible,I'd like to change my order. Replace {item_with_article} with {new_item_with_article}.,1,0
+2,2,substitute,explicit,explicitly_mentioned,implicit,0,,,,explicit,N/A,N/A,explicit,depends,flexible,Can I change my order? Make my {item_template} {new_item_with_article}.,1,0
+3,3,substitute,implicit,not_mentioned,explicit,0,,,,explicit,N/A,N/A,explicit,depends,flexible,Change my {item_template} to {new_item_with_article}.,1,0
+4,4,substitute,implicit,not_mentioned,explicit,0,,,,explicit,N/A,N/A,explicit,depends,flexible,Make that {new_item_with_article} instead of {item_template}.,1,0
+5,5,substitute,implicit,not_mentioned,explicit,0,,,,explicit,N/A,N/A,explicit,depends,flexible,I'd like to replace {item_with_article} with {new_item_with_article}.,1,0
+6,6,substitute,implicit,not_mentioned,explicit,1,,explicit,explicit,explicit,N/A,N/A,explicit,depends,flexible,Forget {item_with_article}. Make that {new_item_with_article}.,1,0
+7,7,substitute,implicit,requires_inference,explicit,0,,,,explicit,N/A,N/A,explicit,depends,flexible,No wait. I'll have {new_item_with_article} instead of {item_with_article}.,1,0
+8,8,substitute,implicit,requires_inference,implicit,1,,implicit,implicit,explicit,N/A,N/A,explicit,depends,flexible,I don't want {item_with_article}. I'll have {new_item_with_article} instead.,1,0
+9,9,substitute,explicit,explicitly_mentioned,explicit,0,,,,explicit,N/A,N/A,explicit,depends,flexible,I'm changing my order. Make my {item_template} {new_item_with_article}.,1,0
+10,10,substitute,explicit,explicitly_mentioned,implicit,0,,,,explicit,N/A,N/A,explicit,depends,flexible,I'd like to change my order. I want {new_item_with_article} instead of {item_with_article}.,1,0
+11,11,substitute,implicit,not_mentioned,implicit,1,,explicit,implicit,explicit,N/A,N/A,explicit,depends,flexible,Actually I want {new_item_with_article}. Drop {item_with_article}.,1,0
+12,12,substitute,implicit,not_mentioned,explicit,0,,,,explicit,N/A,N/A,explicit,depends,flexible,Make my {item_template} {new_item_with_article}.,1,0
+13,13,substitute,implicit,not_mentioned,explicit,0,,,,explicit,N/A,N/A,explicit,depends,flexible,"Wait, no. Make {item_with_article} {new_item_with_article}.",1,0
+14,14,substitute,implicit,requires_inference,explicit,0,,,,explicit,N/A,N/A,explicit,depends,flexible,No wait. {new_item_with_article} instead of {item_with_article}.,1,0
+15,15,substitute,explicit,explicitly_mentioned,explicit,0,,,,implicit__indirect,N/A,N/A,explicit,depends,flexible,I'm changing my order. Replace my {indirect_item_reference} with {new_item_with_article}.,1,0
+16,16,substitute,explicit,explicitly_mentioned,explicit,0,,,,implicit__indirect,N/A,N/A,explicit,depends,flexible,I'd like to change my order. Make my {indirect_item_reference} {new_item_with_article}.,1,0
+17,17,substitute,explicit,explicitly_mentioned,explicit,0,1,,,implicit__that,N/A,N/A,explicit,depends,flexible,I'm changing my order. Make that {new_item_with_article} instead.,1,0
+18,18,substitute,explicit,explicitly_mentioned,explicit,0,0,,,implicit__that,N/A,N/A,explicit,depends,flexible,I'm changing part of my order. Replace that with {new_item_with_article}.,1,0
+19,19,substitute,explicit,explicitly_mentioned,explicit,0,0,,,implicit__that,N/A,N/A,explicit,depends,flexible,I'd like to change something in my order. Make that {new_item_with_article} instead.,1,0
+20,20,substitute,explicit,explicitly_mentioned,implicit,0,0,,,implicit__not_mentioned,N/A,N/A,explicit,depends,flexible,I'm changing part of my order. I want {new_item_with_article} instead.,1,0
+21,21,substitute,explicit,explicitly_mentioned,explicit,0,0,,,implicit__indirect,N/A,N/A,explicit,depends,flexible,I'm changing my {indirect_item_reference}. Make that {new_item_with_article} instead.,1,0
+22,22,substitute,implicit,requires_inference,implicit,1,,implicit,implicit,implicit__indirect,N/A,N/A,explicit,depends,flexible,I don't want that actually. For my {indirect_item_reference} I'll have {new_item_with_article} instead.,1,0
+23,23,substitute,implicit,requires_inference,implicit,1,,implicit,implicit,implicit__indirect,N/A,N/A,explicit,depends,flexible,No wait. Let me change {indirect_item_with_article}. I want {new_item_with_article} instead.,1,0
+24,24,substitute,implicit,not_mentioned,explicit,0,,,,implicit__indirect,N/A,N/A,explicit,depends,flexible,Uhm...actually replace my {indirect_item_reference} with {new_item_with_article}.,1,0
+25,25,substitute,implicit,requires_inference,implicit,1,0,implicit,explicit,implicit__that,N/A,N/A,explicit,depends,flexible,I don't want that item in my order actually. I'll have {new_item_with_article} instead.,1,0
+26,26,substitute,implicit,requires_inference,implicit,0,1,,,implicit__that,N/A,N/A,explicit,depends,flexible,No wait. Let me change that. I want {new_item_with_article} instead.,1,0
+27,27,substitute,implicit,not_mentioned,explicit,0,0,,,implicit__that,N/A,N/A,explicit,depends,flexible,Uhm...actually replace that with {new_item_with_article}.,1,0
+28,28,substitute,explicit,explicitly_mentioned,explicit,0,,,,implicit__indirect,N/A,N/A,explicit,depends,flexible,I'm changing my order. Make my {indirect_item_reference} {new_item_with_article}.,1,0
+29,29,substitute,implicit,requires_inference,implicit,1,,implicit,implicit,implicit__indirect,N/A,N/A,explicit,depends,flexible,Actually not {indirect_item_with_article}. I want {new_item_with_article}.,1,0
+30,30,substitute,implicit,not_mentioned,explicit,0,,,,implicit__indirect,N/A,N/A,explicit,depends,flexible,Change {indirect_item_with_article} to {new_item_with_article}.,1,0
+31,31,substitute,implicit,not_mentioned,explicit,0,,,,implicit__indirect,N/A,N/A,explicit,depends,flexible,"Wait, no. Make {indirect_item_with_article} {new_item_with_article}.",1,0
+32,32,substitute,implicit,requires_inference,implicit,0,,,,implicit__indirect,N/A,N/A,explicit,depends,flexible,No wait. {new_item_with_article} instead of my {indirect_item_reference}.,1,0
+33,33,substitute,implicit,not_mentioned,explicit,0,,,,implicit__indirect,N/A,N/A,explicit,depends,flexible,You know what? Make my {indirect_item_reference} {new_item_with_article} instead.,1,0
+34,34,substitute,implicit,requires_inference,implicit,0,,,,implicit__not_mentioned,N/A,N/A,explicit,depends,flexible,Actually I want {new_item_with_article}.,1,0
+35,35,substitute,implicit,not_mentioned,explicit,0,0,,,implicit__that,N/A,N/A,explicit,depends,flexible,Make that {new_item_with_article}.,1,0
+36,36,substitute,implicit,not_mentioned,explicit,0,0,,,implicit__that,N/A,N/A,explicit,depends,flexible,"Wait, no. Make it {new_item_with_article}.",1,0
+37,37,substitute,implicit,requires_inference,implicit,0,,,,implicit__not_mentioned,N/A,N/A,explicit,depends,flexible,No wait. {new_item_with_article}.,1,0
+38,38,substitute,implicit,not_mentioned,explicit,0,0,,,implicit__that,N/A,N/A,explicit,depends,flexible,You know what? Make it {new_item_with_article}.,1,0
+39,39,substitute,implicit,not_mentioned,explicit,0,,,,explicit,N/A,N/A,explicit,implicit,new_implicit,Change my {size} {name} to {new_name_with_article}.,1,0
+40,40,substitute,implicit,not_mentioned,explicit,0,,,,explicit,N/A,N/A,explicit,implicit,new_implicit,Replace {item_with_article} with {new_name_with_article}.,1,0
+41,41,substitute,implicit,not_mentioned,explicit,0,,,,explicit,N/A,N/A,explicit,implicit,new_implicit,I'd like to replace my {size} {name} with {new_name_with_article}.,1,0
+42,42,substitute,implicit,requires_inference,implicit,0,,,,explicit,N/A,N/A,explicit,implicit,new_implicit,I'll have {new_name_with_article} instead of {item_with_article}.,1,0
+43,43,substitute,implicit,not_mentioned,implicit,1,,explicit,implicit,explicit,N/A,N/A,explicit,implicit,new_implicit,Forget {item_with_article}. Make it {new_name_with_article}.,1,0
+44,44,substitute,explicit,explicitly_mentioned,explicit,0,,,,explicit,N/A,N/A,explicit,implicit,new_implicit,I'm changing my order. Change my {size} {name} to {new_name_with_article}.,1,0
+45,45,substitute,explicit,explicitly_mentioned,explicit,0,,,,explicit,N/A,N/A,explicit,implicit,new_implicit,I'd like to change my order. Replace {item_with_article} with {new_name_with_article}.,1,0
+46,46,substitute,explicit,explicitly_mentioned,implicit,0,,,,explicit,N/A,N/A,explicit,implicit,new_implicit,I'm changing my order. I want {new_name_with_article} instead of {item_with_article}.,1,0
+47,47,substitute,implicit,not_mentioned,implicit,1,,explicit,implicit,explicit,N/A,N/A,explicit,implicit,new_implicit,Actually I want {new_name_with_article}. Drop {item_with_article}.,1,0
+48,48,substitute,implicit,requires_inference,implicit,0,,,,explicit,N/A,N/A,explicit,implicit,new_implicit,No wait. {new_name_with_article} instead of {item_with_article}.,1,0
+49,49,substitute,implicit,not_mentioned,explicit,1,,explicit,explicit,explicit,N/A,N/A,explicit,depends,flexible,Remove {item_with_article}. Add {new_item_with_article}.,1,0
+50,50,substitute,implicit,not_mentioned,explicit,1,,explicit,explicit,explicit,N/A,N/A,explicit,depends,flexible,Drop {item_with_article}. I want to add {new_item_with_article}.,1,0
+51,51,substitute,implicit,not_mentioned,explicit,1,,explicit,explicit,explicit,N/A,N/A,explicit,depends,flexible,Forget {item_with_article}. Add {new_item_with_article}.,1,0
+52,52,substitute,implicit,not_mentioned,explicit,1,,explicit,explicit,explicit,N/A,N/A,explicit,depends,flexible,Please remove {item_with_article}. I'd like to add {new_item_with_article}.,1,0
+53,53,substitute,implicit,not_mentioned,explicit,1,,explicit,explicit,explicit,N/A,N/A,explicit,depends,flexible,Remove {item_with_article} from my order. Add {new_item_with_article}.,1,0
+54,54,substitute,implicit,not_mentioned,explicit,1,,explicit,explicit,explicit,N/A,N/A,explicit,depends,flexible,Drop {item_with_article}. I'd like to add {new_item_with_article} instead.,1,0
+55,55,substitute,implicit,not_mentioned,implicit,1,,implicit,explicit,explicit,N/A,N/A,explicit,depends,flexible,I don't want {item_with_article}. Add {new_item_with_article}.,1,0
+56,56,substitute,implicit,not_mentioned,implicit,1,,implicit,explicit,explicit,N/A,N/A,explicit,depends,flexible,Actually I don't want {item_with_article}. I want to add {new_item_with_article}.,1,0
+57,57,substitute,implicit,not_mentioned,implicit,1,,implicit,explicit,explicit,N/A,N/A,explicit,depends,flexible,Wait. I don't want {item_with_article}. Add {new_item_with_article}.,1,0
+58,58,substitute,implicit,not_mentioned,implicit,1,,implicit,explicit,explicit,N/A,N/A,explicit,depends,flexible,I don't want {item_with_article}. I'd like to add {new_item_with_article}.,1,0
+59,59,substitute,implicit,not_mentioned,implicit,1,,implicit,explicit,explicit,N/A,N/A,explicit,depends,flexible,No wait. No {item_template}. Add {new_item_with_article}.,1,0
+60,60,substitute,implicit,not_mentioned,implicit,1,,explicit,implicit,explicit,N/A,N/A,explicit,depends,flexible,Remove {item_with_article}. I want {new_item_with_article}.,1,0
+61,61,substitute,implicit,not_mentioned,implicit,1,,explicit,implicit,explicit,N/A,N/A,explicit,depends,flexible,Drop {item_with_article}. I'll have {new_item_with_article}.,1,0
+62,62,substitute,implicit,not_mentioned,implicit,1,,explicit,implicit,explicit,N/A,N/A,explicit,depends,flexible,Forget {item_with_article}. I want {new_item_with_article}.,1,0
+63,63,substitute,implicit,not_mentioned,implicit,1,,explicit,implicit,explicit,N/A,N/A,explicit,depends,flexible,Remove {item_with_article}. I'll have {new_item_with_article} instead.,1,0
+64,64,substitute,implicit,not_mentioned,implicit,1,,explicit,implicit,explicit,N/A,N/A,explicit,depends,flexible,Drop {item_with_article}. I'd like {new_item_with_article} instead.,1,0
+65,65,substitute,implicit,not_mentioned,implicit,1,,explicit,implicit,explicit,N/A,N/A,explicit,depends,flexible,Please remove {item_with_article}. I want {new_item_with_article}.,1,0
+66,66,substitute,implicit,requires_inference,implicit,1,,implicit,implicit,explicit,N/A,N/A,explicit,depends,flexible,I don't want {item_with_article}. I want {new_item_with_article}.,1,0
+67,67,substitute,implicit,requires_inference,implicit,1,,implicit,implicit,explicit,N/A,N/A,explicit,depends,flexible,Actually I don't want {item_with_article}. I'll have {new_item_with_article}.,1,0
+68,68,substitute,implicit,requires_inference,implicit,1,,implicit,implicit,explicit,N/A,N/A,explicit,depends,flexible,Wait. I don't want {item_with_article}. I want {new_item_with_article}.,1,0
+69,69,substitute,implicit,requires_inference,implicit,1,,implicit,implicit,explicit,N/A,N/A,explicit,depends,flexible,I don't want {item_with_article}. I'd like {new_item_with_article}.,1,0
+70,70,substitute,implicit,requires_inference,implicit,1,,implicit,implicit,explicit,N/A,N/A,explicit,depends,flexible,No wait. No {item_template}. I want {new_item_with_article}.,1,0
+71,71,substitute,implicit,requires_inference,implicit,1,,implicit,implicit,explicit,N/A,N/A,explicit,depends,flexible,Actually I don't want {item_with_article}. I'd like {new_item_with_article}.,1,0
+72,72,substitute,implicit,requires_inference,implicit,1,,implicit,implicit,explicit,N/A,N/A,explicit,depends,flexible,"Hold on, I don't want {item_with_article}. Let me have {new_item_with_article}.",1,0
+73,73,substitute,implicit,not_mentioned,explicit,1,,explicit,explicit,implicit__indirect,N/A,N/A,explicit,depends,flexible,Remove {indirect_item_with_article}. Add {new_item_with_article}.,1,0
+74,74,substitute,implicit,not_mentioned,implicit,1,,implicit,explicit,implicit__indirect,N/A,N/A,explicit,depends,flexible,I don't want {indirect_item_with_article}. I want to add {new_item_with_article}.,1,0
+75,75,substitute,implicit,not_mentioned,implicit,1,,explicit,implicit,implicit__indirect,N/A,N/A,explicit,depends,flexible,Drop {indirect_item_with_article}. I'll have {new_item_with_article}.,1,0
+76,76,substitute,implicit,requires_inference,implicit,1,,implicit,implicit,implicit__indirect,N/A,N/A,explicit,depends,flexible,I don't want {indirect_item_with_article}. I want {new_item_with_article}.,1,0
+77,77,substitute,implicit,not_mentioned,implicit,1,,explicit,implicit,implicit__indirect,N/A,N/A,explicit,depends,flexible,Forget {indirect_item_with_article}. I'd like {new_item_with_article} instead.,1,0
+78,78,substitute,implicit,requires_inference,implicit,1,,implicit,implicit,implicit__indirect,N/A,N/A,explicit,depends,flexible,Actually I don't want {indirect_item_with_article}. I'll have {new_item_with_article}.,1,0
+79,79,substitute,implicit,not_mentioned,explicit,1,1,explicit,explicit,implicit__that,N/A,N/A,explicit,depends,flexible,Remove that. Add {new_item_with_article}.,1,0
+80,80,substitute,implicit,not_mentioned,implicit,1,1,implicit,explicit,implicit__that,N/A,N/A,explicit,depends,flexible,I don't want that. I want to add {new_item_with_article}.,1,0
+81,81,substitute,implicit,not_mentioned,implicit,1,1,explicit,implicit,implicit__that,N/A,N/A,explicit,depends,flexible,Drop that. I'll have {new_item_with_article}.,1,0
+82,82,substitute,implicit,requires_inference,implicit,1,1,implicit,implicit,implicit__that,N/A,N/A,explicit,depends,flexible,I don't want that. I want {new_item_with_article}.,1,0
+83,83,substitute,implicit,not_mentioned,implicit,1,1,explicit,implicit,implicit__that,N/A,N/A,explicit,depends,flexible,Forget that. I'd like {new_item_with_article} instead.,1,0
+84,84,substitute,implicit,requires_inference,implicit,1,1,implicit,implicit,implicit__that,N/A,N/A,explicit,depends,flexible,Actually I don't want that. I'll have {new_item_with_article}.,1,0
+85,85,substitute,implicit,requires_inference,implicit,1,1,implicit,implicit,implicit__that,N/A,N/A,explicit,depends,flexible,No wait. Not that. I want {new_item_with_article}.,1,0
+86,86,substitute,implicit,not_mentioned,implicit,1,1,implicit,explicit,implicit__that,N/A,N/A,explicit,depends,flexible,Wait. I don't want that. Add {new_item_with_article}.,1,0
+87,87,substitute,implicit,requires_inference,implicit,1,1,implicit,implicit,implicit__that,N/A,N/A,explicit,depends,flexible,Wait. Not that. I want {new_item_with_article}.,1,0
+88,88,substitute,implicit,requires_inference,implicit,1,1,implicit,implicit,implicit__that,N/A,N/A,explicit,depends,flexible,"Actually, not that. I want {new_item_with_article}.",1,0
+89,89,substitute,implicit,requires_inference,implicit,1,1,implicit,implicit,implicit__that,N/A,N/A,explicit,depends,flexible,"Hold on, not that. I want {new_item_with_article}.",1,0
+90,90,substitute,implicit,requires_inference,implicit,1,1,implicit,implicit,implicit__that,N/A,N/A,explicit,depends,flexible,No wait. Not that. I'll have {new_item_with_article}.,1,0
+91,91,substitute,implicit,requires_inference,implicit,1,1,implicit,implicit,implicit__that,N/A,N/A,explicit,depends,flexible,Wait. Not that. I'd like {new_item_with_article}.,1,0
+92,92,substitute,implicit,requires_inference,implicit,1,1,implicit,implicit,implicit__that,N/A,N/A,explicit,depends,flexible,"Actually, not that. I'll have {new_item_with_article}.",1,0
+93,93,substitute,implicit,requires_inference,implicit,1,1,implicit,implicit,implicit__that,N/A,N/A,explicit,depends,flexible,"Hold on, not that. I'd like {new_item_with_article}.",1,0
+94,94,substitute,implicit,requires_inference,implicit,1,1,implicit,implicit,implicit__that,N/A,N/A,explicit,depends,flexible,No wait. Not that. I'd like {new_item_with_article}.,1,0
+95,95,substitute,implicit,requires_inference,implicit,1,1,implicit,implicit,implicit__that,N/A,N/A,explicit,depends,flexible,Wait. Not that. Let me have {new_item_with_article}.,1,0
+96,96,substitute,implicit,requires_inference,implicit,1,1,implicit,implicit,implicit__that,N/A,N/A,explicit,depends,flexible,"Actually, not that. I'd like {new_item_with_article}.",1,0
+97,34B,substitute,implicit,requires_inference,implicit,0,,,,implicit__not_mentioned,N/A,N/A,explicit,depends,flexible,Actually I want {new_item_with_article} instead.,1,0
+98,98,substitute,implicit,requires_inference,implicit,0,,,,implicit__not_mentioned,N/A,N/A,explicit,depends,flexible,Actually I'd like {new_item_with_article}.,1,0
+99,98B,substitute,implicit,requires_inference,implicit,0,,,,implicit__not_mentioned,N/A,N/A,explicit,depends,flexible,Actually I'd like {new_item_with_article} instead.,1,0
+100,100,substitute,implicit,requires_inference,implicit,0,,,,implicit__not_mentioned,N/A,N/A,explicit,depends,flexible,"Wait, no. {new_item_with_article}.",1,0
+101,100B,substitute,implicit,requires_inference,implicit,0,,,,implicit__not_mentioned,N/A,N/A,explicit,depends,flexible,"Wait, no. {new_item_with_article} instead.",1,0
+102,16B,substitute,explicit,explicitly_mentioned,explicit,0,,,,implicit__indirect,N/A,N/A,explicit,depends,flexible,I'd like to change my order. Make my {indirect_item_reference} {new_item_with_article} instead.,1,0
+103,28B,substitute,explicit,explicitly_mentioned,explicit,0,,,,implicit__indirect,N/A,N/A,explicit,depends,flexible,I'm changing my order. Make my {indirect_item_reference} {new_item_with_article} instead.,1,0
+104,104,substitute,implicit,not_mentioned,explicit,0,0,,,implicit__that,N/A,N/A,explicit,depends,flexible,"Actually, Make that {new_item_with_article}.",1,0
+105,104B,substitute,implicit,not_mentioned,explicit,0,0,,,implicit__that,N/A,N/A,explicit,depends,flexible,"Actually, Make that {new_item_with_article} instead.",1,0
+106,35B,substitute,implicit,not_mentioned,explicit,0,0,,,implicit__that,N/A,N/A,explicit,depends,flexible,Make that {new_item_with_article} instead.,1,0
+107,36B,substitute,implicit,not_mentioned,explicit,0,0,,,implicit__that,N/A,N/A,explicit,depends,flexible,"Wait, no. Make it {new_item_with_article} instead.",1,0
+108,37B,substitute,implicit,requires_inference,implicit,0,,,,implicit__not_mentioned,N/A,N/A,explicit,depends,flexible,No wait. {new_item_with_article} instead.,1,0
+109,38B,substitute,implicit,not_mentioned,explicit,0,0,,,implicit__that,N/A,N/A,explicit,depends,flexible,You know what? Make it {new_item_with_article} instead.,1,0
+110,84B,substitute,implicit,requires_inference,implicit,1,1,implicit,implicit,implicit__that,N/A,N/A,explicit,depends,flexible,Actually I don't want that. I'll have {new_item_with_article} instead.,1,0
+111,85B,substitute,implicit,requires_inference,implicit,1,1,implicit,implicit,implicit__that,N/A,N/A,explicit,depends,flexible,No wait. Not that. I want {new_item_with_article} instead.,1,0
+112,86B,substitute,implicit,not_mentioned,implicit,1,1,implicit,explicit,implicit__that,N/A,N/A,explicit,depends,flexible,Wait. I don't want that. Add {new_item_with_article} instead.,1,0
+113,87B,substitute,implicit,requires_inference,implicit,1,1,implicit,implicit,implicit__that,N/A,N/A,explicit,depends,flexible,Wait. Not that. I want {new_item_with_article} instead.,1,0
+114,88B,substitute,implicit,requires_inference,implicit,1,1,implicit,implicit,implicit__that,N/A,N/A,explicit,depends,flexible,"Actually, not that. I want {new_item_with_article} instead.",1,0
+115,89B,substitute,implicit,requires_inference,implicit,1,1,implicit,implicit,implicit__that,N/A,N/A,explicit,depends,flexible,"Hold on, not that. I want {new_item_with_article} instead.",1,0
+116,90B,substitute,implicit,requires_inference,implicit,1,1,implicit,implicit,implicit__that,N/A,N/A,explicit,depends,flexible,No wait. Not that. I'll have {new_item_with_article} instead.,1,0
+117,91B,substitute,implicit,requires_inference,implicit,1,1,implicit,implicit,implicit__that,N/A,N/A,explicit,depends,flexible,Wait. Not that. I'd like {new_item_with_article} instead.,1,0
+118,92B,substitute,implicit,requires_inference,implicit,1,1,implicit,implicit,implicit__that,N/A,N/A,explicit,depends,flexible,"Actually, not that. I'll have {new_item_with_article} instead.",1,0
+119,93B,substitute,implicit,requires_inference,implicit,1,1,implicit,implicit,implicit__that,N/A,N/A,explicit,depends,flexible,"Hold on, not that. I'd like {new_item_with_article} instead.",1,0
+120,94B,substitute,implicit,requires_inference,implicit,1,1,implicit,implicit,implicit__that,N/A,N/A,explicit,depends,flexible,No wait. Not that. I'd like {new_item_with_article} instead.,1,0
+121,95B,substitute,implicit,requires_inference,implicit,1,1,implicit,implicit,implicit__that,N/A,N/A,explicit,depends,flexible,Wait. Not that. Let me have {new_item_with_article} instead.,1,0
+122,96B,substitute,implicit,requires_inference,implicit,1,1,implicit,implicit,implicit__that,N/A,N/A,explicit,depends,flexible,"Actually, not that. I'd like {new_item_with_article} instead.",1,0
+123,123,substitute,implicit,requires_inference,implicit,0,,,,implicit__not_mentioned,N/A,N/A,explicit,depends,flexible,"Hmm, let me get {new_item_with_article} instead.",1,0
+124,124,substitute,implicit,requires_inference,implicit,0,,,,implicit__not_mentioned,N/A,N/A,explicit,depends,flexible,Hold on. I'd rather have {new_item_with_article}.,1,0

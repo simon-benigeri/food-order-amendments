@@ -1,0 +1,3886 @@
+[
+  {
+    "profile": "add_existing_different_size / target_item=implicit__indirect + new_item_size=implicit__up",
+    "profile_id": "H1",
+    "difficulty_band": "Hard",
+    "combo_key": "Lexical paraphrase / Indirect reference + Directional size inference (up)",
+    "n_implicit_drivers": 2,
+    "target_count": 10,
+    "n_unique_templates": 5,
+    "template_filter": {
+      "amendment_type": "add_existing_different_size",
+      "target_item": "implicit__indirect",
+      "new_item_size": "implicit__up"
+    },
+    "inferences": [
+      "Lexical paraphrase / Indirect reference",
+      "Directional size inference (up)"
+    ],
+    "observed_acc_all": 98.07,
+    "observed_acc_flag": 99.63,
+    "observed_n": 31,
+    "templates": [
+      {
+        "index": "79",
+        "template": "Wait. I want one more of {indirect_item_with_article}, but a bigger size."
+      },
+      {
+        "index": "80",
+        "template": "Actually, give me another of {indirect_item_with_article}. One size up though."
+      },
+      {
+        "index": "81",
+        "template": "Hold on. One more of {indirect_item_with_article}, but make it bigger."
+      },
+      {
+        "index": "82",
+        "template": "Can I get another of {indirect_item_with_article}? But in a larger size."
+      },
+      {
+        "index": "83",
+        "template": "Let me have another of {indirect_item_with_article}. But one size bigger."
+      }
+    ]
+  },
+  {
+    "profile": "add_existing_different_size / target_item=implicit__indirect + new_item_size=implicit__down",
+    "profile_id": "H2",
+    "difficulty_band": "Hard",
+    "combo_key": "Lexical paraphrase / Indirect reference + Directional size inference (down)",
+    "n_implicit_drivers": 2,
+    "target_count": 10,
+    "n_unique_templates": 5,
+    "template_filter": {
+      "amendment_type": "add_existing_different_size",
+      "target_item": "implicit__indirect",
+      "new_item_size": "implicit__down"
+    },
+    "inferences": [
+      "Lexical paraphrase / Indirect reference",
+      "Directional size inference (down)"
+    ],
+    "observed_acc_all": 94.68,
+    "observed_acc_flag": 97.9,
+    "observed_n": 30,
+    "templates": [
+      {
+        "index": "84",
+        "template": "Wait. I want one more of {indirect_item_with_article}, but a smaller size."
+      },
+      {
+        "index": "85",
+        "template": "Actually, give me another of {indirect_item_with_article}. One size down though."
+      },
+      {
+        "index": "86",
+        "template": "Hold on. One more of {indirect_item_with_article}, but make it smaller."
+      },
+      {
+        "index": "87",
+        "template": "Can I get another of {indirect_item_with_article}? But in a smaller size."
+      },
+      {
+        "index": "88",
+        "template": "Let me have another of {indirect_item_with_article}. But one size smaller."
+      }
+    ]
+  },
+  {
+    "profile": "add_existing_same_size / target_item=implicit__indirect + new_item_size=implicit",
+    "profile_id": "H3",
+    "difficulty_band": "Hard",
+    "combo_key": "Lexical paraphrase / Indirect reference + Anchor property inheritance (size)",
+    "n_implicit_drivers": 2,
+    "target_count": 10,
+    "n_unique_templates": 17,
+    "template_filter": {
+      "amendment_type": "add_existing_same_size",
+      "target_item": "implicit__indirect",
+      "new_item_size": "implicit"
+    },
+    "inferences": [
+      "Lexical paraphrase / Indirect reference",
+      "Anchor property inheritance (size)"
+    ],
+    "observed_acc_all": 95.62,
+    "observed_acc_flag": 97.92,
+    "observed_n": 22,
+    "generation_choices": {
+      "same_size": true,
+      "include_new_size": false
+    },
+    "templates": [
+      {
+        "index": "44",
+        "template": "I'm changing my order. I want to add another of {indirect_item_with_article}."
+      },
+      {
+        "index": "45",
+        "template": "I'd like to change my order. I want one more of {indirect_item_with_article}."
+      },
+      {
+        "index": "46",
+        "template": "I'm changing my order. Add another of {indirect_item_with_article}."
+      },
+      {
+        "index": "47",
+        "template": "Can I change my order? I'd like to add another of {indirect_item_with_article}."
+      },
+      {
+        "index": "48",
+        "template": "I want to add another of {indirect_item_with_article}."
+      },
+      {
+        "index": "49",
+        "template": "I'd like to add another of {indirect_item_with_article}."
+      },
+      {
+        "index": "50",
+        "template": "Add another of {indirect_item_with_article}."
+      },
+      {
+        "index": "51",
+        "template": "I want to add one more of {indirect_item_with_article}."
+      },
+      {
+        "index": "52",
+        "template": "I'm changing my order. I want one more of {indirect_item_with_article}."
+      },
+      {
+        "index": "53",
+        "template": "I'd like to change my order. Give me one more of {indirect_item_with_article}."
+      },
+      {
+        "index": "54",
+        "template": "I'm changing my order. I'll have one more of {indirect_item_with_article}. The same thing I ordered."
+      },
+      {
+        "index": "55",
+        "template": "Can I change my order? Let me have another of {indirect_item_with_article}."
+      },
+      {
+        "index": "56",
+        "template": "I want one more of {indirect_item_with_article}."
+      },
+      {
+        "index": "57",
+        "template": "I'll have one more of {indirect_item_with_article}. The same thing I ordered."
+      },
+      {
+        "index": "58",
+        "template": "Give me one more of {indirect_item_with_article}."
+      },
+      {
+        "index": "59",
+        "template": "Let me have another of {indirect_item_with_article}."
+      },
+      {
+        "index": "60",
+        "template": "I'll take one more of {indirect_item_with_article}."
+      }
+    ]
+  },
+  {
+    "profile": "add_existing_same_size / target_item=implicit__that + new_item_size=implicit",
+    "profile_id": "H4",
+    "difficulty_band": "Hard",
+    "combo_key": "Deictic reference resolution + Anchor property inheritance (size)",
+    "n_implicit_drivers": 2,
+    "target_count": 10,
+    "n_unique_templates": 10,
+    "template_filter": {
+      "amendment_type": "add_existing_same_size",
+      "target_item": "implicit__that",
+      "new_item_size": "implicit"
+    },
+    "inferences": [
+      "Deictic reference resolution",
+      "Anchor property inheritance (size)"
+    ],
+    "observed_acc_all": 45.87,
+    "observed_acc_flag": 53.57,
+    "observed_n": 4,
+    "generation_choices": {
+      "same_size": true,
+      "include_new_size": false
+    },
+    "constraints": {
+      "recency_heuristic": true,
+      "n_recency_templates": 10,
+      "n_total_templates": 10
+    },
+    "templates": [
+      {
+        "index": "61",
+        "template": "I'll have another one of {that_those}.",
+        "recency_heuristic": true
+      },
+      {
+        "index": "62",
+        "template": "Give me another order of {that_those}.",
+        "recency_heuristic": true
+      },
+      {
+        "index": "63",
+        "template": "Can I get another of {that_those}?",
+        "recency_heuristic": true
+      },
+      {
+        "index": "64",
+        "template": "I'm changing my order. I'll have another one of {that_those}.",
+        "recency_heuristic": true
+      },
+      {
+        "index": "65",
+        "template": "Also another order of {that_those}.",
+        "recency_heuristic": true
+      },
+      {
+        "index": "66",
+        "template": "You know what? Give me another order of {that_those}.",
+        "recency_heuristic": true
+      },
+      {
+        "index": "67",
+        "template": "Actually, I'll take another order of {that_those}.",
+        "recency_heuristic": true
+      },
+      {
+        "index": "68",
+        "template": "Hold on. One more order of {that_those}.",
+        "recency_heuristic": true
+      },
+      {
+        "index": "69",
+        "template": "Wait. I also want another order of {that_those}.",
+        "recency_heuristic": true
+      },
+      {
+        "index": "70",
+        "template": "Oh, and another order of {that_those} too.",
+        "recency_heuristic": true
+      }
+    ]
+  },
+  {
+    "profile": "modify_size / target_item=implicit__indirect + target_field_value=implicit__up",
+    "profile_id": "H5",
+    "difficulty_band": "Hard",
+    "combo_key": "Lexical paraphrase / Indirect reference + Directional size inference (up)",
+    "n_implicit_drivers": 2,
+    "target_count": 10,
+    "n_unique_templates": 8,
+    "template_filter": {
+      "amendment_type": "modify_size",
+      "target_item": "implicit__indirect",
+      "target_field_value": "implicit__up"
+    },
+    "inferences": [
+      "Lexical paraphrase / Indirect reference",
+      "Directional size inference (up)"
+    ],
+    "observed_acc_all": 98.07,
+    "observed_acc_flag": 99.63,
+    "observed_n": 31,
+    "templates": [
+      {
+        "index": "54",
+        "template": "Go up a size on {indirect_item_with_article}."
+      },
+      {
+        "index": "56",
+        "template": "Bump {indirect_item_with_article} up a size."
+      },
+      {
+        "index": "57",
+        "template": "Size {indirect_item_with_article} up."
+      },
+      {
+        "index": "66",
+        "template": "I want {indirect_item_with_article} in a larger size."
+      },
+      {
+        "index": "68",
+        "template": "Make {indirect_item_with_article} one size larger."
+      },
+      {
+        "index": "70",
+        "template": "Let me get {indirect_item_with_article} in a bigger size."
+      },
+      {
+        "index": "72",
+        "template": "Actually, a larger size for {indirect_item_with_article}."
+      },
+      {
+        "index": "82",
+        "template": "Actually, a bigger size for {indirect_item_with_article}."
+      }
+    ]
+  },
+  {
+    "profile": "modify_size / target_item=implicit__indirect + target_field_value=implicit__down",
+    "profile_id": "H6",
+    "difficulty_band": "Hard",
+    "combo_key": "Lexical paraphrase / Indirect reference + Directional size inference (down)",
+    "n_implicit_drivers": 2,
+    "target_count": 10,
+    "n_unique_templates": 6,
+    "template_filter": {
+      "amendment_type": "modify_size",
+      "target_item": "implicit__indirect",
+      "target_field_value": "implicit__down"
+    },
+    "inferences": [
+      "Lexical paraphrase / Indirect reference",
+      "Directional size inference (down)"
+    ],
+    "observed_acc_all": 94.68,
+    "observed_acc_flag": 97.9,
+    "observed_n": 30,
+    "templates": [
+      {
+        "index": "55",
+        "template": "Go down a size on {indirect_item_with_article}."
+      },
+      {
+        "index": "58",
+        "template": "Size {indirect_item_with_article} down."
+      },
+      {
+        "index": "67",
+        "template": "I want {indirect_item_with_article} in a smaller size."
+      },
+      {
+        "index": "69",
+        "template": "Make {indirect_item_with_article} one size smaller."
+      },
+      {
+        "index": "71",
+        "template": "Actually, a smaller size for {indirect_item_with_article}."
+      },
+      {
+        "index": "83",
+        "template": "Let me get {indirect_item_with_article} in a smaller size."
+      }
+    ]
+  },
+  {
+    "profile": "substitute / target_item=implicit__indirect + new_item_size=implicit",
+    "profile_id": "H7",
+    "difficulty_band": "Hard",
+    "combo_key": "Lexical paraphrase / Indirect reference + Anchor property inheritance (size)",
+    "n_implicit_drivers": 2,
+    "target_count": 10,
+    "n_unique_templates": 20,
+    "template_filter": {
+      "amendment_type": "substitute",
+      "target_item": "implicit__indirect",
+      "new_item_size": "implicit"
+    },
+    "inferences": [
+      "Lexical paraphrase / Indirect reference",
+      "Anchor property inheritance (size)"
+    ],
+    "observed_acc_all": 95.62,
+    "observed_acc_flag": 97.92,
+    "observed_n": 22,
+    "generation_choices": {
+      "same_size": true,
+      "include_new_size": false
+    },
+    "templates": [
+      {
+        "index": "15",
+        "template": "I'm changing my order. Replace my {indirect_item_reference} with {new_item_with_article}."
+      },
+      {
+        "index": "16",
+        "template": "I'd like to change my order. Make my {indirect_item_reference} {new_item_with_article}."
+      },
+      {
+        "index": "21",
+        "template": "I'm changing my {indirect_item_reference}. Make that {new_item_with_article} instead."
+      },
+      {
+        "index": "22",
+        "template": "I don't want that actually. For my {indirect_item_reference} I'll have {new_item_with_article} instead."
+      },
+      {
+        "index": "23",
+        "template": "No wait. Let me change {indirect_item_with_article}. I want {new_item_with_article} instead."
+      },
+      {
+        "index": "24",
+        "template": "Uhm...actually replace my {indirect_item_reference} with {new_item_with_article}."
+      },
+      {
+        "index": "28",
+        "template": "I'm changing my order. Make my {indirect_item_reference} {new_item_with_article}."
+      },
+      {
+        "index": "29",
+        "template": "Actually not {indirect_item_with_article}. I want {new_item_with_article}."
+      },
+      {
+        "index": "30",
+        "template": "Change {indirect_item_with_article} to {new_item_with_article}."
+      },
+      {
+        "index": "31",
+        "template": "Wait, no. Make {indirect_item_with_article} {new_item_with_article}."
+      },
+      {
+        "index": "32",
+        "template": "No wait. {new_item_with_article} instead of my {indirect_item_reference}."
+      },
+      {
+        "index": "33",
+        "template": "You know what? Make my {indirect_item_reference} {new_item_with_article} instead."
+      },
+      {
+        "index": "73",
+        "template": "Remove {indirect_item_with_article}. Add {new_item_with_article}."
+      },
+      {
+        "index": "74",
+        "template": "I don't want {indirect_item_with_article}. I want to add {new_item_with_article}."
+      },
+      {
+        "index": "75",
+        "template": "Drop {indirect_item_with_article}. I'll have {new_item_with_article}."
+      },
+      {
+        "index": "76",
+        "template": "I don't want {indirect_item_with_article}. I want {new_item_with_article}."
+      },
+      {
+        "index": "77",
+        "template": "Forget {indirect_item_with_article}. I'd like {new_item_with_article} instead."
+      },
+      {
+        "index": "78",
+        "template": "Actually I don't want {indirect_item_with_article}. I'll have {new_item_with_article}."
+      },
+      {
+        "index": "102",
+        "template": "I'd like to change my order. Make my {indirect_item_reference} {new_item_with_article} instead.",
+        "index_map": "16B"
+      },
+      {
+        "index": "103",
+        "template": "I'm changing my order. Make my {indirect_item_reference} {new_item_with_article} instead.",
+        "index_map": "28B"
+      }
+    ]
+  },
+  {
+    "profile": "substitute / target_item=implicit__not_mentioned + new_item_size=implicit",
+    "profile_id": "H8",
+    "difficulty_band": "Hard",
+    "combo_key": "Zero anaphora / Ellipsis + Anchor property inheritance (size)",
+    "n_implicit_drivers": 2,
+    "target_count": 10,
+    "n_unique_templates": 11,
+    "template_filter": {
+      "amendment_type": "substitute",
+      "target_item": "implicit__not_mentioned",
+      "new_item_size": "implicit"
+    },
+    "inferences": [
+      "Zero anaphora / Ellipsis",
+      "Anchor property inheritance (size)"
+    ],
+    "generation_choices": {
+      "same_size": true,
+      "include_new_size": false
+    },
+    "constraints": {
+      "use_item_similarity_map": true
+    },
+    "templates": [
+      {
+        "index": "20",
+        "template": "I'm changing part of my order. I want {new_item_with_article} instead."
+      },
+      {
+        "index": "34",
+        "template": "Actually I want {new_item_with_article}."
+      },
+      {
+        "index": "37",
+        "template": "No wait. {new_item_with_article}."
+      },
+      {
+        "index": "97",
+        "template": "Actually I want {new_item_with_article} instead.",
+        "index_map": "34B"
+      },
+      {
+        "index": "98",
+        "template": "Actually I'd like {new_item_with_article}."
+      },
+      {
+        "index": "99",
+        "template": "Actually I'd like {new_item_with_article} instead.",
+        "index_map": "98B"
+      },
+      {
+        "index": "100",
+        "template": "Wait, no. {new_item_with_article}."
+      },
+      {
+        "index": "101",
+        "template": "Wait, no. {new_item_with_article} instead.",
+        "index_map": "100B"
+      },
+      {
+        "index": "108",
+        "template": "No wait. {new_item_with_article} instead.",
+        "index_map": "37B"
+      },
+      {
+        "index": "123",
+        "template": "Hmm, let me get {new_item_with_article} instead."
+      },
+      {
+        "index": "124",
+        "template": "Hold on. I'd rather have {new_item_with_article}."
+      }
+    ]
+  },
+  {
+    "profile": "substitute / target_item=implicit__that + new_item_size=implicit",
+    "profile_id": "H9",
+    "difficulty_band": "Hard",
+    "combo_key": "Deictic reference resolution + Anchor property inheritance (size)",
+    "n_implicit_drivers": 2,
+    "target_count": 10,
+    "n_unique_templates": 45,
+    "template_filter": {
+      "amendment_type": "substitute",
+      "target_item": "implicit__that",
+      "new_item_size": "implicit"
+    },
+    "inferences": [
+      "Deictic reference resolution",
+      "Anchor property inheritance (size)"
+    ],
+    "observed_acc_all": 45.87,
+    "observed_acc_flag": 53.57,
+    "observed_n": 4,
+    "generation_choices": {
+      "same_size": true,
+      "include_new_size": false
+    },
+    "constraints": {
+      "recency_heuristic": true,
+      "n_recency_templates": 33,
+      "n_total_templates": 45
+    },
+    "templates": [
+      {
+        "index": "17",
+        "template": "I'm changing my order. Make that {new_item_with_article} instead.",
+        "recency_heuristic": true
+      },
+      {
+        "index": "18",
+        "template": "I'm changing part of my order. Replace that with {new_item_with_article}."
+      },
+      {
+        "index": "19",
+        "template": "I'd like to change something in my order. Make that {new_item_with_article} instead."
+      },
+      {
+        "index": "25",
+        "template": "I don't want that item in my order actually. I'll have {new_item_with_article} instead."
+      },
+      {
+        "index": "26",
+        "template": "No wait. Let me change that. I want {new_item_with_article} instead.",
+        "recency_heuristic": true
+      },
+      {
+        "index": "27",
+        "template": "Uhm...actually replace that with {new_item_with_article}."
+      },
+      {
+        "index": "35",
+        "template": "Make that {new_item_with_article}."
+      },
+      {
+        "index": "36",
+        "template": "Wait, no. Make it {new_item_with_article}."
+      },
+      {
+        "index": "38",
+        "template": "You know what? Make it {new_item_with_article}."
+      },
+      {
+        "index": "79",
+        "template": "Remove that. Add {new_item_with_article}.",
+        "recency_heuristic": true
+      },
+      {
+        "index": "80",
+        "template": "I don't want that. I want to add {new_item_with_article}.",
+        "recency_heuristic": true
+      },
+      {
+        "index": "81",
+        "template": "Drop that. I'll have {new_item_with_article}.",
+        "recency_heuristic": true
+      },
+      {
+        "index": "82",
+        "template": "I don't want that. I want {new_item_with_article}.",
+        "recency_heuristic": true
+      },
+      {
+        "index": "83",
+        "template": "Forget that. I'd like {new_item_with_article} instead.",
+        "recency_heuristic": true
+      },
+      {
+        "index": "84",
+        "template": "Actually I don't want that. I'll have {new_item_with_article}.",
+        "recency_heuristic": true
+      },
+      {
+        "index": "85",
+        "template": "No wait. Not that. I want {new_item_with_article}.",
+        "recency_heuristic": true
+      },
+      {
+        "index": "86",
+        "template": "Wait. I don't want that. Add {new_item_with_article}.",
+        "recency_heuristic": true
+      },
+      {
+        "index": "87",
+        "template": "Wait. Not that. I want {new_item_with_article}.",
+        "recency_heuristic": true
+      },
+      {
+        "index": "88",
+        "template": "Actually, not that. I want {new_item_with_article}.",
+        "recency_heuristic": true
+      },
+      {
+        "index": "89",
+        "template": "Hold on, not that. I want {new_item_with_article}.",
+        "recency_heuristic": true
+      },
+      {
+        "index": "90",
+        "template": "No wait. Not that. I'll have {new_item_with_article}.",
+        "recency_heuristic": true
+      },
+      {
+        "index": "91",
+        "template": "Wait. Not that. I'd like {new_item_with_article}.",
+        "recency_heuristic": true
+      },
+      {
+        "index": "92",
+        "template": "Actually, not that. I'll have {new_item_with_article}.",
+        "recency_heuristic": true
+      },
+      {
+        "index": "93",
+        "template": "Hold on, not that. I'd like {new_item_with_article}.",
+        "recency_heuristic": true
+      },
+      {
+        "index": "94",
+        "template": "No wait. Not that. I'd like {new_item_with_article}.",
+        "recency_heuristic": true
+      },
+      {
+        "index": "95",
+        "template": "Wait. Not that. Let me have {new_item_with_article}.",
+        "recency_heuristic": true
+      },
+      {
+        "index": "96",
+        "template": "Actually, not that. I'd like {new_item_with_article}.",
+        "recency_heuristic": true
+      },
+      {
+        "index": "104",
+        "template": "Actually, Make that {new_item_with_article}."
+      },
+      {
+        "index": "105",
+        "template": "Actually, Make that {new_item_with_article} instead.",
+        "index_map": "104B"
+      },
+      {
+        "index": "106",
+        "template": "Make that {new_item_with_article} instead.",
+        "index_map": "35B"
+      },
+      {
+        "index": "107",
+        "template": "Wait, no. Make it {new_item_with_article} instead.",
+        "index_map": "36B"
+      },
+      {
+        "index": "109",
+        "template": "You know what? Make it {new_item_with_article} instead.",
+        "index_map": "38B"
+      },
+      {
+        "index": "110",
+        "template": "Actually I don't want that. I'll have {new_item_with_article} instead.",
+        "index_map": "84B",
+        "recency_heuristic": true
+      },
+      {
+        "index": "111",
+        "template": "No wait. Not that. I want {new_item_with_article} instead.",
+        "index_map": "85B",
+        "recency_heuristic": true
+      },
+      {
+        "index": "112",
+        "template": "Wait. I don't want that. Add {new_item_with_article} instead.",
+        "index_map": "86B",
+        "recency_heuristic": true
+      },
+      {
+        "index": "113",
+        "template": "Wait. Not that. I want {new_item_with_article} instead.",
+        "index_map": "87B",
+        "recency_heuristic": true
+      },
+      {
+        "index": "114",
+        "template": "Actually, not that. I want {new_item_with_article} instead.",
+        "index_map": "88B",
+        "recency_heuristic": true
+      },
+      {
+        "index": "115",
+        "template": "Hold on, not that. I want {new_item_with_article} instead.",
+        "index_map": "89B",
+        "recency_heuristic": true
+      },
+      {
+        "index": "116",
+        "template": "No wait. Not that. I'll have {new_item_with_article} instead.",
+        "index_map": "90B",
+        "recency_heuristic": true
+      },
+      {
+        "index": "117",
+        "template": "Wait. Not that. I'd like {new_item_with_article} instead.",
+        "index_map": "91B",
+        "recency_heuristic": true
+      },
+      {
+        "index": "118",
+        "template": "Actually, not that. I'll have {new_item_with_article} instead.",
+        "index_map": "92B",
+        "recency_heuristic": true
+      },
+      {
+        "index": "119",
+        "template": "Hold on, not that. I'd like {new_item_with_article} instead.",
+        "index_map": "93B",
+        "recency_heuristic": true
+      },
+      {
+        "index": "120",
+        "template": "No wait. Not that. I'd like {new_item_with_article} instead.",
+        "index_map": "94B",
+        "recency_heuristic": true
+      },
+      {
+        "index": "121",
+        "template": "Wait. Not that. Let me have {new_item_with_article} instead.",
+        "index_map": "95B",
+        "recency_heuristic": true
+      },
+      {
+        "index": "122",
+        "template": "Actually, not that. I'd like {new_item_with_article} instead.",
+        "index_map": "96B",
+        "recency_heuristic": true
+      }
+    ]
+  },
+  {
+    "profile": "add_existing_different_size / target_item=explicit + new_item_size=implicit__up",
+    "profile_id": "M1",
+    "difficulty_band": "Moderate",
+    "combo_key": "Directional size inference (up)",
+    "n_implicit_drivers": 1,
+    "target_count": 8,
+    "n_unique_templates": 5,
+    "template_filter": {
+      "amendment_type": "add_existing_different_size",
+      "target_item": "explicit",
+      "new_item_size": "implicit__up"
+    },
+    "inferences": [
+      "Directional size inference (up)"
+    ],
+    "observed_acc_all": 98.5,
+    "observed_acc_flag": 98.93,
+    "observed_n": 32,
+    "templates": [
+      {
+        "index": "69",
+        "template": "Wait. I want another {name}, but one size bigger."
+      },
+      {
+        "index": "70",
+        "template": "Actually, give me another {name}. But a bigger size."
+      },
+      {
+        "index": "71",
+        "template": "Hold on. One more {name}, but make it a size up."
+      },
+      {
+        "index": "72",
+        "template": "Can I get another {name}? But in a bigger size."
+      },
+      {
+        "index": "73",
+        "template": "You know what? Another {name}, but one size larger."
+      }
+    ]
+  },
+  {
+    "profile": "add_existing_different_size / target_item=explicit + new_item_size=implicit__down",
+    "profile_id": "M2",
+    "difficulty_band": "Moderate",
+    "combo_key": "Directional size inference (down)",
+    "n_implicit_drivers": 1,
+    "target_count": 8,
+    "n_unique_templates": 5,
+    "template_filter": {
+      "amendment_type": "add_existing_different_size",
+      "target_item": "explicit",
+      "new_item_size": "implicit__down"
+    },
+    "inferences": [
+      "Directional size inference (down)"
+    ],
+    "observed_acc_all": 98.14,
+    "observed_acc_flag": 99.33,
+    "observed_n": 30,
+    "templates": [
+      {
+        "index": "74",
+        "template": "Wait. I want another {name}, but one size smaller."
+      },
+      {
+        "index": "75",
+        "template": "Actually, give me another {name}. But a smaller size."
+      },
+      {
+        "index": "76",
+        "template": "Hold on. One more {name}, but make it a size down."
+      },
+      {
+        "index": "77",
+        "template": "Can I get another {name}? But in a smaller size."
+      },
+      {
+        "index": "78",
+        "template": "You know what? Another {name}, but one size smaller."
+      }
+    ]
+  },
+  {
+    "profile": "add_existing_different_size / target_item=implicit__indirect + new_item_size=explicit",
+    "profile_id": "M3",
+    "difficulty_band": "Moderate",
+    "combo_key": "Lexical paraphrase / Indirect reference",
+    "n_implicit_drivers": 1,
+    "target_count": 8,
+    "n_unique_templates": 29,
+    "template_filter": {
+      "amendment_type": "add_existing_different_size",
+      "target_item": "implicit__indirect",
+      "new_item_size": "explicit"
+    },
+    "inferences": [
+      "Lexical paraphrase / Indirect reference"
+    ],
+    "observed_acc_all": 97.22,
+    "observed_acc_flag": 99.2,
+    "observed_n": 61,
+    "generation_choices": {
+      "include_new_size": true
+    },
+    "templates": [
+      {
+        "index": "30",
+        "template": "I'm changing my order. I want to add another of {indirect_item_with_article}, but make that {size}."
+      },
+      {
+        "index": "31",
+        "template": "I'd like to change my order. I want to add a {size} {indirect_item_reference}."
+      },
+      {
+        "index": "32",
+        "template": "Can I change my order? I'd like to add an extra of {indirect_item_with_article}. {size} please."
+      },
+      {
+        "index": "33",
+        "template": "I'm changing my order. I want one more of {indirect_item_with_article}. Make that {size}."
+      },
+      {
+        "index": "34",
+        "template": "I'd like to change my order. Give me one more of {indirect_item_with_article}. Make that {size}."
+      },
+      {
+        "index": "35",
+        "template": "I'm changing my order. I'll have one more of {indirect_item_with_article}. {size} please."
+      },
+      {
+        "index": "36",
+        "template": "I want to add another of {indirect_item_with_article}. Make that {size} though."
+      },
+      {
+        "index": "37",
+        "template": "I'd like to add an extra of {indirect_item_with_article}. {size} please."
+      },
+      {
+        "index": "38",
+        "template": "I want to add a {size} {indirect_item_reference} to my order."
+      },
+      {
+        "index": "39",
+        "template": "I'd like to add a {size} {indirect_item_reference}."
+      },
+      {
+        "index": "40",
+        "template": "I want one more of {indirect_item_with_article}. Make that {size}."
+      },
+      {
+        "index": "41",
+        "template": "I'd like one more of {indirect_item_with_article}. Make that {size}."
+      },
+      {
+        "index": "42",
+        "template": "Give me one more of {indirect_item_with_article}. Make that {size}."
+      },
+      {
+        "index": "43",
+        "template": "I'll have one more of {indirect_item_with_article}. {size} please."
+      },
+      {
+        "index": "44",
+        "template": "I'm changing my order. Let me have another of {indirect_item_with_article}, but make that {size}."
+      },
+      {
+        "index": "45",
+        "template": "I'd like to change my order. Give me one more of {indirect_item_with_article}. {size}."
+      },
+      {
+        "index": "46",
+        "template": "I'm changing my order. Also give me a {size} {indirect_item_reference}."
+      },
+      {
+        "index": "47",
+        "template": "Can I change my order? Let me also have a {size} {indirect_item_reference}."
+      },
+      {
+        "index": "48",
+        "template": "I'd like to change my order. I'll have one more of {indirect_item_with_article}. {size} please."
+      },
+      {
+        "index": "49",
+        "template": "I'm changing my order. One more of {indirect_item_with_article}. But make that {size}."
+      },
+      {
+        "index": "50",
+        "template": "Can I change my order? Give me one more of {indirect_item_with_article}. Make that {size}."
+      },
+      {
+        "index": "51",
+        "template": "Let me have another of {indirect_item_with_article}, but make that {size}."
+      },
+      {
+        "index": "52",
+        "template": "Give me one more of {indirect_item_with_article}. {size}."
+      },
+      {
+        "index": "53",
+        "template": "Give me one more of {indirect_item_with_article}. A {size} one."
+      },
+      {
+        "index": "54",
+        "template": "Also give me a {size} {indirect_item_reference}."
+      },
+      {
+        "index": "55",
+        "template": "Let me also have a {size} {indirect_item_reference}."
+      },
+      {
+        "index": "56",
+        "template": "Wait there's more. One more of {indirect_item_with_article}. Make that {size}."
+      },
+      {
+        "index": "57",
+        "template": "One more of {indirect_item_with_article}. But make that {size}."
+      },
+      {
+        "index": "58",
+        "template": "Let me have one more of {indirect_item_with_article}. Make that {size}."
+      }
+    ]
+  },
+  {
+    "profile": "add_existing_different_size / target_item=implicit__that + new_item_size=explicit",
+    "profile_id": "M4",
+    "difficulty_band": "Moderate",
+    "combo_key": "Deictic reference resolution",
+    "n_implicit_drivers": 1,
+    "target_count": 8,
+    "n_unique_templates": 10,
+    "template_filter": {
+      "amendment_type": "add_existing_different_size",
+      "target_item": "implicit__that",
+      "new_item_size": "explicit"
+    },
+    "inferences": [
+      "Deictic reference resolution"
+    ],
+    "observed_acc_all": 73.82,
+    "observed_acc_flag": 83.81,
+    "observed_n": 9,
+    "generation_choices": {
+      "include_new_size": true
+    },
+    "constraints": {
+      "recency_heuristic": true,
+      "n_recency_templates": 10,
+      "n_total_templates": 10
+    },
+    "templates": [
+      {
+        "index": "59",
+        "template": "I'll have another one of {that_those}. Make that {size}.",
+        "recency_heuristic": true
+      },
+      {
+        "index": "60",
+        "template": "Give me another order of {that_those}, but {size}.",
+        "recency_heuristic": true
+      },
+      {
+        "index": "61",
+        "template": "Can I get another of {that_those}? {size} please.",
+        "recency_heuristic": true
+      },
+      {
+        "index": "62",
+        "template": "I'm changing my order. Another one of {that_those}, but make that {size}.",
+        "recency_heuristic": true
+      },
+      {
+        "index": "63",
+        "template": "Also another one of {that_those}. {size} please.",
+        "recency_heuristic": true
+      },
+      {
+        "index": "64",
+        "template": "Actually, another order of {that_those}. But {size} this time.",
+        "recency_heuristic": true
+      },
+      {
+        "index": "65",
+        "template": "You know what? One more order of {that_those}. {size} though.",
+        "recency_heuristic": true
+      },
+      {
+        "index": "66",
+        "template": "Hold on. Give me another order of {that_those}. Make it {size}.",
+        "recency_heuristic": true
+      },
+      {
+        "index": "67",
+        "template": "Wait. I want another order of {that_those}, but {size}.",
+        "recency_heuristic": true
+      },
+      {
+        "index": "68",
+        "template": "Oh, one more order of {that_those}. {size} please.",
+        "recency_heuristic": true
+      }
+    ]
+  },
+  {
+    "profile": "add_existing_same_size / target_item=explicit + new_item_size=implicit",
+    "profile_id": "M5",
+    "difficulty_band": "Moderate",
+    "combo_key": "Anchor property inheritance (size)",
+    "n_implicit_drivers": 1,
+    "target_count": 8,
+    "n_unique_templates": 29,
+    "template_filter": {
+      "amendment_type": "add_existing_same_size",
+      "target_item": "explicit",
+      "new_item_size": "implicit"
+    },
+    "inferences": [
+      "Anchor property inheritance (size)"
+    ],
+    "observed_acc_all": 72.11,
+    "observed_acc_flag": 76.33,
+    "observed_n": 28,
+    "generation_choices": {
+      "same_size": true,
+      "include_new_size": false
+    },
+    "templates": [
+      {
+        "index": "1",
+        "template": "I'd like to change my order. I want to add {item_with_article}."
+      },
+      {
+        "index": "2",
+        "template": "I'm changing my order. I'd like to add {item_with_article} to my order."
+      },
+      {
+        "index": "5",
+        "template": "I'd like to add {item_with_article} to my order."
+      },
+      {
+        "index": "6",
+        "template": "I want to add {item_with_article}."
+      },
+      {
+        "index": "10",
+        "template": "I'd like to change my order. Also give me {item_with_article}."
+      },
+      {
+        "index": "11",
+        "template": "I'm changing my order. Let me also have {item_with_article}."
+      },
+      {
+        "index": "18",
+        "template": "Also give me {item_with_article}."
+      },
+      {
+        "index": "19",
+        "template": "Let me also have {item_with_article}."
+      },
+      {
+        "index": "20",
+        "template": "Wait there's more. I want {item_with_article}."
+      },
+      {
+        "index": "24",
+        "template": "Also {item_with_article}."
+      },
+      {
+        "index": "25",
+        "template": "I'm changing my order. I want to add another {name}."
+      },
+      {
+        "index": "26",
+        "template": "I'd like to change my order. I want to add another {name}."
+      },
+      {
+        "index": "27",
+        "template": "I'm changing my order. Add another {name}."
+      },
+      {
+        "index": "28",
+        "template": "Can I change my order? I'd like to add another {name}."
+      },
+      {
+        "index": "29",
+        "template": "I want to add another {name}."
+      },
+      {
+        "index": "30",
+        "template": "I'd like to add another {name}."
+      },
+      {
+        "index": "31",
+        "template": "Add another {name} to my order."
+      },
+      {
+        "index": "32",
+        "template": "I want to add one more {name}."
+      },
+      {
+        "index": "33",
+        "template": "I'm changing my order. Let me have another {name}."
+      },
+      {
+        "index": "34",
+        "template": "I'd like to change my order. Give me one more {name}."
+      },
+      {
+        "index": "35",
+        "template": "I'm changing my order. I'll have one more {name}."
+      },
+      {
+        "index": "36",
+        "template": "Can I change my order? Let me have another {name}."
+      },
+      {
+        "index": "37",
+        "template": "I'm changing my order. I want another {name}."
+      },
+      {
+        "index": "38",
+        "template": "Let me have another {name}."
+      },
+      {
+        "index": "39",
+        "template": "I'll have one more {name}."
+      },
+      {
+        "index": "40",
+        "template": "I want another {name}."
+      },
+      {
+        "index": "41",
+        "template": "Give me one more {name}."
+      },
+      {
+        "index": "42",
+        "template": "I'll take another {name}."
+      },
+      {
+        "index": "43",
+        "template": "Also I want {item_with_article}."
+      }
+    ]
+  },
+  {
+    "profile": "add_existing_same_size / target_item=implicit__indirect + new_item_size=explicit",
+    "profile_id": "M6",
+    "difficulty_band": "Moderate",
+    "combo_key": "Lexical paraphrase / Indirect reference",
+    "n_implicit_drivers": 1,
+    "target_count": 8,
+    "n_unique_templates": 17,
+    "template_filter": {
+      "amendment_type": "add_existing_same_size",
+      "target_item": "implicit__indirect",
+      "new_item_size": "explicit"
+    },
+    "inferences": [
+      "Lexical paraphrase / Indirect reference"
+    ],
+    "observed_acc_all": 97.22,
+    "observed_acc_flag": 99.2,
+    "observed_n": 61,
+    "generation_choices": {
+      "include_new_size": true
+    },
+    "templates": [
+      {
+        "index": "44",
+        "template": "I'm changing my order. I want to add another of {indirect_item_with_article}."
+      },
+      {
+        "index": "45",
+        "template": "I'd like to change my order. I want one more of {indirect_item_with_article}."
+      },
+      {
+        "index": "46",
+        "template": "I'm changing my order. Add another of {indirect_item_with_article}."
+      },
+      {
+        "index": "47",
+        "template": "Can I change my order? I'd like to add another of {indirect_item_with_article}."
+      },
+      {
+        "index": "48",
+        "template": "I want to add another of {indirect_item_with_article}."
+      },
+      {
+        "index": "49",
+        "template": "I'd like to add another of {indirect_item_with_article}."
+      },
+      {
+        "index": "50",
+        "template": "Add another of {indirect_item_with_article}."
+      },
+      {
+        "index": "51",
+        "template": "I want to add one more of {indirect_item_with_article}."
+      },
+      {
+        "index": "52",
+        "template": "I'm changing my order. I want one more of {indirect_item_with_article}."
+      },
+      {
+        "index": "53",
+        "template": "I'd like to change my order. Give me one more of {indirect_item_with_article}."
+      },
+      {
+        "index": "54",
+        "template": "I'm changing my order. I'll have one more of {indirect_item_with_article}. The same thing I ordered."
+      },
+      {
+        "index": "55",
+        "template": "Can I change my order? Let me have another of {indirect_item_with_article}."
+      },
+      {
+        "index": "56",
+        "template": "I want one more of {indirect_item_with_article}."
+      },
+      {
+        "index": "57",
+        "template": "I'll have one more of {indirect_item_with_article}. The same thing I ordered."
+      },
+      {
+        "index": "58",
+        "template": "Give me one more of {indirect_item_with_article}."
+      },
+      {
+        "index": "59",
+        "template": "Let me have another of {indirect_item_with_article}."
+      },
+      {
+        "index": "60",
+        "template": "I'll take one more of {indirect_item_with_article}."
+      }
+    ]
+  },
+  {
+    "profile": "delete / target_item=implicit__indirect",
+    "profile_id": "M7",
+    "difficulty_band": "Moderate",
+    "combo_key": "Lexical paraphrase / Indirect reference",
+    "n_implicit_drivers": 1,
+    "target_count": 8,
+    "n_unique_templates": 24,
+    "template_filter": {
+      "amendment_type": "delete",
+      "target_item": "implicit__indirect"
+    },
+    "inferences": [
+      "Lexical paraphrase / Indirect reference"
+    ],
+    "observed_acc_all": 97.22,
+    "observed_acc_flag": 99.2,
+    "observed_n": 61,
+    "templates": [
+      {
+        "index": "22",
+        "template": "Remove {indirect_item_with_article} from my order."
+      },
+      {
+        "index": "23",
+        "template": "Forget {indirect_item_with_article}."
+      },
+      {
+        "index": "24",
+        "template": "Uhm...actually remove {indirect_item_with_article} from my order."
+      },
+      {
+        "index": "25",
+        "template": "No wait. I don't want {indirect_item_with_article}. Remove it from my order."
+      },
+      {
+        "index": "26",
+        "template": "I don't want that actually. No {indirect_item_reference}."
+      },
+      {
+        "index": "27",
+        "template": "I'm changing my order. I don't want {indirect_item_with_article}."
+      },
+      {
+        "index": "28",
+        "template": "No wait. No {indirect_item_reference}."
+      },
+      {
+        "index": "29",
+        "template": "No. I don't want {indirect_item_with_article}."
+      },
+      {
+        "index": "30",
+        "template": "Actually I don't want {indirect_item_with_article}."
+      },
+      {
+        "index": "44",
+        "template": "Drop {indirect_item_with_article}."
+      },
+      {
+        "index": "45",
+        "template": "Nevermind {indirect_item_with_article}."
+      },
+      {
+        "index": "47",
+        "template": "I'd rather not get {indirect_item_with_article}."
+      },
+      {
+        "index": "48",
+        "template": "Actually, I prefer not to have {indirect_item_with_article}."
+      },
+      {
+        "index": "49",
+        "template": "I'm changing my order. Please remove {indirect_item_with_article}."
+      },
+      {
+        "index": "50",
+        "template": "I'd like to change my order. Please remove {indirect_item_with_article}."
+      },
+      {
+        "index": "51",
+        "template": "Can I change my order? Please remove {indirect_item_with_article}."
+      },
+      {
+        "index": "52",
+        "template": "Change my order. Please remove {indirect_item_with_article}."
+      },
+      {
+        "index": "53",
+        "template": "I'd like to change my order. I don't want {indirect_item_with_article}."
+      },
+      {
+        "index": "54",
+        "template": "Can I change my order? I don't want {indirect_item_with_article}."
+      },
+      {
+        "index": "55",
+        "template": "Please remove {indirect_item_with_article} from my order."
+      },
+      {
+        "index": "56",
+        "template": "Please remove {indirect_item_with_article}."
+      },
+      {
+        "index": "57",
+        "template": "Wait. I don't want {indirect_item_with_article}."
+      },
+      {
+        "index": "58",
+        "template": "Hold on, I don't want {indirect_item_with_article}."
+      },
+      {
+        "index": "59",
+        "template": "No actually. No {indirect_item_reference}."
+      }
+    ]
+  },
+  {
+    "profile": "modify_ingredients / target_item=implicit__indirect + target_field_value=explicit",
+    "profile_id": "M8",
+    "difficulty_band": "Moderate",
+    "combo_key": "Lexical paraphrase / Indirect reference",
+    "n_implicit_drivers": 1,
+    "target_count": 8,
+    "n_unique_templates": 24,
+    "template_filter": {
+      "amendment_type": "modify_ingredients",
+      "target_item": "implicit__indirect",
+      "target_field_value": "explicit"
+    },
+    "inferences": [
+      "Lexical paraphrase / Indirect reference"
+    ],
+    "observed_acc_all": 97.22,
+    "observed_acc_flag": 99.2,
+    "observed_n": 61,
+    "templates": [
+      {
+        "index": "63",
+        "template": "I'm changing my order. Can you make sure {indirect_item_with_article} doesn't include {ingredient_list}?"
+      },
+      {
+        "index": "64",
+        "template": "Can I change my order? Let me have {indirect_item_with_article} without {ingredient_list}."
+      },
+      {
+        "index": "65",
+        "template": "Make {indirect_item_with_article} without {ingredient_list}."
+      },
+      {
+        "index": "66",
+        "template": "I don't want that actually. I want {indirect_item_with_article} without {ingredient_list}."
+      },
+      {
+        "index": "67",
+        "template": "Hold on. I'd like {indirect_item_with_article} without {ingredient_list}."
+      },
+      {
+        "index": "68",
+        "template": "I'm making a change. Remove the {ingredient_list} from {indirect_item_with_article}."
+      },
+      {
+        "index": "69",
+        "template": "Hold the {ingredient_list} on {indirect_item_with_article}."
+      },
+      {
+        "index": "70",
+        "template": "Don't add {ingredient_list} to {indirect_item_with_article}."
+      },
+      {
+        "index": "71",
+        "template": "Don't include {ingredient_list} in {indirect_item_with_article}."
+      },
+      {
+        "index": "72",
+        "template": "Please hold the {ingredient_list} on {indirect_item_with_article}."
+      },
+      {
+        "index": "73",
+        "template": "Skip the {ingredient_list} on {indirect_item_with_article}."
+      },
+      {
+        "index": "74",
+        "template": "Leave the {ingredient_list} off {indirect_item_with_article}."
+      },
+      {
+        "index": "75",
+        "template": "No {ingredient_list} on {indirect_item_with_article}."
+      },
+      {
+        "index": "76",
+        "template": "I don't want {indirect_item_with_article} with any {ingredient_list}."
+      },
+      {
+        "index": "77",
+        "template": "Can I get {indirect_item_with_article} without {ingredient_list}?"
+      },
+      {
+        "index": "78",
+        "template": "Can I change my order? I'd prefer {indirect_item_with_article} without {ingredient_list}."
+      },
+      {
+        "index": "79",
+        "template": "I'd rather have {indirect_item_with_article} without {ingredient_list}."
+      },
+      {
+        "index": "80",
+        "template": "Hold on. Is it possible to have {indirect_item_with_article} without {ingredient_list}?"
+      },
+      {
+        "index": "81",
+        "template": "I'd rather not have {ingredient_list} on {indirect_item_with_article}."
+      },
+      {
+        "index": "82",
+        "template": "I'm not a fan of {ingredient_list} on {indirect_item_with_article}."
+      },
+      {
+        "index": "83",
+        "template": "I'm changing my order. I don't really want {ingredient_list} on {indirect_item_with_article}."
+      },
+      {
+        "index": "84",
+        "template": "I'm making a change. I prefer no {ingredient_list} on {indirect_item_with_article}."
+      },
+      {
+        "index": "85",
+        "template": "I don't want that actually. No {ingredient_list} on {indirect_item_with_article}."
+      },
+      {
+        "index": "86",
+        "template": "Hold on. No {ingredient_list} on {indirect_item_with_article}."
+      }
+    ]
+  },
+  {
+    "profile": "modify_ingredients / target_item=implicit__not_mentioned + target_field_value=explicit",
+    "profile_id": "M9",
+    "difficulty_band": "Moderate",
+    "combo_key": "Zero anaphora / Ellipsis",
+    "n_implicit_drivers": 1,
+    "target_count": 8,
+    "n_unique_templates": 18,
+    "template_filter": {
+      "amendment_type": "modify_ingredients",
+      "target_item": "implicit__not_mentioned",
+      "target_field_value": "explicit"
+    },
+    "inferences": [
+      "Zero anaphora / Ellipsis"
+    ],
+    "observed_acc_all": 62.03,
+    "observed_acc_flag": 66.67,
+    "observed_n": 3,
+    "constraints": {
+      "use_item_similarity_map": true
+    },
+    "templates": [
+      {
+        "index": "87",
+        "template": "Hold on. No {ingredient_list}."
+      },
+      {
+        "index": "88",
+        "template": "Hold the {ingredient_list}."
+      },
+      {
+        "index": "89",
+        "template": "Skip the {ingredient_list}."
+      },
+      {
+        "index": "90",
+        "template": "No {ingredient_list} please."
+      },
+      {
+        "index": "91",
+        "template": "Without {ingredient_list}."
+      },
+      {
+        "index": "92",
+        "template": "Leave off the {ingredient_list}."
+      },
+      {
+        "index": "93",
+        "template": "Don't include {ingredient_list}."
+      },
+      {
+        "index": "94",
+        "template": "Can you hold the {ingredient_list}?"
+      },
+      {
+        "index": "95",
+        "template": "I don't want {ingredient_list}."
+      },
+      {
+        "index": "96",
+        "template": "I'd rather not have {ingredient_list}."
+      },
+      {
+        "index": "97",
+        "template": "Can I change my order? I'm not a fan of {ingredient_list}."
+      },
+      {
+        "index": "98",
+        "template": "I prefer to have no {ingredient_list}."
+      },
+      {
+        "index": "99",
+        "template": "I don't want that actually. No {ingredient_list}."
+      },
+      {
+        "index": "100",
+        "template": "Wait. I'm making a change. No {ingredient_list}."
+      },
+      {
+        "index": "101",
+        "template": "You know what? No {ingredient_list}."
+      },
+      {
+        "index": "102",
+        "template": "I don't want that actually. On second thought, hold the {ingredient_list}."
+      },
+      {
+        "index": "103",
+        "template": "Can you make sure there's no {ingredient_list}?"
+      },
+      {
+        "index": "104",
+        "template": "Don't add {ingredient_list}."
+      }
+    ]
+  },
+  {
+    "profile": "modify_ingredients / target_item=implicit__that + target_field_value=explicit",
+    "profile_id": "M10",
+    "difficulty_band": "Moderate",
+    "combo_key": "Deictic reference resolution",
+    "n_implicit_drivers": 1,
+    "target_count": 8,
+    "n_unique_templates": 24,
+    "template_filter": {
+      "amendment_type": "modify_ingredients",
+      "target_item": "implicit__that",
+      "target_field_value": "explicit"
+    },
+    "inferences": [
+      "Deictic reference resolution"
+    ],
+    "observed_acc_all": 73.82,
+    "observed_acc_flag": 83.81,
+    "observed_n": 9,
+    "templates": [
+      {
+        "index": "39",
+        "template": "I'm changing my order. Can you make sure that doesn't include {ingredient_list}?"
+      },
+      {
+        "index": "40",
+        "template": "Can I change my order? Let me have that without {ingredient_list}."
+      },
+      {
+        "index": "41",
+        "template": "Make that without {ingredient_list}."
+      },
+      {
+        "index": "42",
+        "template": "I don't want that actually. I want that without {ingredient_list}."
+      },
+      {
+        "index": "43",
+        "template": "Hold on. I'd like that without {ingredient_list}."
+      },
+      {
+        "index": "44",
+        "template": "I'm making a change. Remove the {ingredient_list} from that."
+      },
+      {
+        "index": "45",
+        "template": "Hold the {ingredient_list} on that."
+      },
+      {
+        "index": "46",
+        "template": "Don't add {ingredient_list} to that."
+      },
+      {
+        "index": "47",
+        "template": "Don't include {ingredient_list} in that."
+      },
+      {
+        "index": "48",
+        "template": "Please hold the {ingredient_list} on that."
+      },
+      {
+        "index": "49",
+        "template": "Skip the {ingredient_list} on that."
+      },
+      {
+        "index": "50",
+        "template": "Leave the {ingredient_list} off that."
+      },
+      {
+        "index": "51",
+        "template": "No {ingredient_list} on that."
+      },
+      {
+        "index": "52",
+        "template": "I don't want that with any {ingredient_list}."
+      },
+      {
+        "index": "53",
+        "template": "Can I get that without {ingredient_list}?"
+      },
+      {
+        "index": "54",
+        "template": "Can I change my order? I'd prefer that without {ingredient_list}."
+      },
+      {
+        "index": "55",
+        "template": "I'd rather have that without {ingredient_list}."
+      },
+      {
+        "index": "56",
+        "template": "Hold on. Is it possible to have that without {ingredient_list}?"
+      },
+      {
+        "index": "57",
+        "template": "I'd rather not have {ingredient_list} on that."
+      },
+      {
+        "index": "58",
+        "template": "I'm not a fan of {ingredient_list} on that."
+      },
+      {
+        "index": "59",
+        "template": "I'm changing my order. I don't really want {ingredient_list} on that."
+      },
+      {
+        "index": "60",
+        "template": "I'm making a change. I prefer no {ingredient_list} on that."
+      },
+      {
+        "index": "61",
+        "template": "I don't want that actually. No {ingredient_list} on that."
+      },
+      {
+        "index": "62",
+        "template": "Hold on. No {ingredient_list} on that."
+      }
+    ]
+  },
+  {
+    "profile": "modify_size / target_item=explicit + target_field_value=implicit__up",
+    "profile_id": "M11",
+    "difficulty_band": "Moderate",
+    "combo_key": "Directional size inference (up)",
+    "n_implicit_drivers": 1,
+    "target_count": 8,
+    "n_unique_templates": 8,
+    "template_filter": {
+      "amendment_type": "modify_size",
+      "target_item": "explicit",
+      "target_field_value": "implicit__up"
+    },
+    "inferences": [
+      "Directional size inference (up)"
+    ],
+    "observed_acc_all": 98.5,
+    "observed_acc_flag": 98.93,
+    "observed_n": 32,
+    "templates": [
+      {
+        "index": "45",
+        "template": "Change {item_with_article} to the larger size."
+      },
+      {
+        "index": "48",
+        "template": "Go up a size on {item_with_article}."
+      },
+      {
+        "index": "50",
+        "template": "Bump {item_with_article} up a size."
+      },
+      {
+        "index": "51",
+        "template": "Size {item_with_article} up."
+      },
+      {
+        "index": "59",
+        "template": "I want {item_with_article} in a larger size."
+      },
+      {
+        "index": "61",
+        "template": "Make {item_with_article} one size larger."
+      },
+      {
+        "index": "63",
+        "template": "Let me get {item_with_article} in a bigger size."
+      },
+      {
+        "index": "65",
+        "template": "Actually, a larger size for {item_with_article}."
+      }
+    ]
+  },
+  {
+    "profile": "modify_size / target_item=explicit + target_field_value=implicit__down",
+    "profile_id": "M12",
+    "difficulty_band": "Moderate",
+    "combo_key": "Directional size inference (down)",
+    "n_implicit_drivers": 1,
+    "target_count": 8,
+    "n_unique_templates": 6,
+    "template_filter": {
+      "amendment_type": "modify_size",
+      "target_item": "explicit",
+      "target_field_value": "implicit__down"
+    },
+    "inferences": [
+      "Directional size inference (down)"
+    ],
+    "observed_acc_all": 98.14,
+    "observed_acc_flag": 99.33,
+    "observed_n": 30,
+    "templates": [
+      {
+        "index": "46",
+        "template": "Change {item_with_article} to the smaller size."
+      },
+      {
+        "index": "49",
+        "template": "Go down a size on {item_with_article}."
+      },
+      {
+        "index": "52",
+        "template": "Size {item_with_article} down."
+      },
+      {
+        "index": "60",
+        "template": "I want {item_with_article} in a smaller size."
+      },
+      {
+        "index": "62",
+        "template": "Make {item_with_article} one size smaller."
+      },
+      {
+        "index": "64",
+        "template": "Actually, a smaller size for {item_with_article}."
+      }
+    ]
+  },
+  {
+    "profile": "modify_size / target_item=implicit__indirect + target_field_value=explicit",
+    "profile_id": "M13",
+    "difficulty_band": "Moderate",
+    "combo_key": "Lexical paraphrase / Indirect reference",
+    "n_implicit_drivers": 1,
+    "target_count": 8,
+    "n_unique_templates": 16,
+    "template_filter": {
+      "amendment_type": "modify_size",
+      "target_item": "implicit__indirect",
+      "target_field_value": "explicit"
+    },
+    "inferences": [
+      "Lexical paraphrase / Indirect reference"
+    ],
+    "observed_acc_all": 97.22,
+    "observed_acc_flag": 99.2,
+    "observed_n": 61,
+    "templates": [
+      {
+        "index": "31",
+        "template": "I'm changing my order. Make that a {new_size} {indirect_item_reference} instead."
+      },
+      {
+        "index": "32",
+        "template": "Hold on. Make my {indirect_item_reference} {new_size} instead."
+      },
+      {
+        "index": "33",
+        "template": "No wait. Let me change that. I want the {new_size} {indirect_item_reference} instead."
+      },
+      {
+        "index": "34",
+        "template": "Make {indirect_item_with_article} {new_size} instead."
+      },
+      {
+        "index": "35",
+        "template": "Change my {indirect_item_reference} to a {new_size}."
+      },
+      {
+        "index": "36",
+        "template": "Make that {new_size} {indirect_item_reference} instead."
+      },
+      {
+        "index": "37",
+        "template": "Actually, can I get {indirect_item_with_article} in {new_size} instead?"
+      },
+      {
+        "index": "38",
+        "template": "I'd rather have {indirect_item_with_article} as a {new_size}."
+      },
+      {
+        "index": "39",
+        "template": "I'm changing my order. Actually I want {indirect_item_with_article} to be {new_size}."
+      },
+      {
+        "index": "40",
+        "template": "I'd like to change my order. Make that {new_size} {indirect_item_reference}."
+      },
+      {
+        "index": "41",
+        "template": "No wait. {new_size} {indirect_item_reference}."
+      },
+      {
+        "index": "42",
+        "template": "Wait, no. Make {indirect_item_with_article} a {new_size}."
+      },
+      {
+        "index": "43",
+        "template": "Actually I want {indirect_item_with_article} to be {new_size}."
+      },
+      {
+        "index": "44",
+        "template": "Make that {new_size} {indirect_item_reference}."
+      },
+      {
+        "index": "88",
+        "template": "Wait. Make {indirect_item_with_article} {new_size}."
+      },
+      {
+        "index": "89",
+        "template": "Wait. A {new_size} {indirect_item_reference} instead."
+      }
+    ]
+  },
+  {
+    "profile": "modify_size / target_item=implicit__not_mentioned + target_field_value=explicit",
+    "profile_id": "M14",
+    "difficulty_band": "Moderate",
+    "combo_key": "Zero anaphora / Ellipsis",
+    "n_implicit_drivers": 1,
+    "target_count": 8,
+    "n_unique_templates": 7,
+    "template_filter": {
+      "amendment_type": "modify_size",
+      "target_item": "implicit__not_mentioned",
+      "target_field_value": "explicit"
+    },
+    "inferences": [
+      "Zero anaphora / Ellipsis"
+    ],
+    "observed_acc_all": 62.03,
+    "observed_acc_flag": 66.67,
+    "observed_n": 3,
+    "constraints": {
+      "use_item_similarity_map": true
+    },
+    "templates": [
+      {
+        "index": "15",
+        "template": "I'll have {new_item_with_article} instead."
+      },
+      {
+        "index": "16",
+        "template": "I want {new_item_with_article} instead."
+      },
+      {
+        "index": "21",
+        "template": "I'm changing my order. Actually I want {new_item_with_article}."
+      },
+      {
+        "index": "23",
+        "template": "No wait. {new_item_with_article}."
+      },
+      {
+        "index": "137",
+        "template": "Hold on. I'd rather have {new_item_with_article}."
+      },
+      {
+        "index": "143",
+        "template": "Wait. I want {new_item_with_article} instead."
+      },
+      {
+        "index": "144",
+        "template": "No, wait. {new_item_with_article}."
+      }
+    ]
+  },
+  {
+    "profile": "modify_size / target_item=implicit__that + target_field_value=explicit",
+    "profile_id": "M15",
+    "difficulty_band": "Moderate",
+    "combo_key": "Deictic reference resolution",
+    "n_implicit_drivers": 1,
+    "target_count": 8,
+    "n_unique_templates": 14,
+    "template_filter": {
+      "amendment_type": "modify_size",
+      "target_item": "implicit__that",
+      "target_field_value": "explicit"
+    },
+    "inferences": [
+      "Deictic reference resolution"
+    ],
+    "observed_acc_all": 73.82,
+    "observed_acc_flag": 83.81,
+    "observed_n": 9,
+    "templates": [
+      {
+        "index": "7",
+        "template": "I'm changing my order. Make that {new_item_with_article} instead."
+      },
+      {
+        "index": "8",
+        "template": "I don't want that actually. I'll have {new_item_with_article} instead."
+      },
+      {
+        "index": "9",
+        "template": "No wait. Let me change that. I want {new_item_with_article} instead."
+      },
+      {
+        "index": "14",
+        "template": "Make that {new_item_with_article} instead."
+      },
+      {
+        "index": "22",
+        "template": "I'd like to change my order. Make that {new_item_with_article}."
+      },
+      {
+        "index": "30",
+        "template": "Make that {new_item_with_article}."
+      },
+      {
+        "index": "134",
+        "template": "Wait. Can I get that as {new_item_with_article} instead?"
+      },
+      {
+        "index": "135",
+        "template": "Hold on. Change that to {new_item_with_article}."
+      },
+      {
+        "index": "136",
+        "template": "Hmm, actually make that {new_item_with_article}."
+      },
+      {
+        "index": "138",
+        "template": "Wait. I want {new_item_with_article} instead of that."
+      },
+      {
+        "index": "139",
+        "template": "Hold on, I'll have {new_item_with_article} instead of that."
+      },
+      {
+        "index": "140",
+        "template": "Wait. Change that to {new_item_with_article} instead."
+      },
+      {
+        "index": "141",
+        "template": "No, wait. Make that {new_item_with_article}."
+      },
+      {
+        "index": "142",
+        "template": "No, wait. Make that {new_item_with_article} instead."
+      }
+    ]
+  },
+  {
+    "profile": "substitute / target_item=explicit + new_item_size=implicit",
+    "profile_id": "M16",
+    "difficulty_band": "Moderate",
+    "combo_key": "Anchor property inheritance (size)",
+    "n_implicit_drivers": 1,
+    "target_count": 8,
+    "n_unique_templates": 49,
+    "template_filter": {
+      "amendment_type": "substitute",
+      "target_item": "explicit",
+      "new_item_size": "implicit"
+    },
+    "inferences": [
+      "Anchor property inheritance (size)"
+    ],
+    "observed_acc_all": 72.11,
+    "observed_acc_flag": 76.33,
+    "observed_n": 28,
+    "generation_choices": {
+      "same_size": true,
+      "include_new_size": false
+    },
+    "templates": [
+      {
+        "index": "0",
+        "template": "I'm changing my order. Change my {item_template} to {new_item_with_article}."
+      },
+      {
+        "index": "1",
+        "template": "I'd like to change my order. Replace {item_with_article} with {new_item_with_article}."
+      },
+      {
+        "index": "2",
+        "template": "Can I change my order? Make my {item_template} {new_item_with_article}."
+      },
+      {
+        "index": "3",
+        "template": "Change my {item_template} to {new_item_with_article}."
+      },
+      {
+        "index": "4",
+        "template": "Make that {new_item_with_article} instead of {item_template}."
+      },
+      {
+        "index": "5",
+        "template": "I'd like to replace {item_with_article} with {new_item_with_article}."
+      },
+      {
+        "index": "6",
+        "template": "Forget {item_with_article}. Make that {new_item_with_article}."
+      },
+      {
+        "index": "7",
+        "template": "No wait. I'll have {new_item_with_article} instead of {item_with_article}."
+      },
+      {
+        "index": "8",
+        "template": "I don't want {item_with_article}. I'll have {new_item_with_article} instead."
+      },
+      {
+        "index": "9",
+        "template": "I'm changing my order. Make my {item_template} {new_item_with_article}."
+      },
+      {
+        "index": "10",
+        "template": "I'd like to change my order. I want {new_item_with_article} instead of {item_with_article}."
+      },
+      {
+        "index": "11",
+        "template": "Actually I want {new_item_with_article}. Drop {item_with_article}."
+      },
+      {
+        "index": "12",
+        "template": "Make my {item_template} {new_item_with_article}."
+      },
+      {
+        "index": "13",
+        "template": "Wait, no. Make {item_with_article} {new_item_with_article}."
+      },
+      {
+        "index": "14",
+        "template": "No wait. {new_item_with_article} instead of {item_with_article}."
+      },
+      {
+        "index": "39",
+        "template": "Change my {size} {name} to {new_name_with_article}."
+      },
+      {
+        "index": "40",
+        "template": "Replace {item_with_article} with {new_name_with_article}."
+      },
+      {
+        "index": "41",
+        "template": "I'd like to replace my {size} {name} with {new_name_with_article}."
+      },
+      {
+        "index": "42",
+        "template": "I'll have {new_name_with_article} instead of {item_with_article}."
+      },
+      {
+        "index": "43",
+        "template": "Forget {item_with_article}. Make it {new_name_with_article}."
+      },
+      {
+        "index": "44",
+        "template": "I'm changing my order. Change my {size} {name} to {new_name_with_article}."
+      },
+      {
+        "index": "45",
+        "template": "I'd like to change my order. Replace {item_with_article} with {new_name_with_article}."
+      },
+      {
+        "index": "46",
+        "template": "I'm changing my order. I want {new_name_with_article} instead of {item_with_article}."
+      },
+      {
+        "index": "47",
+        "template": "Actually I want {new_name_with_article}. Drop {item_with_article}."
+      },
+      {
+        "index": "48",
+        "template": "No wait. {new_name_with_article} instead of {item_with_article}."
+      },
+      {
+        "index": "49",
+        "template": "Remove {item_with_article}. Add {new_item_with_article}."
+      },
+      {
+        "index": "50",
+        "template": "Drop {item_with_article}. I want to add {new_item_with_article}."
+      },
+      {
+        "index": "51",
+        "template": "Forget {item_with_article}. Add {new_item_with_article}."
+      },
+      {
+        "index": "52",
+        "template": "Please remove {item_with_article}. I'd like to add {new_item_with_article}."
+      },
+      {
+        "index": "53",
+        "template": "Remove {item_with_article} from my order. Add {new_item_with_article}."
+      },
+      {
+        "index": "54",
+        "template": "Drop {item_with_article}. I'd like to add {new_item_with_article} instead."
+      },
+      {
+        "index": "55",
+        "template": "I don't want {item_with_article}. Add {new_item_with_article}."
+      },
+      {
+        "index": "56",
+        "template": "Actually I don't want {item_with_article}. I want to add {new_item_with_article}."
+      },
+      {
+        "index": "57",
+        "template": "Wait. I don't want {item_with_article}. Add {new_item_with_article}."
+      },
+      {
+        "index": "58",
+        "template": "I don't want {item_with_article}. I'd like to add {new_item_with_article}."
+      },
+      {
+        "index": "59",
+        "template": "No wait. No {item_template}. Add {new_item_with_article}."
+      },
+      {
+        "index": "60",
+        "template": "Remove {item_with_article}. I want {new_item_with_article}."
+      },
+      {
+        "index": "61",
+        "template": "Drop {item_with_article}. I'll have {new_item_with_article}."
+      },
+      {
+        "index": "62",
+        "template": "Forget {item_with_article}. I want {new_item_with_article}."
+      },
+      {
+        "index": "63",
+        "template": "Remove {item_with_article}. I'll have {new_item_with_article} instead."
+      },
+      {
+        "index": "64",
+        "template": "Drop {item_with_article}. I'd like {new_item_with_article} instead."
+      },
+      {
+        "index": "65",
+        "template": "Please remove {item_with_article}. I want {new_item_with_article}."
+      },
+      {
+        "index": "66",
+        "template": "I don't want {item_with_article}. I want {new_item_with_article}."
+      },
+      {
+        "index": "67",
+        "template": "Actually I don't want {item_with_article}. I'll have {new_item_with_article}."
+      },
+      {
+        "index": "68",
+        "template": "Wait. I don't want {item_with_article}. I want {new_item_with_article}."
+      },
+      {
+        "index": "69",
+        "template": "I don't want {item_with_article}. I'd like {new_item_with_article}."
+      },
+      {
+        "index": "70",
+        "template": "No wait. No {item_template}. I want {new_item_with_article}."
+      },
+      {
+        "index": "71",
+        "template": "Actually I don't want {item_with_article}. I'd like {new_item_with_article}."
+      },
+      {
+        "index": "72",
+        "template": "Hold on, I don't want {item_with_article}. Let me have {new_item_with_article}."
+      }
+    ]
+  },
+  {
+    "profile": "substitute / target_item=implicit__indirect + new_item_size=explicit",
+    "profile_id": "M17",
+    "difficulty_band": "Moderate",
+    "combo_key": "Lexical paraphrase / Indirect reference",
+    "n_implicit_drivers": 1,
+    "target_count": 8,
+    "n_unique_templates": 20,
+    "template_filter": {
+      "amendment_type": "substitute",
+      "target_item": "implicit__indirect",
+      "new_item_size": "explicit"
+    },
+    "inferences": [
+      "Lexical paraphrase / Indirect reference"
+    ],
+    "observed_acc_all": 97.22,
+    "observed_acc_flag": 99.2,
+    "observed_n": 61,
+    "generation_choices": {
+      "include_new_size": true
+    },
+    "templates": [
+      {
+        "index": "15",
+        "template": "I'm changing my order. Replace my {indirect_item_reference} with {new_item_with_article}."
+      },
+      {
+        "index": "16",
+        "template": "I'd like to change my order. Make my {indirect_item_reference} {new_item_with_article}."
+      },
+      {
+        "index": "21",
+        "template": "I'm changing my {indirect_item_reference}. Make that {new_item_with_article} instead."
+      },
+      {
+        "index": "22",
+        "template": "I don't want that actually. For my {indirect_item_reference} I'll have {new_item_with_article} instead."
+      },
+      {
+        "index": "23",
+        "template": "No wait. Let me change {indirect_item_with_article}. I want {new_item_with_article} instead."
+      },
+      {
+        "index": "24",
+        "template": "Uhm...actually replace my {indirect_item_reference} with {new_item_with_article}."
+      },
+      {
+        "index": "28",
+        "template": "I'm changing my order. Make my {indirect_item_reference} {new_item_with_article}."
+      },
+      {
+        "index": "29",
+        "template": "Actually not {indirect_item_with_article}. I want {new_item_with_article}."
+      },
+      {
+        "index": "30",
+        "template": "Change {indirect_item_with_article} to {new_item_with_article}."
+      },
+      {
+        "index": "31",
+        "template": "Wait, no. Make {indirect_item_with_article} {new_item_with_article}."
+      },
+      {
+        "index": "32",
+        "template": "No wait. {new_item_with_article} instead of my {indirect_item_reference}."
+      },
+      {
+        "index": "33",
+        "template": "You know what? Make my {indirect_item_reference} {new_item_with_article} instead."
+      },
+      {
+        "index": "73",
+        "template": "Remove {indirect_item_with_article}. Add {new_item_with_article}."
+      },
+      {
+        "index": "74",
+        "template": "I don't want {indirect_item_with_article}. I want to add {new_item_with_article}."
+      },
+      {
+        "index": "75",
+        "template": "Drop {indirect_item_with_article}. I'll have {new_item_with_article}."
+      },
+      {
+        "index": "76",
+        "template": "I don't want {indirect_item_with_article}. I want {new_item_with_article}."
+      },
+      {
+        "index": "77",
+        "template": "Forget {indirect_item_with_article}. I'd like {new_item_with_article} instead."
+      },
+      {
+        "index": "78",
+        "template": "Actually I don't want {indirect_item_with_article}. I'll have {new_item_with_article}."
+      },
+      {
+        "index": "102",
+        "template": "I'd like to change my order. Make my {indirect_item_reference} {new_item_with_article} instead.",
+        "index_map": "16B"
+      },
+      {
+        "index": "103",
+        "template": "I'm changing my order. Make my {indirect_item_reference} {new_item_with_article} instead.",
+        "index_map": "28B"
+      }
+    ]
+  },
+  {
+    "profile": "substitute / target_item=implicit__not_mentioned + new_item_size=explicit",
+    "profile_id": "M18",
+    "difficulty_band": "Moderate",
+    "combo_key": "Zero anaphora / Ellipsis",
+    "n_implicit_drivers": 1,
+    "target_count": 8,
+    "n_unique_templates": 11,
+    "template_filter": {
+      "amendment_type": "substitute",
+      "target_item": "implicit__not_mentioned",
+      "new_item_size": "explicit"
+    },
+    "inferences": [
+      "Zero anaphora / Ellipsis"
+    ],
+    "observed_acc_all": 62.03,
+    "observed_acc_flag": 66.67,
+    "observed_n": 3,
+    "generation_choices": {
+      "include_new_size": true
+    },
+    "constraints": {
+      "use_item_similarity_map": true
+    },
+    "templates": [
+      {
+        "index": "20",
+        "template": "I'm changing part of my order. I want {new_item_with_article} instead."
+      },
+      {
+        "index": "34",
+        "template": "Actually I want {new_item_with_article}."
+      },
+      {
+        "index": "37",
+        "template": "No wait. {new_item_with_article}."
+      },
+      {
+        "index": "97",
+        "template": "Actually I want {new_item_with_article} instead.",
+        "index_map": "34B"
+      },
+      {
+        "index": "98",
+        "template": "Actually I'd like {new_item_with_article}."
+      },
+      {
+        "index": "99",
+        "template": "Actually I'd like {new_item_with_article} instead.",
+        "index_map": "98B"
+      },
+      {
+        "index": "100",
+        "template": "Wait, no. {new_item_with_article}."
+      },
+      {
+        "index": "101",
+        "template": "Wait, no. {new_item_with_article} instead.",
+        "index_map": "100B"
+      },
+      {
+        "index": "108",
+        "template": "No wait. {new_item_with_article} instead.",
+        "index_map": "37B"
+      },
+      {
+        "index": "123",
+        "template": "Hmm, let me get {new_item_with_article} instead."
+      },
+      {
+        "index": "124",
+        "template": "Hold on. I'd rather have {new_item_with_article}."
+      }
+    ]
+  },
+  {
+    "profile": "substitute / target_item=implicit__that + new_item_size=explicit",
+    "profile_id": "M19",
+    "difficulty_band": "Moderate",
+    "combo_key": "Deictic reference resolution",
+    "n_implicit_drivers": 1,
+    "target_count": 8,
+    "n_unique_templates": 45,
+    "template_filter": {
+      "amendment_type": "substitute",
+      "target_item": "implicit__that",
+      "new_item_size": "explicit"
+    },
+    "inferences": [
+      "Deictic reference resolution"
+    ],
+    "observed_acc_all": 73.82,
+    "observed_acc_flag": 83.81,
+    "observed_n": 9,
+    "generation_choices": {
+      "include_new_size": true
+    },
+    "constraints": {
+      "recency_heuristic": true,
+      "n_recency_templates": 33,
+      "n_total_templates": 45
+    },
+    "templates": [
+      {
+        "index": "17",
+        "template": "I'm changing my order. Make that {new_item_with_article} instead.",
+        "recency_heuristic": true
+      },
+      {
+        "index": "18",
+        "template": "I'm changing part of my order. Replace that with {new_item_with_article}."
+      },
+      {
+        "index": "19",
+        "template": "I'd like to change something in my order. Make that {new_item_with_article} instead."
+      },
+      {
+        "index": "25",
+        "template": "I don't want that item in my order actually. I'll have {new_item_with_article} instead."
+      },
+      {
+        "index": "26",
+        "template": "No wait. Let me change that. I want {new_item_with_article} instead.",
+        "recency_heuristic": true
+      },
+      {
+        "index": "27",
+        "template": "Uhm...actually replace that with {new_item_with_article}."
+      },
+      {
+        "index": "35",
+        "template": "Make that {new_item_with_article}."
+      },
+      {
+        "index": "36",
+        "template": "Wait, no. Make it {new_item_with_article}."
+      },
+      {
+        "index": "38",
+        "template": "You know what? Make it {new_item_with_article}."
+      },
+      {
+        "index": "79",
+        "template": "Remove that. Add {new_item_with_article}.",
+        "recency_heuristic": true
+      },
+      {
+        "index": "80",
+        "template": "I don't want that. I want to add {new_item_with_article}.",
+        "recency_heuristic": true
+      },
+      {
+        "index": "81",
+        "template": "Drop that. I'll have {new_item_with_article}.",
+        "recency_heuristic": true
+      },
+      {
+        "index": "82",
+        "template": "I don't want that. I want {new_item_with_article}.",
+        "recency_heuristic": true
+      },
+      {
+        "index": "83",
+        "template": "Forget that. I'd like {new_item_with_article} instead.",
+        "recency_heuristic": true
+      },
+      {
+        "index": "84",
+        "template": "Actually I don't want that. I'll have {new_item_with_article}.",
+        "recency_heuristic": true
+      },
+      {
+        "index": "85",
+        "template": "No wait. Not that. I want {new_item_with_article}.",
+        "recency_heuristic": true
+      },
+      {
+        "index": "86",
+        "template": "Wait. I don't want that. Add {new_item_with_article}.",
+        "recency_heuristic": true
+      },
+      {
+        "index": "87",
+        "template": "Wait. Not that. I want {new_item_with_article}.",
+        "recency_heuristic": true
+      },
+      {
+        "index": "88",
+        "template": "Actually, not that. I want {new_item_with_article}.",
+        "recency_heuristic": true
+      },
+      {
+        "index": "89",
+        "template": "Hold on, not that. I want {new_item_with_article}.",
+        "recency_heuristic": true
+      },
+      {
+        "index": "90",
+        "template": "No wait. Not that. I'll have {new_item_with_article}.",
+        "recency_heuristic": true
+      },
+      {
+        "index": "91",
+        "template": "Wait. Not that. I'd like {new_item_with_article}.",
+        "recency_heuristic": true
+      },
+      {
+        "index": "92",
+        "template": "Actually, not that. I'll have {new_item_with_article}.",
+        "recency_heuristic": true
+      },
+      {
+        "index": "93",
+        "template": "Hold on, not that. I'd like {new_item_with_article}.",
+        "recency_heuristic": true
+      },
+      {
+        "index": "94",
+        "template": "No wait. Not that. I'd like {new_item_with_article}.",
+        "recency_heuristic": true
+      },
+      {
+        "index": "95",
+        "template": "Wait. Not that. Let me have {new_item_with_article}.",
+        "recency_heuristic": true
+      },
+      {
+        "index": "96",
+        "template": "Actually, not that. I'd like {new_item_with_article}.",
+        "recency_heuristic": true
+      },
+      {
+        "index": "104",
+        "template": "Actually, Make that {new_item_with_article}."
+      },
+      {
+        "index": "105",
+        "template": "Actually, Make that {new_item_with_article} instead.",
+        "index_map": "104B"
+      },
+      {
+        "index": "106",
+        "template": "Make that {new_item_with_article} instead.",
+        "index_map": "35B"
+      },
+      {
+        "index": "107",
+        "template": "Wait, no. Make it {new_item_with_article} instead.",
+        "index_map": "36B"
+      },
+      {
+        "index": "109",
+        "template": "You know what? Make it {new_item_with_article} instead.",
+        "index_map": "38B"
+      },
+      {
+        "index": "110",
+        "template": "Actually I don't want that. I'll have {new_item_with_article} instead.",
+        "index_map": "84B",
+        "recency_heuristic": true
+      },
+      {
+        "index": "111",
+        "template": "No wait. Not that. I want {new_item_with_article} instead.",
+        "index_map": "85B",
+        "recency_heuristic": true
+      },
+      {
+        "index": "112",
+        "template": "Wait. I don't want that. Add {new_item_with_article} instead.",
+        "index_map": "86B",
+        "recency_heuristic": true
+      },
+      {
+        "index": "113",
+        "template": "Wait. Not that. I want {new_item_with_article} instead.",
+        "index_map": "87B",
+        "recency_heuristic": true
+      },
+      {
+        "index": "114",
+        "template": "Actually, not that. I want {new_item_with_article} instead.",
+        "index_map": "88B",
+        "recency_heuristic": true
+      },
+      {
+        "index": "115",
+        "template": "Hold on, not that. I want {new_item_with_article} instead.",
+        "index_map": "89B",
+        "recency_heuristic": true
+      },
+      {
+        "index": "116",
+        "template": "No wait. Not that. I'll have {new_item_with_article} instead.",
+        "index_map": "90B",
+        "recency_heuristic": true
+      },
+      {
+        "index": "117",
+        "template": "Wait. Not that. I'd like {new_item_with_article} instead.",
+        "index_map": "91B",
+        "recency_heuristic": true
+      },
+      {
+        "index": "118",
+        "template": "Actually, not that. I'll have {new_item_with_article} instead.",
+        "index_map": "92B",
+        "recency_heuristic": true
+      },
+      {
+        "index": "119",
+        "template": "Hold on, not that. I'd like {new_item_with_article} instead.",
+        "index_map": "93B",
+        "recency_heuristic": true
+      },
+      {
+        "index": "120",
+        "template": "No wait. Not that. I'd like {new_item_with_article} instead.",
+        "index_map": "94B",
+        "recency_heuristic": true
+      },
+      {
+        "index": "121",
+        "template": "Wait. Not that. Let me have {new_item_with_article} instead.",
+        "index_map": "95B",
+        "recency_heuristic": true
+      },
+      {
+        "index": "122",
+        "template": "Actually, not that. I'd like {new_item_with_article} instead.",
+        "index_map": "96B",
+        "recency_heuristic": true
+      }
+    ]
+  },
+  {
+    "profile": "add_existing_different_size / target_item=explicit + new_item_size=explicit",
+    "profile_id": "C1",
+    "difficulty_band": "Control",
+    "combo_key": "None (all explicit)",
+    "n_implicit_drivers": 0,
+    "target_count": 4,
+    "n_unique_templates": 30,
+    "template_filter": {
+      "amendment_type": "add_existing_different_size",
+      "target_item": "explicit",
+      "new_item_size": "explicit"
+    },
+    "inferences": [
+      "None (all explicit)"
+    ],
+    "observed_acc_all": 99.23,
+    "observed_acc_flag": 99.62,
+    "observed_n": 127,
+    "generation_choices": {
+      "include_new_size": true
+    },
+    "templates": [
+      {
+        "index": "0",
+        "template": "I'm changing my order. I want to add another {name}, but make that {size}."
+      },
+      {
+        "index": "1",
+        "template": "I'd like to change my order. I want to add another {name}. Make that {size} though."
+      },
+      {
+        "index": "2",
+        "template": "I'm changing my order. I'd like to add {item_with_article}."
+      },
+      {
+        "index": "3",
+        "template": "Can I change my order? I want to add {item_with_article}."
+      },
+      {
+        "index": "4",
+        "template": "I'm changing my order. I want one more {name}. Make that {size}."
+      },
+      {
+        "index": "5",
+        "template": "I'd like to change my order. Give me one more {name}. Make that {size}."
+      },
+      {
+        "index": "6",
+        "template": "I'm changing my order. I'll have one more {name}. {size} please."
+      },
+      {
+        "index": "7",
+        "template": "I want to add another {name}. Make that {size} though."
+      },
+      {
+        "index": "8",
+        "template": "I'd like to add an extra {name}. {size} please."
+      },
+      {
+        "index": "9",
+        "template": "I'd like to add {item_with_article} to my order."
+      },
+      {
+        "index": "10",
+        "template": "I want to add {item_with_article}."
+      },
+      {
+        "index": "11",
+        "template": "I want one more {name}. Make that {size}."
+      },
+      {
+        "index": "12",
+        "template": "I'd like one more {name}. Make that {size}."
+      },
+      {
+        "index": "13",
+        "template": "Give me one more {name}. Make that {size}."
+      },
+      {
+        "index": "14",
+        "template": "I'll have one more {name}. {size} please."
+      },
+      {
+        "index": "15",
+        "template": "I'm changing my order. Let me have another {name}, but make that {size}."
+      },
+      {
+        "index": "16",
+        "template": "I'd like to change my order. Give me one more {name}. {size}."
+      },
+      {
+        "index": "17",
+        "template": "I'm changing my order. Also give me {item_with_article}."
+      },
+      {
+        "index": "18",
+        "template": "Can I change my order? Let me also have {item_with_article}."
+      },
+      {
+        "index": "19",
+        "template": "I'd like to change my order. I'll have one more {name}. {size} please."
+      },
+      {
+        "index": "20",
+        "template": "I'm changing my order. One more {name}. But make that {size}."
+      },
+      {
+        "index": "21",
+        "template": "Can I change my order? Give me one more {name}. Make that {size}."
+      },
+      {
+        "index": "22",
+        "template": "Let me have another {name}, but make that {size}."
+      },
+      {
+        "index": "23",
+        "template": "Give me one more {name}. {size}."
+      },
+      {
+        "index": "24",
+        "template": "Give me one more {name}. A {size} one."
+      },
+      {
+        "index": "25",
+        "template": "Also give me {item_with_article}."
+      },
+      {
+        "index": "26",
+        "template": "Let me also have {item_with_article}."
+      },
+      {
+        "index": "27",
+        "template": "Wait there's more. I want {item_with_article}."
+      },
+      {
+        "index": "28",
+        "template": "One more {name}. But make that {size}."
+      },
+      {
+        "index": "29",
+        "template": "Let me have one more {name}. Make that {size}."
+      }
+    ]
+  },
+  {
+    "profile": "add_existing_same_size / target_item=explicit + new_item_size=explicit",
+    "profile_id": "C2",
+    "difficulty_band": "Control",
+    "combo_key": "None (all explicit)",
+    "n_implicit_drivers": 0,
+    "target_count": 4,
+    "n_unique_templates": 25,
+    "template_filter": {
+      "amendment_type": "add_existing_same_size",
+      "target_item": "explicit",
+      "new_item_size": "explicit"
+    },
+    "inferences": [
+      "None (all explicit)"
+    ],
+    "observed_acc_all": 99.23,
+    "observed_acc_flag": 99.62,
+    "observed_n": 127,
+    "generation_choices": {
+      "include_new_size": true
+    },
+    "templates": [
+      {
+        "index": "0",
+        "template": "I'm changing my order. I want to add another {size} {name}."
+      },
+      {
+        "index": "1",
+        "template": "I'd like to change my order. I want to add {item_with_article}."
+      },
+      {
+        "index": "2",
+        "template": "I'm changing my order. I'd like to add {item_with_article} to my order."
+      },
+      {
+        "index": "3",
+        "template": "Can I change my order? I want to add another {size} {name}."
+      },
+      {
+        "index": "4",
+        "template": "I want to add another {size} {name}."
+      },
+      {
+        "index": "5",
+        "template": "I'd like to add {item_with_article} to my order."
+      },
+      {
+        "index": "6",
+        "template": "I want to add {item_with_article}."
+      },
+      {
+        "index": "7",
+        "template": "I'd like to add another {size} {name}."
+      },
+      {
+        "index": "8",
+        "template": "Add another {size} {name} to my order."
+      },
+      {
+        "index": "9",
+        "template": "I'm changing my order. Let me have another {size} {name}."
+      },
+      {
+        "index": "10",
+        "template": "I'd like to change my order. Also give me {item_with_article}."
+      },
+      {
+        "index": "11",
+        "template": "I'm changing my order. Let me also have {item_with_article}."
+      },
+      {
+        "index": "12",
+        "template": "Can I change my order? I'll have one more {size} {name}."
+      },
+      {
+        "index": "13",
+        "template": "I'm changing my order. I want another {size} {name}."
+      },
+      {
+        "index": "14",
+        "template": "I'd like to change my order. Give me one more {size} {name}."
+      },
+      {
+        "index": "15",
+        "template": "I'm changing my order. I'll take another {size} {name}."
+      },
+      {
+        "index": "16",
+        "template": "Let me have another {size} {name}."
+      },
+      {
+        "index": "17",
+        "template": "I'll have one more {size} {name}."
+      },
+      {
+        "index": "18",
+        "template": "Also give me {item_with_article}."
+      },
+      {
+        "index": "19",
+        "template": "Let me also have {item_with_article}."
+      },
+      {
+        "index": "20",
+        "template": "Wait there's more. I want {item_with_article}."
+      },
+      {
+        "index": "21",
+        "template": "I want another {size} {name}."
+      },
+      {
+        "index": "22",
+        "template": "Give me one more {size} {name}."
+      },
+      {
+        "index": "23",
+        "template": "I'll take another {size} {name}."
+      },
+      {
+        "index": "24",
+        "template": "Also {item_with_article}."
+      }
+    ]
+  },
+  {
+    "profile": "add_new / target_item=explicit + new_item_size=explicit",
+    "profile_id": "C3",
+    "difficulty_band": "Control",
+    "combo_key": "None (all explicit)",
+    "n_implicit_drivers": 0,
+    "target_count": 4,
+    "n_unique_templates": 29,
+    "template_filter": {
+      "amendment_type": "add_new",
+      "target_item": "explicit",
+      "new_item_size": "explicit"
+    },
+    "inferences": [
+      "None (all explicit)"
+    ],
+    "observed_acc_all": 99.23,
+    "observed_acc_flag": 99.62,
+    "observed_n": 127,
+    "generation_choices": {
+      "include_new_size": true
+    },
+    "templates": [
+      {
+        "index": "0",
+        "template": "I'm changing my order. I want to add {item_with_article}."
+      },
+      {
+        "index": "1",
+        "template": "I'd like to change my order. Add {item_with_article}."
+      },
+      {
+        "index": "2",
+        "template": "I'm changing my order. Add {item_with_article} on top of that."
+      },
+      {
+        "index": "3",
+        "template": "I want to add {item_with_article} to my order."
+      },
+      {
+        "index": "4",
+        "template": "I want to add {item_with_article}."
+      },
+      {
+        "index": "5",
+        "template": "I'd like to add {item_with_article}."
+      },
+      {
+        "index": "6",
+        "template": "I'm changing my order. I also want {item_with_article}."
+      },
+      {
+        "index": "7",
+        "template": "Can I change my order? I also want {item_with_article}."
+      },
+      {
+        "index": "8",
+        "template": "I'm changing my order. Let me also have {item_with_article}."
+      },
+      {
+        "index": "9",
+        "template": "I'd like to change my order. I also want {item_with_article}."
+      },
+      {
+        "index": "10",
+        "template": "I'd like to change my order. In addition, I'd like {item_with_article}."
+      },
+      {
+        "index": "11",
+        "template": "I'd like to change my order. I'll have {item_with_article} as well."
+      },
+      {
+        "index": "12",
+        "template": "Can I change my order? I want {item_with_article} too."
+      },
+      {
+        "index": "13",
+        "template": "I'm changing my order. On top of that, I want {item_with_article}."
+      },
+      {
+        "index": "14",
+        "template": "I also want {item_with_article}."
+      },
+      {
+        "index": "15",
+        "template": "Wait. I also want {item_with_article}."
+      },
+      {
+        "index": "16",
+        "template": "Wait. I also want {item_with_article} in my order."
+      },
+      {
+        "index": "17",
+        "template": "I want {item_with_article} too."
+      },
+      {
+        "index": "18",
+        "template": "I'd like {item_with_article} in addition."
+      },
+      {
+        "index": "19",
+        "template": "Let me have {item_with_article}."
+      },
+      {
+        "index": "20",
+        "template": "I'd also like {item_with_article}."
+      },
+      {
+        "index": "21",
+        "template": "You know what? Give me {item_with_article} too."
+      },
+      {
+        "index": "22",
+        "template": "Also give me {item_with_article}."
+      },
+      {
+        "index": "23",
+        "template": "In addition to that, I want {item_with_article}."
+      },
+      {
+        "index": "24",
+        "template": "On top of that, I'd like {item_with_article}."
+      },
+      {
+        "index": "25",
+        "template": "I'll have {item_with_article} as well."
+      },
+      {
+        "index": "26",
+        "template": "I'll take {item_with_article} as well."
+      },
+      {
+        "index": "27",
+        "template": "Give me {item_with_article} too."
+      },
+      {
+        "index": "28",
+        "template": "And {item_with_article} too."
+      }
+    ]
+  },
+  {
+    "profile": "delete / target_item=explicit",
+    "profile_id": "C4",
+    "difficulty_band": "Control",
+    "combo_key": "None (all explicit)",
+    "n_implicit_drivers": 0,
+    "target_count": 4,
+    "n_unique_templates": 36,
+    "template_filter": {
+      "amendment_type": "delete",
+      "target_item": "explicit"
+    },
+    "inferences": [
+      "None (all explicit)"
+    ],
+    "observed_acc_all": 99.23,
+    "observed_acc_flag": 99.62,
+    "observed_n": 127,
+    "templates": [
+      {
+        "index": "0",
+        "template": "I'm changing my order. Please remove {item_with_article}."
+      },
+      {
+        "index": "1",
+        "template": "I'd like to change my order. Please remove {item_with_article}."
+      },
+      {
+        "index": "2",
+        "template": "Can I change my order? Please remove {item_with_article}."
+      },
+      {
+        "index": "3",
+        "template": "Change my order. Please remove {item_with_article}."
+      },
+      {
+        "index": "4",
+        "template": "Remove {item_with_article} from my order."
+      },
+      {
+        "index": "5",
+        "template": "Forget {item_with_article}."
+      },
+      {
+        "index": "6",
+        "template": "Please remove {item_with_article} from my order."
+      },
+      {
+        "index": "7",
+        "template": "Please remove {item_with_article}."
+      },
+      {
+        "index": "8",
+        "template": "Uhm...actually remove {item_with_article} from my order."
+      },
+      {
+        "index": "9",
+        "template": "I'm changing my order. I don't want {item_with_article}."
+      },
+      {
+        "index": "10",
+        "template": "I'd like to change my order. I don't want {item_with_article}."
+      },
+      {
+        "index": "11",
+        "template": "Can I change my order? I don't want {item_with_article}."
+      },
+      {
+        "index": "12",
+        "template": "Change my order. I don't want {item_with_article}."
+      },
+      {
+        "index": "13",
+        "template": "Wait. I don't want {item_with_article}."
+      },
+      {
+        "index": "14",
+        "template": "Actually I don't want {item_with_article}."
+      },
+      {
+        "index": "15",
+        "template": "Hold on, I don't want {item_with_article}."
+      },
+      {
+        "index": "16",
+        "template": "No wait. No {item_template}."
+      },
+      {
+        "index": "17",
+        "template": "No actually. No {item_template}."
+      },
+      {
+        "index": "18",
+        "template": "No. I don't want {item_with_article}."
+      },
+      {
+        "index": "19",
+        "template": "I don't want {item_with_article}."
+      },
+      {
+        "index": "20",
+        "template": "I don't want that actually. No {item_template}."
+      },
+      {
+        "index": "21",
+        "template": "No wait. I don't want {item_with_article}. Remove it from my order."
+      },
+      {
+        "index": "31",
+        "template": "Drop {item_with_article}."
+      },
+      {
+        "index": "32",
+        "template": "Drop {item_with_article} from my order."
+      },
+      {
+        "index": "33",
+        "template": "Just drop {item_with_article}."
+      },
+      {
+        "index": "34",
+        "template": "Wait. Drop {item_with_article}."
+      },
+      {
+        "index": "35",
+        "template": "Nevermind. Drop {item_with_article}."
+      },
+      {
+        "index": "36",
+        "template": "Hold on. Drop {item_with_article} from my order."
+      },
+      {
+        "index": "37",
+        "template": "I prefer not to get {item_with_article} actually."
+      },
+      {
+        "index": "38",
+        "template": "I'd rather not get {item_with_article}."
+      },
+      {
+        "index": "39",
+        "template": "I'd rather not get {item_with_article}, actually."
+      },
+      {
+        "index": "40",
+        "template": "I'd prefer not to have {item_with_article}."
+      },
+      {
+        "index": "41",
+        "template": "Wait. I'd rather not get {item_with_article}."
+      },
+      {
+        "index": "42",
+        "template": "Nevermind. I prefer not to have {item_with_article}."
+      },
+      {
+        "index": "43",
+        "template": "Hold on. I'd rather not get {item_with_article}."
+      },
+      {
+        "index": "46",
+        "template": "Nevermind {item_with_article}."
+      }
+    ]
+  },
+  {
+    "profile": "modify_ingredients / target_item=explicit + target_field_value=explicit",
+    "profile_id": "C5",
+    "difficulty_band": "Control",
+    "combo_key": "None (all explicit)",
+    "n_implicit_drivers": 0,
+    "target_count": 4,
+    "n_unique_templates": 39,
+    "template_filter": {
+      "amendment_type": "modify_ingredients",
+      "target_item": "explicit",
+      "target_field_value": "explicit"
+    },
+    "inferences": [
+      "None (all explicit)"
+    ],
+    "observed_acc_all": 99.23,
+    "observed_acc_flag": 99.62,
+    "observed_n": 127,
+    "templates": [
+      {
+        "index": "0",
+        "template": "Can I change my order? I want my {name} without {ingredient_list}."
+      },
+      {
+        "index": "1",
+        "template": "Can I change my order? Can I get my {name} without {ingredient_list}?"
+      },
+      {
+        "index": "2",
+        "template": "I'm changing my order. Make my {name} without {ingredient_list}."
+      },
+      {
+        "index": "3",
+        "template": "I'm changing my order. Let me have my {name} without {ingredient_list}."
+      },
+      {
+        "index": "4",
+        "template": "I don't want that actually. Remove the {ingredient_list} from my {name}."
+      },
+      {
+        "index": "5",
+        "template": "I don't want that actually. I'd prefer my {name} without {ingredient_list}."
+      },
+      {
+        "index": "6",
+        "template": "I'm making a change. Hold the {ingredient_list} on my {name}."
+      },
+      {
+        "index": "7",
+        "template": "I'm making a change. Can you make sure my {name} is without {ingredient_list}?"
+      },
+      {
+        "index": "8",
+        "template": "Hold on. No {ingredient_list} on that {name}."
+      },
+      {
+        "index": "9",
+        "template": "Hold on. I'd rather have my {name} without {ingredient_list}."
+      },
+      {
+        "index": "10",
+        "template": "I don't want that actually. Is it possible to have my {name} without {ingredient_list}?"
+      },
+      {
+        "index": "11",
+        "template": "I don't want that actually. Can you make sure my {name} doesn’t include {ingredient_list}?"
+      },
+      {
+        "index": "12",
+        "template": "Can you make sure my {name} doesn't include {ingredient_list}?"
+      },
+      {
+        "index": "13",
+        "template": "Let me have that {name} without {ingredient_list}."
+      },
+      {
+        "index": "14",
+        "template": "Make that {name} without {ingredient_list}."
+      },
+      {
+        "index": "15",
+        "template": "I want {item_with_article} without {ingredient_list}."
+      },
+      {
+        "index": "16",
+        "template": "I'd like that {name} without {ingredient_list}."
+      },
+      {
+        "index": "17",
+        "template": "Make my {name} without {ingredient_list}."
+      },
+      {
+        "index": "18",
+        "template": "I want my {name} without {ingredient_list}."
+      },
+      {
+        "index": "19",
+        "template": "Remove the {ingredient_list} from my {name}."
+      },
+      {
+        "index": "20",
+        "template": "Hold the {ingredient_list} on my {name}."
+      },
+      {
+        "index": "21",
+        "template": "Don't add {ingredient_list} to my {name}."
+      },
+      {
+        "index": "22",
+        "template": "Don't include {ingredient_list} in my {name}."
+      },
+      {
+        "index": "23",
+        "template": "Please hold the {ingredient_list} on that {name}."
+      },
+      {
+        "index": "24",
+        "template": "Skip the {ingredient_list} on my {name}."
+      },
+      {
+        "index": "25",
+        "template": "Leave the {ingredient_list} off my {name}."
+      },
+      {
+        "index": "26",
+        "template": "No {ingredient_list} on that {name}."
+      },
+      {
+        "index": "27",
+        "template": "I don't want the {name} with any {ingredient_list}."
+      },
+      {
+        "index": "28",
+        "template": "Can I get my {name} without {ingredient_list}?"
+      },
+      {
+        "index": "29",
+        "template": "I'd like my {name} without {ingredient_list}."
+      },
+      {
+        "index": "30",
+        "template": "I'd prefer my {name} without {ingredient_list}."
+      },
+      {
+        "index": "31",
+        "template": "I'd rather have my {name} without {ingredient_list}."
+      },
+      {
+        "index": "32",
+        "template": "Is it possible to have my {name} without {ingredient_list}?"
+      },
+      {
+        "index": "33",
+        "template": "I'd rather not have {ingredient_list} on my {name}."
+      },
+      {
+        "index": "34",
+        "template": "I'm not a fan of {ingredient_list} on my {name}."
+      },
+      {
+        "index": "35",
+        "template": "I don't really want {ingredient_list} on my {name}."
+      },
+      {
+        "index": "36",
+        "template": "I prefer no {ingredient_list} on my {name}."
+      },
+      {
+        "index": "37",
+        "template": "Actually, no {ingredient_list} on my {name}."
+      },
+      {
+        "index": "38",
+        "template": "Hold on, no {ingredient_list} on that {name}."
+      }
+    ]
+  },
+  {
+    "profile": "modify_size / target_item=explicit + target_field_value=explicit",
+    "profile_id": "C6",
+    "difficulty_band": "Control",
+    "combo_key": "None (all explicit)",
+    "n_implicit_drivers": 0,
+    "target_count": 4,
+    "n_unique_templates": 36,
+    "template_filter": {
+      "amendment_type": "modify_size",
+      "target_item": "explicit",
+      "target_field_value": "explicit"
+    },
+    "inferences": [
+      "None (all explicit)"
+    ],
+    "observed_acc_all": 99.23,
+    "observed_acc_flag": 99.62,
+    "observed_n": 127,
+    "templates": [
+      {
+        "index": "0",
+        "template": "Change my {size} {name} to {new_item_with_article}."
+      },
+      {
+        "index": "1",
+        "template": "Make my {name} {new_item_with_article} instead of {size}."
+      },
+      {
+        "index": "2",
+        "template": "Make that {size} {name} {new_item_with_article} instead."
+      },
+      {
+        "index": "3",
+        "template": "I'll have {new_item_with_article} instead of {item_with_article}."
+      },
+      {
+        "index": "4",
+        "template": "Forget {item_with_article}. Make that {new_item_with_article}."
+      },
+      {
+        "index": "5",
+        "template": "Forget {item_with_article} I want {new_item_with_article}."
+      },
+      {
+        "index": "6",
+        "template": "I don't want {size} {name} I want {new_item_with_article}."
+      },
+      {
+        "index": "10",
+        "template": "Make that {name} {new_size} instead."
+      },
+      {
+        "index": "11",
+        "template": "Change my {name} to {new_size}."
+      },
+      {
+        "index": "12",
+        "template": "Change {item_with_article} to {new_size}."
+      },
+      {
+        "index": "13",
+        "template": "Make {item_with_article} {new_size}."
+      },
+      {
+        "index": "17",
+        "template": "I'm changing my order. Actually I want {new_item_with_article}. Drop {item_with_article}."
+      },
+      {
+        "index": "18",
+        "template": "I'd like to change my order. Make my {name} {new_size}."
+      },
+      {
+        "index": "19",
+        "template": "Wait, no. Make {item_with_article} {new_item_with_article}."
+      },
+      {
+        "index": "20",
+        "template": "No wait. {new_item_with_article} instead of {size} {name}."
+      },
+      {
+        "index": "24",
+        "template": "Wait, no. Make that {name} {new_size}."
+      },
+      {
+        "index": "25",
+        "template": "Actually I want {new_item_with_article}. Drop {item_with_article}."
+      },
+      {
+        "index": "26",
+        "template": "Make my {name} {new_size}."
+      },
+      {
+        "index": "27",
+        "template": "Actually I want {new_item_with_article}."
+      },
+      {
+        "index": "28",
+        "template": "Actually I want {item_with_article} to be {new_size}."
+      },
+      {
+        "index": "29",
+        "template": "Actually I want {item_with_article} {new_size}."
+      },
+      {
+        "index": "47",
+        "template": "Switch {item_with_article} to {new_size}."
+      },
+      {
+        "index": "53",
+        "template": "Change my {name} to the {new_size} size."
+      },
+      {
+        "index": "73",
+        "template": "{name} in {new_size}, please."
+      },
+      {
+        "index": "74",
+        "template": "I'd prefer {item_with_article} in {new_size}."
+      },
+      {
+        "index": "75",
+        "template": "Could we do {new_size} for {item_with_article}?"
+      },
+      {
+        "index": "76",
+        "template": "Let's go with {new_size} for {item_with_article} instead."
+      },
+      {
+        "index": "77",
+        "template": "I'll take {item_with_article} in {new_size}."
+      },
+      {
+        "index": "78",
+        "template": "Actually, make {item_with_article} {new_size}."
+      },
+      {
+        "index": "79",
+        "template": "Wait—make {item_with_article} {new_size}, please."
+      },
+      {
+        "index": "80",
+        "template": "On second thought, {new_size} for {item_with_article} instead."
+      },
+      {
+        "index": "81",
+        "template": "I'd prefer {new_size} for {item_with_article}."
+      },
+      {
+        "index": "84",
+        "template": "Wait. Make {item_with_article} {new_item_with_article}."
+      },
+      {
+        "index": "85",
+        "template": "Wait. {new_item_with_article} instead of {item_with_article}."
+      },
+      {
+        "index": "86",
+        "template": "Wait. Change {item_with_article} to {new_item_with_article}."
+      },
+      {
+        "index": "87",
+        "template": "Wait. I want {new_item_with_article}."
+      }
+    ]
+  },
+  {
+    "profile": "substitute / target_item=explicit + new_item_size=explicit",
+    "profile_id": "C7",
+    "difficulty_band": "Control",
+    "combo_key": "None (all explicit)",
+    "n_implicit_drivers": 0,
+    "target_count": 4,
+    "n_unique_templates": 39,
+    "template_filter": {
+      "amendment_type": "substitute",
+      "target_item": "explicit",
+      "new_item_size": "explicit"
+    },
+    "inferences": [
+      "None (all explicit)"
+    ],
+    "observed_acc_all": 99.23,
+    "observed_acc_flag": 99.62,
+    "observed_n": 127,
+    "generation_choices": {
+      "include_new_size": true
+    },
+    "templates": [
+      {
+        "index": "0",
+        "template": "I'm changing my order. Change my {item_template} to {new_item_with_article}."
+      },
+      {
+        "index": "1",
+        "template": "I'd like to change my order. Replace {item_with_article} with {new_item_with_article}."
+      },
+      {
+        "index": "2",
+        "template": "Can I change my order? Make my {item_template} {new_item_with_article}."
+      },
+      {
+        "index": "3",
+        "template": "Change my {item_template} to {new_item_with_article}."
+      },
+      {
+        "index": "4",
+        "template": "Make that {new_item_with_article} instead of {item_template}."
+      },
+      {
+        "index": "5",
+        "template": "I'd like to replace {item_with_article} with {new_item_with_article}."
+      },
+      {
+        "index": "6",
+        "template": "Forget {item_with_article}. Make that {new_item_with_article}."
+      },
+      {
+        "index": "7",
+        "template": "No wait. I'll have {new_item_with_article} instead of {item_with_article}."
+      },
+      {
+        "index": "8",
+        "template": "I don't want {item_with_article}. I'll have {new_item_with_article} instead."
+      },
+      {
+        "index": "9",
+        "template": "I'm changing my order. Make my {item_template} {new_item_with_article}."
+      },
+      {
+        "index": "10",
+        "template": "I'd like to change my order. I want {new_item_with_article} instead of {item_with_article}."
+      },
+      {
+        "index": "11",
+        "template": "Actually I want {new_item_with_article}. Drop {item_with_article}."
+      },
+      {
+        "index": "12",
+        "template": "Make my {item_template} {new_item_with_article}."
+      },
+      {
+        "index": "13",
+        "template": "Wait, no. Make {item_with_article} {new_item_with_article}."
+      },
+      {
+        "index": "14",
+        "template": "No wait. {new_item_with_article} instead of {item_with_article}."
+      },
+      {
+        "index": "49",
+        "template": "Remove {item_with_article}. Add {new_item_with_article}."
+      },
+      {
+        "index": "50",
+        "template": "Drop {item_with_article}. I want to add {new_item_with_article}."
+      },
+      {
+        "index": "51",
+        "template": "Forget {item_with_article}. Add {new_item_with_article}."
+      },
+      {
+        "index": "52",
+        "template": "Please remove {item_with_article}. I'd like to add {new_item_with_article}."
+      },
+      {
+        "index": "53",
+        "template": "Remove {item_with_article} from my order. Add {new_item_with_article}."
+      },
+      {
+        "index": "54",
+        "template": "Drop {item_with_article}. I'd like to add {new_item_with_article} instead."
+      },
+      {
+        "index": "55",
+        "template": "I don't want {item_with_article}. Add {new_item_with_article}."
+      },
+      {
+        "index": "56",
+        "template": "Actually I don't want {item_with_article}. I want to add {new_item_with_article}."
+      },
+      {
+        "index": "57",
+        "template": "Wait. I don't want {item_with_article}. Add {new_item_with_article}."
+      },
+      {
+        "index": "58",
+        "template": "I don't want {item_with_article}. I'd like to add {new_item_with_article}."
+      },
+      {
+        "index": "59",
+        "template": "No wait. No {item_template}. Add {new_item_with_article}."
+      },
+      {
+        "index": "60",
+        "template": "Remove {item_with_article}. I want {new_item_with_article}."
+      },
+      {
+        "index": "61",
+        "template": "Drop {item_with_article}. I'll have {new_item_with_article}."
+      },
+      {
+        "index": "62",
+        "template": "Forget {item_with_article}. I want {new_item_with_article}."
+      },
+      {
+        "index": "63",
+        "template": "Remove {item_with_article}. I'll have {new_item_with_article} instead."
+      },
+      {
+        "index": "64",
+        "template": "Drop {item_with_article}. I'd like {new_item_with_article} instead."
+      },
+      {
+        "index": "65",
+        "template": "Please remove {item_with_article}. I want {new_item_with_article}."
+      },
+      {
+        "index": "66",
+        "template": "I don't want {item_with_article}. I want {new_item_with_article}."
+      },
+      {
+        "index": "67",
+        "template": "Actually I don't want {item_with_article}. I'll have {new_item_with_article}."
+      },
+      {
+        "index": "68",
+        "template": "Wait. I don't want {item_with_article}. I want {new_item_with_article}."
+      },
+      {
+        "index": "69",
+        "template": "I don't want {item_with_article}. I'd like {new_item_with_article}."
+      },
+      {
+        "index": "70",
+        "template": "No wait. No {item_template}. I want {new_item_with_article}."
+      },
+      {
+        "index": "71",
+        "template": "Actually I don't want {item_with_article}. I'd like {new_item_with_article}."
+      },
+      {
+        "index": "72",
+        "template": "Hold on, I don't want {item_with_article}. Let me have {new_item_with_article}."
+      }
+    ]
+  }
+]

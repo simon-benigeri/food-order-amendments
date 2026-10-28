@@ -1,0 +1,32 @@
+example_id,reason
+hard_add_existing_same_size_0031,recency_heuristic_only: deictic with no disambiguation clue
+hard_add_existing_same_size_0032,recency_heuristic_only: deictic with no disambiguation clue
+hard_add_existing_same_size_0033,recency_heuristic_only: deictic with no disambiguation clue
+hard_add_existing_same_size_0034,recency_heuristic_only: deictic with no disambiguation clue
+hard_add_existing_same_size_0035,recency_heuristic_only: deictic with no disambiguation clue
+hard_add_existing_same_size_0036,recency_heuristic_only: deictic with no disambiguation clue
+hard_add_existing_same_size_0037,recency_heuristic_only: deictic with no disambiguation clue
+hard_add_existing_same_size_0038,recency_heuristic_only: deictic with no disambiguation clue
+hard_add_existing_same_size_0039,recency_heuristic_only: deictic with no disambiguation clue
+hard_add_existing_same_size_0040,recency_heuristic_only: deictic with no disambiguation clue
+hard_substitute_0065,unsized_anchor: McFlurry with M&M's Candies (no size) -> Vanilla Shake (size=medium)
+hard_substitute_0066,unsized_anchor: McFlurry with OREO Cookies (no size) -> Vanilla Shake (size=medium)
+hard_substitute_0068,unsized_anchor: double quarter pounder with cheese and bacon (no size) -> chicken nuggets (size=20)
+hard_substitute_0070,unsized_anchor: cheeseburger (no size) -> chicken nuggets (size=20)
+hard_substitute_0071,unsized_anchor: apple slices (no size) -> fries (size=medium)
+hard_substitute_0073,unsized_anchor: Vanilla Cone (no size) -> Vanilla Shake (size=small)
+hard_substitute_0076,unsized_anchor: Big Mac (no size) -> chicken nuggets (size=6)
+hard_substitute_0078,unsized_anchor: apple slices (no size) -> fries (size=medium)
+hard_substitute_0080,unsized_anchor: McFlurry with M&M's Candies (no size) -> Chocolate Shake (size=medium)
+hard_substitute_0081,recency_heuristic_only: deictic with no disambiguation clue
+hard_substitute_0082,recency_heuristic_only: deictic with no disambiguation clue
+hard_substitute_0083,recency_heuristic_only: deictic with no disambiguation clue
+hard_substitute_0084,recency_heuristic_only: deictic with no disambiguation clue
+hard_substitute_0086,recency_heuristic_only: deictic with no disambiguation clue
+hard_substitute_0087,recency_heuristic_only: deictic with no disambiguation clue
+hard_substitute_0088,recency_heuristic_only: deictic with no disambiguation clue
+hard_substitute_0089,recency_heuristic_only: deictic with no disambiguation clue
+hard_substitute_0090,unsized_anchor: double cheeseburger (no size) -> chicken nuggets (size=6)
+hard_substitute_0211,unsized_anchor: McFlurry with OREO Cookies (no size) -> Vanilla Shake (size=small)
+hard_substitute_0212,unsized_anchor: quarter pounder with cheese (no size) -> chicken nuggets (size=10)
+hard_substitute_0213,unsized_anchor: cheeseburger (no size) -> chicken nuggets (size=6)

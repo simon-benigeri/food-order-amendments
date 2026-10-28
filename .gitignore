@@ -1,0 +1,20 @@
+# Model outputs and analysis — distributed via Zenodo, not git (~785 MB)
+results/
+
+# Secrets
+.env
+*.env
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/

@@ -1,0 +1,61 @@
+index,amendment_type,amendment_offer,amendment_offer_breakdown,amendment_type_value,target_item,target_field,target_field_value,new_item,new_item_size,template,unique,original,filter_ambiguous_alts
+0,delete,explicit,explicitly_mentioned,explicit,explicit,N/A,N/A,N/A,N/A,I'm changing my order. Please remove {item_with_article}.,1,1,0
+1,delete,explicit,explicitly_mentioned,explicit,explicit,N/A,N/A,N/A,N/A,I'd like to change my order. Please remove {item_with_article}.,1,1,0
+2,delete,explicit,explicitly_mentioned,explicit,explicit,N/A,N/A,N/A,N/A,Can I change my order? Please remove {item_with_article}.,1,1,0
+3,delete,explicit,explicitly_mentioned,explicit,explicit,N/A,N/A,N/A,N/A,Change my order. Please remove {item_with_article}.,1,1,0
+4,delete,implicit,not_mentioned,explicit,explicit,N/A,N/A,N/A,N/A,Remove {item_with_article} from my order.,1,1,0
+5,delete,implicit,not_mentioned,explicit,explicit,N/A,N/A,N/A,N/A,Forget {item_with_article}.,1,1,0
+6,delete,implicit,not_mentioned,explicit,explicit,N/A,N/A,N/A,N/A,Please remove {item_with_article} from my order.,1,1,0
+7,delete,implicit,not_mentioned,explicit,explicit,N/A,N/A,N/A,N/A,Please remove {item_with_article}.,1,1,0
+8,delete,implicit,not_mentioned,explicit,explicit,N/A,N/A,N/A,N/A,Uhm...actually remove {item_with_article} from my order.,1,1,0
+9,delete,explicit,explicitly_mentioned,implicit,explicit,N/A,N/A,N/A,N/A,I'm changing my order. I don't want {item_with_article}.,1,1,0
+10,delete,explicit,explicitly_mentioned,implicit,explicit,N/A,N/A,N/A,N/A,I'd like to change my order. I don't want {item_with_article}.,1,1,0
+11,delete,explicit,explicitly_mentioned,implicit,explicit,N/A,N/A,N/A,N/A,Can I change my order? I don't want {item_with_article}.,1,1,0
+12,delete,explicit,explicitly_mentioned,implicit,explicit,N/A,N/A,N/A,N/A,Change my order. I don't want {item_with_article}.,1,1,0
+13,delete,implicit,requires_inference,implicit,explicit,N/A,N/A,N/A,N/A,Wait. I don't want {item_with_article}.,1,1,0
+14,delete,implicit,requires_inference,implicit,explicit,N/A,N/A,N/A,N/A,Actually I don't want {item_with_article}.,1,1,0
+15,delete,implicit,requires_inference,implicit,explicit,N/A,N/A,N/A,N/A,"Hold on, I don't want {item_with_article}.",1,1,0
+16,delete,implicit,requires_inference,implicit,explicit,N/A,N/A,N/A,N/A,No wait. No {item_template}.,1,1,0
+17,delete,implicit,requires_inference,implicit,explicit,N/A,N/A,N/A,N/A,No actually. No {item_template}.,1,1,0
+18,delete,implicit,requires_inference,implicit,explicit,N/A,N/A,N/A,N/A,No. I don't want {item_with_article}.,1,1,0
+19,delete,implicit,requires_inference,implicit,explicit,N/A,N/A,N/A,N/A,I don't want {item_with_article}.,1,1,0
+20,delete,implicit,requires_inference,implicit,explicit,N/A,N/A,N/A,N/A,I don't want that actually. No {item_template}.,1,1,0
+21,delete,implicit,not_mentioned,explicit,explicit,N/A,N/A,N/A,N/A,No wait. I don't want {item_with_article}. Remove it from my order.,1,1,0
+22,delete,implicit,not_mentioned,explicit,implicit__indirect,N/A,N/A,N/A,N/A,Remove {indirect_item_with_article} from my order.,1,1,0
+23,delete,implicit,not_mentioned,explicit,implicit__indirect,N/A,N/A,N/A,N/A,Forget {indirect_item_with_article}.,1,1,0
+24,delete,implicit,not_mentioned,explicit,implicit__indirect,N/A,N/A,N/A,N/A,Uhm...actually remove {indirect_item_with_article} from my order.,1,1,0
+25,delete,implicit,not_mentioned,explicit,implicit__indirect,N/A,N/A,N/A,N/A,No wait. I don't want {indirect_item_with_article}. Remove it from my order.,1,1,0
+26,delete,implicit,requires_inference,implicit,implicit__indirect,N/A,N/A,N/A,N/A,I don't want that actually. No {indirect_item_reference}.,1,1,0
+27,delete,explicit,explicitly_mentioned,implicit,implicit__indirect,N/A,N/A,N/A,N/A,I'm changing my order. I don't want {indirect_item_with_article}.,1,1,0
+28,delete,implicit,requires_inference,implicit,implicit__indirect,N/A,N/A,N/A,N/A,No wait. No {indirect_item_reference}.,1,1,0
+29,delete,implicit,requires_inference,implicit,implicit__indirect,N/A,N/A,N/A,N/A,No. I don't want {indirect_item_with_article}.,1,1,0
+30,delete,implicit,requires_inference,implicit,implicit__indirect,N/A,N/A,N/A,N/A,Actually I don't want {indirect_item_with_article}.,1,1,0
+31,delete,implicit,not_mentioned,explicit,explicit,N/A,N/A,N/A,N/A,Drop {item_with_article}.,1,1,0
+32,delete,implicit,not_mentioned,explicit,explicit,N/A,N/A,N/A,N/A,Drop {item_with_article} from my order.,1,1,0
+33,delete,implicit,not_mentioned,explicit,explicit,N/A,N/A,N/A,N/A,Just drop {item_with_article}.,1,1,0
+34,delete,implicit,not_mentioned,explicit,explicit,N/A,N/A,N/A,N/A,Wait. Drop {item_with_article}.,1,1,0
+35,delete,implicit,not_mentioned,explicit,explicit,N/A,N/A,N/A,N/A,Nevermind. Drop {item_with_article}.,1,1,0
+36,delete,implicit,not_mentioned,explicit,explicit,N/A,N/A,N/A,N/A,Hold on. Drop {item_with_article} from my order.,1,1,0
+37,delete,implicit,requires_inference,implicit,explicit,N/A,N/A,N/A,N/A,I prefer not to get {item_with_article} actually.,1,1,0
+38,delete,implicit,requires_inference,implicit,explicit,N/A,N/A,N/A,N/A,I'd rather not get {item_with_article}.,1,1,0
+39,delete,implicit,requires_inference,implicit,explicit,N/A,N/A,N/A,N/A,"I'd rather not get {item_with_article}, actually.",1,1,0
+40,delete,implicit,requires_inference,implicit,explicit,N/A,N/A,N/A,N/A,I'd prefer not to have {item_with_article}.,1,1,0
+41,delete,implicit,requires_inference,implicit,explicit,N/A,N/A,N/A,N/A,Wait. I'd rather not get {item_with_article}.,1,1,0
+42,delete,implicit,requires_inference,implicit,explicit,N/A,N/A,N/A,N/A,Nevermind. I prefer not to have {item_with_article}.,1,1,0
+43,delete,implicit,requires_inference,implicit,explicit,N/A,N/A,N/A,N/A,Hold on. I'd rather not get {item_with_article}.,1,1,0
+44,delete,implicit,not_mentioned,explicit,implicit__indirect,N/A,N/A,N/A,N/A,Drop {indirect_item_with_article}.,1,1,0
+45,delete,implicit,requires_inference,implicit,implicit__indirect,N/A,N/A,N/A,N/A,Nevermind {indirect_item_with_article}.,1,1,0
+46,delete,implicit,requires_inference,implicit,explicit,N/A,N/A,N/A,N/A,Nevermind {item_with_article}.,1,1,0
+47,delete,implicit,requires_inference,implicit,implicit__indirect,N/A,N/A,N/A,N/A,I'd rather not get {indirect_item_with_article}.,1,1,0
+48,delete,implicit,requires_inference,implicit,implicit__indirect,N/A,N/A,N/A,N/A,"Actually, I prefer not to have {indirect_item_with_article}.",1,1,0
+49,delete,explicit,explicitly_mentioned,explicit,implicit__indirect,N/A,N/A,N/A,N/A,I'm changing my order. Please remove {indirect_item_with_article}.,1,0,0
+50,delete,explicit,explicitly_mentioned,explicit,implicit__indirect,N/A,N/A,N/A,N/A,I'd like to change my order. Please remove {indirect_item_with_article}.,1,0,0
+51,delete,explicit,explicitly_mentioned,explicit,implicit__indirect,N/A,N/A,N/A,N/A,Can I change my order? Please remove {indirect_item_with_article}.,1,0,0
+52,delete,explicit,explicitly_mentioned,explicit,implicit__indirect,N/A,N/A,N/A,N/A,Change my order. Please remove {indirect_item_with_article}.,1,0,0
+53,delete,explicit,explicitly_mentioned,implicit,implicit__indirect,N/A,N/A,N/A,N/A,I'd like to change my order. I don't want {indirect_item_with_article}.,1,0,0
+54,delete,explicit,explicitly_mentioned,implicit,implicit__indirect,N/A,N/A,N/A,N/A,Can I change my order? I don't want {indirect_item_with_article}.,1,0,0
+55,delete,implicit,not_mentioned,explicit,implicit__indirect,N/A,N/A,N/A,N/A,Please remove {indirect_item_with_article} from my order.,1,0,0
+56,delete,implicit,not_mentioned,explicit,implicit__indirect,N/A,N/A,N/A,N/A,Please remove {indirect_item_with_article}.,1,0,0
+57,delete,implicit,requires_inference,implicit,implicit__indirect,N/A,N/A,N/A,N/A,Wait. I don't want {indirect_item_with_article}.,1,0,0
+58,delete,implicit,requires_inference,implicit,implicit__indirect,N/A,N/A,N/A,N/A,"Hold on, I don't want {indirect_item_with_article}.",1,0,0
+59,delete,implicit,requires_inference,implicit,implicit__indirect,N/A,N/A,N/A,N/A,No actually. No {indirect_item_reference}.,1,0,0
