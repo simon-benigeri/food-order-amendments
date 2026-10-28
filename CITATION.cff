@@ -9,7 +9,9 @@ authors:
   - family-names: Birnbaum
     given-names: Larry
     affiliation: Northwestern University
-license: CC-BY-4.0
+license:
+  - MIT
+  - CC-BY-4.0
 repository-code: "https://github.com/simon-benigeri/food-order-amendments"
 preferred-citation:
   type: conference-paper
