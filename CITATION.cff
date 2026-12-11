@@ -23,7 +23,8 @@ preferred-citation:
     - family-names: Birnbaum
       given-names: Larry
       affiliation: Northwestern University
-  collection-title: "Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing"
+  collection-title: "Findings of the Association for Computational Linguistics: EMNLP 2026"
   publisher:
     name: "Association for Computational Linguistics"
   year: 2026
+  url: "https://aclanthology.org/2026.findings-emnlp.1380/"

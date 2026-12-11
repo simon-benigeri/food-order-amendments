@@ -2,9 +2,9 @@
 
 Code and data for **"Characterizing and assessing robust conversational interaction:
 Amendments in order specification"** — Simon Benigeri and Larry Birnbaum, Northwestern
-University. *Proceedings of EMNLP 2026.*
+University. *Findings of EMNLP 2026.*
 
-- **Paper:** [`paper.pdf`](paper.pdf) · ACL Anthology: _TODO: add link_
+- **Paper:** [ACL Anthology](https://aclanthology.org/2026.findings-emnlp.1380/)
 - **Raw model outputs and analysis (~785 MB):** Zenodo — _TODO: add DOI_
 
 ## What this is
@@ -83,10 +83,11 @@ python -m query.query_openai_api \
   title     = {Characterizing and assessing robust conversational interaction:
                Amendments in order specification},
   author    = {Benigeri, Simon and Birnbaum, Larry},
-  booktitle = {Proceedings of the 2026 Conference on Empirical Methods in
-               Natural Language Processing},
+  booktitle = {Findings of the Association for Computational Linguistics:
+               EMNLP 2026},
   year      = {2026},
-  publisher = {Association for Computational Linguistics}
+  publisher = {Association for Computational Linguistics},
+  url       = {https://aclanthology.org/2026.findings-emnlp.1380/}
 }
 ```
 
