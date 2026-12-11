@@ -7,6 +7,60 @@ University. *Findings of EMNLP 2026.*
 - **Paper:** [ACL Anthology](https://aclanthology.org/2026.findings-emnlp.1380/)
 - **Raw model outputs and analysis (~785 MB):** [Zenodo](https://zenodo.org/records/25101657) (DOI: 10.5281/zenodo.25101657)
 
+## The problem
+
+Given a food order and an amendment, return the correct final order:
+
+```
+Order:      "I'll have a cheeseburger, large fries, and a large Coca-Cola."
+Amendment:  "Wait, I'll have a Sprite instead."
+Output:     [(cheeseburger, main, null, []),
+             (fries, side, large, []),
+             (Sprite, drink, large, [])]
+```
+
+The model must infer that the Sprite replaces the Coca-Cola (zero anaphora) and that it's *large* (inherited from the replaced item). How a component is left implicit determines the inference required — and that's what this benchmark systematically tests.
+
+## What we test
+
+Given an order and an amendment, the model must determine several things. Some are stated explicitly, others must be inferred:
+
+**Explicit** — *"Replace my Coca-Cola with a large Sprite."*
+| Component | Value |
+|---|---|
+| amendment type | stated — "Replace" → substitute |
+| target item | stated — "my Coca-Cola" |
+| new item size | stated — "large" |
+
+**Three things left implicit** — *"Wait, I'll have a Sprite instead."*
+| Component | Inference |
+|---|---|
+| amendment type | "instead" → substitute |
+| target item | zero anaphora (unnamed — must be the Coca-Cola) |
+| new item size | inheritance (from the replaced item's size) |
+
+*How* a component is left implicit determines the inference. The same component — target item — can require different inferences depending on the utterance:
+
+| Utterance | Inference |
+|---|---|
+| *"Make **that** a Sprite."* | deictic reference |
+| *"Make **my drink** a Sprite."* | indirect reference |
+| *"I'll have a Sprite instead."* | zero anaphora |
+
+The benchmark is a controlled grid over these dimensions: **7 components × 4 operations × 5 inference types**.
+
+## Key findings
+
+The hardest inference×operation pairs drop below 80% for 7 flagship models:
+
+<p align="center"><img src="docs/img/hard_pairs.png" width="560" alt="Hardest inference-operation pairs"></p>
+
+Simulated function calling — forcing the model to commit to a parameterized edit operation — helps consistently (+3.2 pp), but doesn't eliminate the failures:
+
+<p align="center"><img src="docs/img/methods.png" width="480" alt="Methods comparison"></p>
+
+Models can ask effective clarification questions (precision >90%) but rarely do — only 11% of the time, and just 26% even on genuinely ambiguous examples.
+
 ## What this is
 
 A synthetic benchmark of fast-food orders paired with **amendments** — utterances that
