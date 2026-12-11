@@ -61,17 +61,12 @@ Simulated function calling — forcing the model to commit to a parameterized ed
 
 Models can ask effective clarification questions (precision >90%) but rarely do — only 11% of the time, and just 26% even on genuinely ambiguous examples.
 
-## What this is
+## Contributions
 
-A synthetic benchmark of fast-food orders paired with **amendments** — utterances that
-revise an order already in progress — plus the harness used to measure how well LLMs
-apply them.
-
-Ground truth is never hand-annotated. Each example is built by sampling an order,
-sampling one amendment, and rendering both as utterances from string templates. Because
-we choose the amendment, the correct resulting order is known by construction, and so is
-**which components were left implicit and what kind of inference recovers them**. That
-makes the benchmark a controlled grid: 7 components × 4 operations × 5 inference types.
+1. **A framework** that decomposes amendments into components and maps how each is expressed to the pragmatic inferences required to resolve them, together with a system for generating controlled test examples.
+2. **A broad evaluation** of 23 models showing that specific inferences remain disproportionately hard even on a deliberately simple task.
+3. **A comparison of prompting methods** — including two-step prompting and function calling — showing that none eliminates these failure modes.
+4. **Evidence that models can ask effective clarification questions but rarely do so**, even when asking would clearly help, suggesting that improving this ability would directly benefit robustness.
 
 ## Layout
 
