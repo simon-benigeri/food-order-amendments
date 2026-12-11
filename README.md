@@ -5,7 +5,7 @@ Amendments in order specification"** — Simon Benigeri and Larry Birnbaum, Nort
 University. *Findings of EMNLP 2026.*
 
 - **Paper:** [ACL Anthology](https://aclanthology.org/2026.findings-emnlp.1380/)
-- **Raw model outputs and analysis (~785 MB):** Zenodo — _TODO: add DOI_
+- **Raw model outputs and analysis (~785 MB):** [Zenodo](https://zenodo.org/records/25101657) (DOI: 10.5281/zenodo.25101657)
 
 ## What this is
 
