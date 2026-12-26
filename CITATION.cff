@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-title: "Amendments in Order Specification"
+title: "AmendmentBench: Food Orders"
 message: "If you use this code or data, please cite the paper."
 type: dataset
 authors:
@@ -27,4 +27,7 @@ preferred-citation:
   publisher:
     name: "Association for Computational Linguistics"
   year: 2026
+  doi: "10.18653/2026.findings-emnlp.1380"
+  start: 29321
+  end: 29360
   url: "https://aclanthology.org/2026.findings-emnlp.1380/"

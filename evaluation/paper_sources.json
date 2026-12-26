@@ -1,0 +1,14 @@
+{
+  "broad/analysis/layer1/model_performance_summary_T1_leaderboard.csv": "0a10fdd5387d1881b20c7d7ad38a0ee8ef075c120e277f7afefb17438a1a0429",
+  "broad/analysis/layer2/hardness_profile.csv": "7d2fce0a96008a7b5cfca374dea1fcde472a227d64bd154afd9f4270b92496f6",
+  "hard_inference/analysis/e1_standard/layer1/model_performance_summary_T1_leaderboard.csv": "48c2ef116e4448bdf1fce7d68d56793de8cc08eebb60e8e85103a259ec1d805e",
+  "hard_inference/analysis/e1_standard/layer2/hardness_by_bucket.csv": "3f8cf054b911acba5bb07aa0d77477bc981edbf56bd340a53adb91d2affab23a",
+  "hard_inference/analysis/e1_standard/layer2/hardness_by_inference.csv": "92b8e1b992e8a3d780aa71ae8f5b105d387174720b15130f569198bb0d2aa67f",
+  "hard_inference/analysis/e2_twostep/layer1/model_performance_summary_T1_leaderboard.csv": "72cceed50e7bfffdc4ee798528c4c2bd8e5ae27d07f2ed1d17ed81d767cfa5f2",
+  "hard_inference/analysis/e2_twostep/layer2/hardness_by_bucket.csv": "dcc15b22bb37a4ccc4448fe0772631d4e4f923f4b4a1107f5c664fecf27f818e",
+  "hard_inference/analysis/e3_fc/layer1/model_performance_summary_T1_leaderboard.csv": "a4487df2b3e0d58b71a00f58de560f3c1c8823fe104ad0cdcb3bd53b219ddc48",
+  "hard_inference/analysis/e3_fc/layer2/hardness_by_bucket.csv": "481ff9aa3bbd68f4a3e617d9ce53807036b5ada482036e3954817f0cbcc30708",
+  "hard_inference/analysis/e5_fc_native/layer1/model_performance_summary_T1_leaderboard.csv": "29c80ff97747ee4514451a363fb13b422a857251692ff415cf9031e9ee01b654",
+  "hard_inference/analysis/e6_clarification/e6_clarification_subset_summary.csv": "eed9600335ed73d5f047713daac8bc2350a4d7d55048cabbb5a78106745ffb6e",
+  "hard_inference/analysis/e6_clarification/recency/e6_recency_ambiguous_summary.csv": "27275c6487eb7c31fd83388152da3d5842c83435bf71fcce95ad81555835f313"
+}

@@ -1,0 +1,138 @@
+table,row,metric,published
+2,broad,accuracy,97.7
+2,broad,min,97.1
+2,broad,max,98.2
+2,broad,pass_at_5,98.6
+2,broad,pass_all_5,96.1
+2,e1_standard,accuracy,93.4
+2,e1_standard,min,91.9
+2,e1_standard,max,96.2
+2,e1_standard,pass_at_5,95.7
+2,e1_standard,pass_all_5,89.7
+2,e2_twostep,accuracy,93.6
+2,e2_twostep,min,91.5
+2,e2_twostep,max,95.7
+2,e2_twostep,pass_at_5,95.5
+2,e2_twostep,pass_all_5,90.6
+2,e3_fc,accuracy,96.6
+2,e3_fc,min,94.2
+2,e3_fc,max,97.7
+2,e3_fc,pass_at_5,98.3
+2,e3_fc,pass_all_5,93.4
+2,e5_fc_native,accuracy,94.6
+2,e5_fc_native,min,90.2
+2,e5_fc_native,max,98.0
+2,e5_fc_native,pass_at_5,97.4
+2,e5_fc_native,pass_all_5,91.2
+4,inheritance/substitute,n,110
+4,inheritance/substitute,E1,79.9
+4,inheritance/substitute,E2,75.8
+4,inheritance/substitute,E3,90.5
+4,deictic ref./substitute,n,50
+4,deictic ref./substitute,E1,80.7
+4,deictic ref./substitute,E2,69.7
+4,deictic ref./substitute,E3,87.5
+4,inheritance/add_existing_same_size,n,50
+4,inheritance/add_existing_same_size,E1,89
+4,inheritance/add_existing_same_size,E2,94.7
+4,inheritance/add_existing_same_size,E3,94.4
+4,zero anaphora/substitute,n,50
+4,zero anaphora/substitute,E1,89.7
+4,zero anaphora/substitute,E2,93.9
+4,zero anaphora/substitute,E3,98.8
+4,indirect ref./substitute,n,50
+4,indirect ref./substitute,E1,90
+4,indirect ref./substitute,E2,87.6
+4,indirect ref./substitute,E3,95.8
+4,indirect ref./add_existing_different_size,n,80
+4,indirect ref./add_existing_different_size,E1,91.5
+4,indirect ref./add_existing_different_size,E2,93.9
+4,indirect ref./add_existing_different_size,E3,92.5
+4,indirect ref./modify_ingredients,n,20
+4,indirect ref./modify_ingredients,E1,93.3
+4,indirect ref./modify_ingredients,E2,92.4
+4,indirect ref./modify_ingredients,E3,94.6
+4,indirect ref./delete,n,20
+4,indirect ref./delete,E1,93.7
+4,indirect ref./delete,E2,96.9
+4,indirect ref./delete,E3,98.1
+5,E6/gemini-2.5-pro,accuracy,96.7
+5,E6/gemini-2.5-pro,delta_e1,13.5
+5,E6/gemini-2.5-pro,clar_rate,13.5
+5,E6/gemini-2.5-pro,slot_recall_when_asked,54.5
+5,E6/gemini-2.5-pro,slot_precision,98.9
+5,E6/gpt-5,accuracy,94.1
+5,E6/gpt-5,delta_e1,12.0
+5,E6/gpt-5,clar_rate,16.7
+5,E6/gpt-5,slot_recall_when_asked,58.6
+5,E6/gpt-5,slot_precision,97.0
+5,E6/gpt-4o,accuracy,90.6
+5,E6/gpt-4o,delta_e1,1.9
+5,E6/gpt-4o,clar_rate,18.5
+5,E6/gpt-4o,slot_recall_when_asked,51.2
+5,E6/gpt-4o,slot_precision,81.1
+5,E6/claude-opus-4-6,accuracy,90.7
+5,E6/claude-opus-4-6,delta_e1,6.8
+5,E6/claude-opus-4-6,clar_rate,4.8
+5,E6/claude-opus-4-6,slot_recall_when_asked,62.4
+5,E6/claude-opus-4-6,slot_precision,100.0
+5,E6/claude-sonnet-4-5,accuracy,89.8
+5,E6/claude-sonnet-4-5,delta_e1,3.5
+5,E6/claude-sonnet-4-5,clar_rate,12
+5,E6/claude-sonnet-4-5,slot_recall_when_asked,52.1
+5,E6/claude-sonnet-4-5,slot_precision,91.8
+5,E6/hermes-3-llama-3.1-405b,accuracy,93.8
+5,E6/hermes-3-llama-3.1-405b,delta_e1,2.3
+5,E6/hermes-3-llama-3.1-405b,clar_rate,7.2
+5,E6/hermes-3-llama-3.1-405b,slot_recall_when_asked,44
+5,E6/hermes-3-llama-3.1-405b,slot_precision,87.3
+5,E6/deepseek-v3.2,accuracy,85.9
+5,E6/deepseek-v3.2,delta_e1,-2.1
+5,E6/deepseek-v3.2,clar_rate,4
+5,E6/deepseek-v3.2,slot_recall_when_asked,43.5
+5,E6/deepseek-v3.2,slot_precision,75.7
+5,E6/FLAGSHIP_AVG,accuracy,91.7
+5,E6/FLAGSHIP_AVG,delta_e1,5.4
+5,E6/FLAGSHIP_AVG,clar_rate,11
+5,E6/FLAGSHIP_AVG,slot_recall_when_asked,52.3
+5,E6/FLAGSHIP_AVG,slot_precision,90.2
+5,E7/gemini-2.5-pro,accuracy,44.4
+5,E7/gemini-2.5-pro,delta_e1,24.4
+5,E7/gemini-2.5-pro,clar_rate,26.4
+5,E7/gemini-2.5-pro,slot_recall_when_asked,40.5
+5,E7/gemini-2.5-pro,slot_precision,100
+5,E7/gpt-5,accuracy,45.2
+5,E7/gpt-5,delta_e1,14.4
+5,E7/gpt-5,clar_rate,28.4
+5,E7/gpt-5,slot_recall_when_asked,40.8
+5,E7/gpt-5,slot_precision,94.9
+5,E7/gpt-4o,accuracy,32.8
+5,E7/gpt-4o,delta_e1,31.2
+5,E7/gpt-4o,clar_rate,34
+5,E7/gpt-4o,slot_recall_when_asked,43.4
+5,E7/gpt-4o,slot_precision,71.5
+5,E7/claude-opus-4-6,accuracy,32
+5,E7/claude-opus-4-6,delta_e1,2.8
+5,E7/claude-opus-4-6,clar_rate,19.2
+5,E7/claude-opus-4-6,slot_recall_when_asked,42.9
+5,E7/claude-opus-4-6,slot_precision,100
+5,E7/claude-sonnet-4-5,accuracy,52
+5,E7/claude-sonnet-4-5,delta_e1,45.2
+5,E7/claude-sonnet-4-5,clar_rate,58
+5,E7/claude-sonnet-4-5,slot_recall_when_asked,41
+5,E7/claude-sonnet-4-5,slot_precision,65.9
+5,E7/hermes-3-llama-3.1-405b,accuracy,29.2
+5,E7/hermes-3-llama-3.1-405b,delta_e1,15.2
+5,E7/hermes-3-llama-3.1-405b,clar_rate,14
+5,E7/hermes-3-llama-3.1-405b,slot_recall_when_asked,47.1
+5,E7/hermes-3-llama-3.1-405b,slot_precision,87.5
+5,E7/deepseek-v3.2,accuracy,11.2
+5,E7/deepseek-v3.2,delta_e1,5.6
+5,E7/deepseek-v3.2,clar_rate,3.2
+5,E7/deepseek-v3.2,slot_recall_when_asked,42.5
+5,E7/deepseek-v3.2,slot_precision,53.3
+5,E7/FLAGSHIP_AVG,accuracy,35.3
+5,E7/FLAGSHIP_AVG,delta_e1,19.8
+5,E7/FLAGSHIP_AVG,clar_rate,26.2
+5,E7/FLAGSHIP_AVG,slot_recall_when_asked,42.6
+5,E7/FLAGSHIP_AVG,slot_precision,81.9

@@ -1,0 +1,378 @@
+{
+  "version": 1,
+  "archive": {
+    "doi": "10.5281/zenodo.25101657",
+    "sha256": "8f5987a4ee171e9eb29da67f02db23897ac3ddc5109e6c5b39dddf77c8120736"
+  },
+  "datasets": {
+    "Targeted": {
+      "path": "datasets/hard_inference_dataset.jsonl",
+      "sha256": "24021d75844200f52829c21a24b8031310e08297d666aeeb62c51b248053a941",
+      "rows": 770,
+      "exclude": "hard_inference_blacklist_recency_only",
+      "eligible": 720,
+      "eligible_ids_sha256": "8d6e83e9687ca8e0d56e7f8187132d81f1cb263e0cdeedc614f98dd70a0b5aaf"
+    },
+    "Broad": {
+      "path": "dataset_simple_constrained_patched_v2.jsonl",
+      "sha256": "b45e03836ca7b4aef4398e801a3ff5eeee234937602f65897de25250909286a9",
+      "rows": 862,
+      "exclude": "examples_to_ignore_v2",
+      "eligible": 711,
+      "eligible_ids_sha256": "a4dee3afa38ee240ba3205fb842927c59b15fd98fdf3a670a44c648288548a17",
+      "external": true
+    },
+    "BroadV3": {
+      "path": "datasets/dataset_simple_constrained_v3.jsonl",
+      "sha256": "67b35982cf308ea79c4a1d80d31bd9a48f8abd2c955fc4ef7e6d0b0025c08138",
+      "rows": 862,
+      "exclude": "examples_to_ignore_v2",
+      "eligible": 711,
+      "eligible_ids_sha256": "a4dee3afa38ee240ba3205fb842927c59b15fd98fdf3a670a44c648288548a17"
+    },
+    "Clarification": {
+      "path": "datasets/e6_clarification_subset.jsonl",
+      "sha256": "c3aecaf57f1163d0707c89b3ba4051b926153a552543db763abd7816762e90ca",
+      "rows": 330,
+      "exclude": "e6_metadata.blacklisted",
+      "eligible": 324,
+      "eligible_ids_sha256": "47ee6f3a8ae1d9b7a994eb16a8beb56c9c40bbe70e17e7c863e9fc9360faacc4"
+    },
+    "Underspecified": {
+      "path": "datasets/e6_recency_ambiguous.jsonl",
+      "sha256": "bd0476ee4168115a37bf5abcbe0b7b9141970fa38ef5c5cb8fd0d7fbb5f9b39a",
+      "rows": 50,
+      "exclude": "retain_all",
+      "eligible": 50,
+      "eligible_ids_sha256": "588390759752af5f85b32226f722045cca998ccac28f5227d18abde354ff2548"
+    },
+    "Shuffled": {
+      "path": "datasets/hard_inference_dataset_shuffled.jsonl",
+      "sha256": "a06411e67e051f2244778b9d33a895769c15894b91732d91fe6729586c0353f5",
+      "rows": 320,
+      "exclude": "hard_inference_blacklist_e4_shuffled",
+      "eligible": 289,
+      "eligible_ids_sha256": "a07326132dc360abed929b93767e4e38529dd18e35c09b52732c83402199ef59",
+      "archived_present": 308,
+      "archived_eligible": 278,
+      "archived_ids_sha256": "08e15f31a8387070f8a5a1c097ced2e27992446e18dcf85c7dad3d8c8ab2aa21"
+    }
+  },
+  "exclusion_lists": {
+    "examples_to_ignore_v2": {
+      "path": "exclusion_lists/examples_to_ignore_v2.csv",
+      "sha256": "47235f14794e9e47e2483b4f1b700cf5166d8e52a5e1bfa86b76b215e330bc16",
+      "rows": 151
+    },
+    "hard_inference_blacklist_e4_shuffled": {
+      "path": "exclusion_lists/hard_inference_blacklist_e4_shuffled.csv",
+      "sha256": "6d51f81430390adbf8546d76e932b3cad8ee90160e80d5bd37dfcbff8b2dc99b",
+      "rows": 31
+    },
+    "hard_inference_blacklist_recency_only": {
+      "path": "exclusion_lists/hard_inference_blacklist_recency_only.csv",
+      "sha256": "7c8344cbf567bf0010ff8931fc2b41776949ea2d88bfd296854dd3f503389300",
+      "rows": 50
+    }
+  },
+  "descriptive_tables": {
+    "9": [
+      "BroadV3",
+      "Targeted",
+      "Shuffled",
+      "Clarification",
+      "Underspecified"
+    ],
+    "10": [
+      "BroadV3",
+      "Targeted",
+      "Shuffled",
+      "Clarification",
+      "Underspecified"
+    ]
+  },
+  "model_groups": {
+    "flagships": [
+      "claude-opus-4-6",
+      "claude-sonnet-4-5",
+      "deepseek-v3.2",
+      "gemini-2.5-pro",
+      "gpt-4o",
+      "gpt-5",
+      "hermes-3-llama-3.1-405b"
+    ],
+    "native": [
+      "claude-opus-4-6",
+      "claude-sonnet-4-5",
+      "gemini-2.5-pro",
+      "gpt-4o",
+      "gpt-5"
+    ],
+    "broad": [
+      "claude-haiku-4-5",
+      "claude-opus-4-5",
+      "claude-opus-4-6",
+      "claude-sonnet-4-5",
+      "deepseek-v3.1-terminus",
+      "deepseek-v3.2",
+      "gemini-2.5-flash",
+      "gemini-2.5-flash-lite",
+      "gemini-2.5-pro",
+      "gpt-4.1",
+      "gpt-4.1-mini",
+      "gpt-4.1-nano",
+      "gpt-4o",
+      "gpt-4o-mini",
+      "gpt-5",
+      "gpt-5-mini",
+      "gpt-5-nano",
+      "hermes-3-llama-3.1-405b",
+      "llama-3.1-70b-instruct",
+      "llama-3.1-70b-instruct-turbo",
+      "llama-3.3-70b-instruct-turbo",
+      "minimax-m2.1",
+      "minimax-m2.5"
+    ],
+    "targeted": [
+      "claude-haiku-4-5",
+      "claude-opus-4-6",
+      "claude-sonnet-4-5",
+      "deepseek-v3.2",
+      "gemini-2.5-flash",
+      "gemini-2.5-flash-lite",
+      "gemini-2.5-pro",
+      "gpt-4o",
+      "gpt-4o-mini",
+      "gpt-5",
+      "gpt-5-mini",
+      "gpt-5-nano",
+      "hermes-3-llama-3.1-405b",
+      "llama-3.1-70b-instruct",
+      "llama-3.1-8b-instruct"
+    ],
+    "diagnostic": [
+      "claude-haiku-4-5",
+      "claude-opus-4-6",
+      "claude-sonnet-4-5",
+      "deepseek-v3.2",
+      "gemini-2.5-flash",
+      "gemini-2.5-pro",
+      "gpt-4o",
+      "gpt-5",
+      "hermes-3-llama-3.1-405b"
+    ]
+  },
+  "conditions": {
+    "E1": {
+      "dataset": "Targeted",
+      "method": "standard",
+      "prompt": "menu_simple",
+      "models": "targeted",
+      "comparison_group": "flagships",
+      "runs": 5,
+      "predictions": "hard_inference/model_outputs/{model}/{prompt}/hard_inference_dataset_predictions{suffix}.jsonl",
+      "zero_unsuffixed": false,
+      "evaluations": "hard_inference/eval_results/e1_standard/{model}_{prompt}__run_{run}.json",
+      "metrics": [
+        "strict_order_accuracy",
+        "pass_at_k",
+        "pass_pow_k"
+      ],
+      "tables": [
+        2,
+        3,
+        4
+      ],
+      "files_sha256": "26a0b72d21fe6bc5e2cede6b859a0da7fe02ce84dcb3e59eaa0aeb21fc782998"
+    },
+    "E2": {
+      "dataset": "Targeted",
+      "method": "two_step",
+      "prompt": "menu_simple_two_steps",
+      "models": "targeted",
+      "comparison_group": "flagships",
+      "runs": 5,
+      "predictions": "hard_inference/model_outputs_twostep/{model}/{prompt}/hard_inference_dataset_predictions{suffix}.jsonl",
+      "zero_unsuffixed": false,
+      "evaluations": "hard_inference/eval_results/e2_twostep/{model}_{prompt}__run_{run}.json",
+      "metrics": [
+        "strict_order_accuracy",
+        "pass_at_k",
+        "pass_pow_k"
+      ],
+      "tables": [
+        2,
+        4
+      ],
+      "files_sha256": "46761b2c6db6c3f557e124eeeeb2932da8a4057feb8ad024c3cdd35a909688e5"
+    },
+    "E3": {
+      "dataset": "Targeted",
+      "method": "simulated_tool",
+      "prompt": "menu_simple_fc",
+      "models": "targeted",
+      "comparison_group": "flagships",
+      "runs": 5,
+      "predictions": "hard_inference/model_outputs_fc/{model}/{prompt}/hard_inference_dataset_predictions{suffix}.jsonl",
+      "zero_unsuffixed": false,
+      "evaluations": "hard_inference/eval_results/e3_fc/{model}_{prompt}__run_{run}.json",
+      "metrics": [
+        "strict_order_accuracy",
+        "pass_at_k",
+        "pass_pow_k"
+      ],
+      "tables": [
+        2,
+        4
+      ],
+      "files_sha256": "9fc56ddf86df0d0f0e414a32b2088822eadbb4866f7c78227c2f4a94a45f2d1c"
+    },
+    "E5": {
+      "dataset": "Targeted",
+      "method": "native_tool",
+      "prompt": "menu_simple_fc_native",
+      "models": "targeted",
+      "comparison_group": "native",
+      "runs": 5,
+      "predictions": "hard_inference/model_outputs_fc_native/{model}/{prompt}/hard_inference_dataset_predictions{suffix}.jsonl",
+      "zero_unsuffixed": false,
+      "evaluations": "hard_inference/eval_results/e5_fc_native/{model}_{prompt}__run_{run}.json",
+      "metrics": [
+        "strict_order_accuracy",
+        "pass_at_k",
+        "pass_pow_k"
+      ],
+      "tables": [
+        2
+      ],
+      "unsupported": [
+        "hermes-3-llama-3.1-405b"
+      ],
+      "unreliable": [
+        "deepseek-v3.2"
+      ],
+      "exceptions": {
+        "llama-3.1-8b-instruct": {
+          "0": "older_78_exclusions",
+          "3": "missing_evaluation"
+        }
+      },
+      "files_sha256": "27fac7d23ff2d16c4d9a7f86cb81f6804e983ae477c97844c4195b91147e1d01"
+    },
+    "Broad": {
+      "dataset": "Broad",
+      "method": "broad_baseline",
+      "prompt": "menu_simple",
+      "models": "broad",
+      "comparison_group": "flagships",
+      "runs": 5,
+      "predictions": "broad/model_outputs/{model}/{prompt}/dataset_simple_constrained_rerun_regenerated_v2_from_menu_simple_predictions{suffix}.jsonl",
+      "zero_unsuffixed": false,
+      "evaluations": "broad/eval_results/k5/{model}_{prompt}__run_{run}.json",
+      "metrics": [
+        "strict_order_accuracy",
+        "pass_at_k",
+        "pass_pow_k"
+      ],
+      "tables": [
+        2,
+        3
+      ],
+      "files_sha256": "e62bd5724e932b8a966ec8446c6816e45fe2267e69757a87c32918a93bf5cd6d"
+    },
+    "E6": {
+      "dataset": "Clarification",
+      "method": "clarification",
+      "prompt": "menu_simple_clarification",
+      "models": "diagnostic",
+      "comparison_group": "flagships",
+      "runs": 5,
+      "predictions": "hard_inference/model_outputs_clarification/{model}/{prompt}/e6_clarification_subset_predictions{suffix}.jsonl",
+      "zero_unsuffixed": true,
+      "evaluations": null,
+      "metrics": [
+        "order_accuracy",
+        "asking_rate",
+        "conditional_recall",
+        "precision"
+      ],
+      "tables": [
+        5,
+        21
+      ],
+      "baseline": "E1 on the same IDs",
+      "analysis": "hard_inference/analysis/e6_clarification/e6_clarification_subset_analysis.json",
+      "files_sha256": "8a002fff716b21bfd2b9d4884bd3d543b002b9220fe0db2433e16e259fc9cab6"
+    },
+    "E7": {
+      "dataset": "Underspecified",
+      "method": "ambiguity",
+      "prompt": "menu_simple_clarification",
+      "models": "diagnostic",
+      "comparison_group": "flagships",
+      "runs": 5,
+      "predictions": "hard_inference/model_outputs_clarification/{model}/{prompt}/e6_recency_ambiguous_predictions{suffix}.jsonl",
+      "zero_unsuffixed": true,
+      "evaluations": null,
+      "metrics": [
+        "order_accuracy",
+        "asking_rate",
+        "conditional_recall",
+        "precision"
+      ],
+      "tables": [
+        5,
+        21
+      ],
+      "baseline": "E1 on the same IDs",
+      "analysis": "hard_inference/analysis/e6_clarification/recency/e6_recency_ambiguous_analysis.json",
+      "files_sha256": "6aa9fb25bc3e49b601341547c02f6bb4738253afbeb7930067e1ceda4d25c281"
+    },
+    "E4": {
+      "dataset": "Shuffled",
+      "method": "historical_only",
+      "prompt": "menu_simple",
+      "models": "diagnostic",
+      "comparison_group": "diagnostic",
+      "runs": 5,
+      "predictions": "hard_inference/model_outputs_shuffled/{model}/{prompt}/hard_inference_dataset_shuffled_predictions{suffix}.jsonl",
+      "zero_unsuffixed": false,
+      "evaluations": "hard_inference/eval_results/e4_shuffled/{model}_{prompt}__run_{run}.json",
+      "metrics": [
+        "strict_order_accuracy",
+        "pass_at_k",
+        "pass_pow_k"
+      ],
+      "tables": [
+        15
+      ],
+      "selection": "archive_intersection",
+      "additional_group": "flagships",
+      "files_sha256": "b9d61163c1e305d0c03ba7f5c3392ff181096c162e9b1e428f757bc3a8f882e7"
+    },
+    "Temp0": {
+      "dataset": "Broad",
+      "method": "temperature_only",
+      "prompt": "menu_simple",
+      "models": "broad",
+      "comparison_group": "broad",
+      "runs": 1,
+      "predictions": "broad/model_outputs_temp0/{model}/{prompt}/dataset_simple_constrained_rerun_regenerated_v2_from_menu_simple_predictions{suffix}.jsonl",
+      "zero_unsuffixed": false,
+      "evaluations": "broad/eval_results/temp0/{model}_{prompt}__run_{run}.json",
+      "metrics": [
+        "strict_order_accuracy"
+      ],
+      "tables": [
+        14
+      ],
+      "selection": "archived_outcomes",
+      "unsupported": [
+        "gpt-5",
+        "gpt-5-mini",
+        "gpt-5-nano"
+      ],
+      "files_sha256": "d4e250b1ed1d7607dd3130da5161de180ecdfcdf4023f92ea56f9e7dfc53e781"
+    }
+  }
+}
