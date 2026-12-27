@@ -57,12 +57,12 @@ changed, for example, can require three different inferences.
 
 Inferring the new item’s size from the replaced item’s is a type of
 *inheritance* inference, with the original item serving as the *anchor*.
-“Go up a size on the fries” requires *directional inference*. Given
-medium fries, the new size is large.
+“Make the fries larger” leaves both the field and its new value implicit.
+The model must infer that the field is *size* and, given medium fries,
+that the new size is *large* (*directional inference*).
 
 We use structured templates to control which components are left implicit
-and how. We characterize each amendment along three dimensions
-([Table 1](https://aclanthology.org/2026.findings-emnlp.1380.pdf#page=4)).
+and how. We characterize each amendment along three dimensions.
 
 - **Four operations** — deletion, addition, modification or substitution.
 - **Seven components** — amendment offer, amendment type, target item, target field,
@@ -71,53 +71,144 @@ and how. We characterize each amendment along three dimensions
   inheritance and directional inference. A single amendment can require a
   combination of inferences.
 
+[Amendment components and examples (Table 1) ↗](https://aclanthology.org/2026.findings-emnlp.1380.pdf#page=4)
+
 ## Key findings
 
 We first evaluated 23 models on a **broad dataset** to identify empirically
 difficult inference patterns. We then evaluated 15 models on a **targeted
-dataset** with denser coverage of these patterns. With standard prompting,
-the same seven flagship models averaged **97.7%** accuracy on the 711 broad
-examples and **93.4%** on the 720 targeted examples (*k* = 5 runs per example).
-Accuracy measures the entire final order.
+dataset** with denser coverage of these patterns.
 
-**The amendment type affects difficulty.** Consider two amendments in which
-“that” refers to a cheeseburger. Both require deictic reference resolution
-to identify the target item. One modifies the item and the other replaces it.
+With standard prompting, the same seven flagship models averaged **97.7%**
+accuracy on the 711 broad examples and **93.4%** on the 720 targeted examples.
+We scored the entire final order. A model that substituted a Sprite but
+omitted its size got the order wrong.
 
-| Example amendment | Operation | Targeted examples | Flagship accuracy |
-|---|---|---:|---:|
-| “Make that without pickles.” | Ingredient modification | 20 | 99.4% |
-| “Make that a Big Mac.” | Substitution | 50 | 80.7% |
+Unless otherwise noted, we report averages over the seven flagship
+models, with **five runs per example** (*k* = 5).
 
-On the 110 substitutions requiring size inheritance, as in the Sprite
-example, accuracy fell to **79.9%**. Errors cluster in specific combinations
-of amendment type, implicit component and inference type.
+[Flagship results (Table 2) ↗](https://aclanthology.org/2026.findings-emnlp.1380.pdf#page=6) · [Individual models (Tables 14 and 15) ↗](https://aclanthology.org/2026.findings-emnlp.1380.pdf#page=26)
 
-**Does better prompting help?** In two-step prompting the model first
-generates the order, then interprets the amendment. In simulated function
-calling (FC) we supply the initial order and ask the model to specify a
-parameterized edit operation. A deterministic executor applies the edit.
+**Are amendments harder when users leave more unsaid?** On the broad
+dataset, accuracy was actually higher with four implicit components
+(98.0%) than with three (96.9%). The latter group contained a higher
+proportion of difficult inferences. What matters is *which* components
+are implicit and *how* they must be inferred.
 
-<p align="center"><img src="docs/img/methods.png" width="680" alt="Targeted accuracy (%) with standard, two-step and simulated function calling. Size inheritance in substitutions, 79.9, 75.8 and 90.5. Deictic reference in substitutions, 80.7, 69.7 and 87.5. Overall, 93.4, 93.6 and 96.6."></p>
+[Implicit components (Table 12) ↗](https://aclanthology.org/2026.findings-emnlp.1380.pdf#page=21) · [Discussion (Section 4.2, footnotes 5–6) ↗](https://aclanthology.org/2026.findings-emnlp.1380.pdf#page=6)
 
-Both methods make the current order explicit. Two-step prompting improved
-overall accuracy by **0.2 percentage points** and simulated FC by **3.2 points**.
-We attribute the larger gain to requiring the model to identify and
-parameterize the edit explicitly. For the Sprite example, it must select
-a substitution, identify the Coca-Cola as the target and specify a large
-Sprite. Neither method eliminated these failure modes.
+### Why does the amendment type matter?
 
-**Do models ask for clarification?** Allowing models to ask about implicit
-components improved accuracy by **5.4 percentage points** on a subset of
-324 difficult examples. When models asked, they identified implicit
-components with **90.2% precision**. Yet they asked in only **11.0%** of
-trials, and in just **26.2%** of trials on 50 genuinely ambiguous examples.
+Consider two amendments in which “that” refers to a cheeseburger. Both
+require deictic reference resolution to identify the target item. On
+the targeted dataset, accuracy depended on the operation.
 
-Given the task’s deliberate simplicity, these results illustrate the
-challenge of robustly performing the pragmatic inferences that real-world
-conversational interaction demands.
+- **“Make that without pickles.”** Accuracy averaged **99.4%** on
+  ingredient modifications requiring this inference.
+- **“Make that a Big Mac.”** Accuracy averaged **80.7%** on substitutions
+  requiring the same inference.
 
-[Compare models and methods](https://simonbenigeri.com/amendmentbench/#results) · [Tables 2–5](https://aclanthology.org/2026.findings-emnlp.1380.pdf#page=6) · [Table 17](https://aclanthology.org/2026.findings-emnlp.1380.pdf#page=30)
+The same pattern appears with size inheritance. Accuracy was **89.0%**
+when adding another item of the same size and **79.9%** when replacing
+an item, as in the Sprite example.
+
+<p align="center"><img src="docs/img/operation-inference.svg" width="740" alt="With standard prompting, deictic reference in 20 ingredient modifications and 50 substitutions yielded 99.4% and 80.7% accuracy, with reliability gaps of 2.1 and 16.0 percentage points. Size inheritance in 50 additions and 110 substitutions yielded 89.0% and 79.9% accuracy, with gaps of 9.1 and 16.8 points."></p>
+
+*Selected combinations on the targeted dataset with standard prompting.
+The reliability gap measures the difference in percentage points (pp)
+between the share of examples answered correctly at least once (Pass@5)
+and the share answered correctly every time (Pass⁵).*
+
+An extra inference can even make the task easier. Models did better on
+requests like “Add another of those fries, **but larger**” than on
+“Add another of those fries.” We suggest that “larger” draws attention
+to the original size, which the model needs in both cases.
+
+**What went wrong?** Under standard prompting, at least one flagship model
+made an error on 201 of the 720 targeted examples. The most common error
+was giving the replacement item the wrong size or omitting its size
+entirely (61 examples). On 24 others, models kept both the original item
+and its replacement, treating a substitution as an addition.
+
+[Size inference (footnote 7) ↗](https://aclanthology.org/2026.findings-emnlp.1380.pdf#page=6) · [Operation and inference (Table 19) ↗](https://aclanthology.org/2026.findings-emnlp.1380.pdf#page=32) · [Error analysis (Table 20) ↗](https://aclanthology.org/2026.findings-emnlp.1380.pdf#page=34)
+
+### Does better prompting help?
+
+With **standard prompting**, the model generates the final order directly.
+We tested two further prompting methods on the same 720 targeted examples.
+
+- **Two-step prompting.** The model first generates the initial order,
+  then interprets the amendment in a second turn.
+- **Simulated function calling (FC).** We supply the initial order. The
+  model chooses an operation defined in the prompt (`add`, `delete`,
+  `modify` or `substitute`) and specifies its parameters. A deterministic
+  executor applies the edit.
+
+<p align="center"><img src="docs/img/methods.png" width="740" alt="Accuracy with standard prompting, two-step prompting and simulated function calling. Size inheritance in substitutions, 79.9%, 75.8% and 90.5%. Deictic reference in substitutions, 80.7%, 69.7% and 87.5%. Overall, 93.4%, 93.6% and 96.6%."></p>
+
+*Average accuracy (%) for two difficult groups of substitutions and for
+all 720 targeted examples. Parentheses give the change in percentage
+points from standard prompting.*
+
+Two-step prompting improved overall accuracy by **0.2 percentage points**,
+yet accuracy fell on both groups of substitutions. Simulated FC improved
+overall accuracy by **3.2 points** and accuracy on substitutions requiring
+size inheritance by **10.6 points**.
+
+**Why did simulated FC help?** Both methods make the current order
+explicit, and models already handled the initial order well. On the 100
+broad examples with no amendment, they averaged **99.9%** accuracy.
+
+We attribute the larger gain to requiring the model to specify the edit
+explicitly. For “Wait, I’ll have a Sprite instead,” it must choose a
+substitution, identify the Coca-Cola and specify a large Sprite. Each
+operation acts on one item, which helps prevent errors such as replacing
+the entire order with just the Sprite.
+
+Neither method eliminated these failures. For substitutions requiring
+size inheritance, simulated FC narrowed the reliability gap from
+**16.8 to 11.7 percentage points**.
+
+[Orders without amendments (Table 3) ↗](https://aclanthology.org/2026.findings-emnlp.1380.pdf#page=6) · [Prompting methods (Table 4, Section 4.4 and footnote 9) ↗](https://aclanthology.org/2026.findings-emnlp.1380.pdf#page=7) · [Reliability (Table 19) ↗](https://aclanthology.org/2026.findings-emnlp.1380.pdf#page=32)
+
+<details>
+<summary>Why use simulated function calling when models support native tools?</summary>
+
+Simulated FC lets us give every model the same function definitions and
+prompt. Native tool interfaces varied across providers. On the five
+flagship models with reliable API support, average accuracy was **97.1%**
+with simulated FC and **94.6%** with native FC. The difference varied
+by model, even with similar function descriptions.
+
+[Matched comparison (Section 4.4, footnote 8) ↗](https://aclanthology.org/2026.findings-emnlp.1380.pdf#page=7) · [Provider differences (Appendix D) ↗](https://aclanthology.org/2026.findings-emnlp.1380.pdf#page=25)
+
+</details>
+
+### Do models ask for clarification?
+
+On 324 examples drawn from the targeted dataset, models could ask once
+about one or more components. A simulated customer supplied the requested
+values. Allowing clarification improved accuracy by **5.4 percentage points**
+over standard prompting on those same examples.
+
+Models asked in only **11.0%** of trials. When they did ask, **90.2%** of
+the components they asked about were implicit. Yet their questions covered
+only **52.3%** of the implicit components in those examples.
+
+What if the amendment is genuinely ambiguous? In “Another order of that.
+But small this time,” “that” could refer to several items.
+Across 50 such examples, models asked in **26.2%** of trials. With the
+same prompt, asking rates ranged from **3.2%** for DeepSeek v3.2 to
+**58.0%** for Claude Sonnet 4.5.
+
+[Clarification results (Table 5) ↗](https://aclanthology.org/2026.findings-emnlp.1380.pdf#page=8) · [Interpretation (Section 5.2) ↗](https://aclanthology.org/2026.findings-emnlp.1380.pdf#page=9) · [Protocol and metrics (Appendix H) ↗](https://aclanthology.org/2026.findings-emnlp.1380.pdf#page=36)
+
+Recognizing when information is implicit or ambiguous is itself a
+pragmatic inference. Given the task’s deliberate simplicity, these results
+illustrate the challenge of robustly performing the pragmatic inferences
+that real-world conversational interaction demands.
+
+[Compare models and methods on the project website](https://simonbenigeri.com/amendmentbench/#results)
 
 ## Contributions
 
