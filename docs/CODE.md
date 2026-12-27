@@ -5,7 +5,7 @@ It uses the original scoring functions and reads the archived outputs directly.
 
 ## Offline E1 replay
 
-Run commands from the repository root. Follow the [offline quickstart](../README.md#offline-quickstart)
+Run commands from the repository root. Follow the [offline quickstart](../BENCHMARK.md#offline-quickstart)
 to install the Python 3.11 dependency, check the Zenodo SHA-256 and set `RESULTS`
 to the extracted `results/` directory. If you already have the archive unpacked,
 set `RESULTS` to the directory containing `hard_inference/`.

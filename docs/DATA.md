@@ -67,7 +67,7 @@ also leaves E4 out by default.
 
 ## Offline verification
 
-Follow the [quickstart](../README.md#offline-quickstart) for Python 3.11 setup.
+Follow the [quickstart](../BENCHMARK.md#offline-quickstart) for Python 3.11 setup.
 Check the five shipped JSONL files, three CSVs, ID order and subset relationships
 without downloading results.
 
@@ -77,7 +77,7 @@ python -m evaluation.verify_conditions
 
 To check every condition, use the **complete** [Zenodo archive](https://doi.org/10.5281/zenodo.25101657).
 The quickstart extracts only one file. In the same shell with `ARCHIVE` and
-`SHA256` set as in the [README](../README.md#reproduce-one-archived-score), run
+`SHA256` set as in the [benchmark guide](../BENCHMARK.md#reproduce-one-archived-score), run
 
 ```bash
 echo "$SHA256  $ARCHIVE" | shasum -a 256 -c - &&

@@ -1,6 +1,6 @@
 # Reproducing the Food Orders headline results
 
-Use the [offline setup](../README.md#offline-quickstart) and download
+Use the [offline setup](../BENCHMARK.md#offline-quickstart) and download
 `food-order-amendments-results.tar.gz` from [Zenodo](https://doi.org/10.5281/zenodo.25101657).
 Run from the repository root. The full paper check needs the complete archive,
 including the supplementary experiments. It requires no API credentials.

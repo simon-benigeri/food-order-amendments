@@ -1,190 +1,135 @@
 # AmendmentBench: Food Orders
 
-A diagnostic benchmark for **pragmatic inference in conversational interaction**.
+Code and data for [**Characterizing and assessing robust conversational interaction:
+Amendments in order specification**](https://aclanthology.org/2026.findings-emnlp.1380/)
+by Simon Benigeri and Larry Birnbaum, Northwestern University. *Findings of EMNLP 2026.*
 
-We chose to focus on one common conversational behavior — **user-initiated
-amendments to previously stated information**. To assess how robustly large
-language models interpret these amendments, we use a deliberately simple
-task, **fast-food order specification**.
+[Paper](https://aclanthology.org/2026.findings-emnlp.1380.pdf) · [Project website](https://simonbenigeri.com/amendmentbench/) · [Benchmark and reproduction guide](BENCHMARK.md) · [Model outputs and analysis](https://zenodo.org/records/25101657) · [Citation](#citation)
 
-A user places a standard order from a small fixed menu and then makes a
-single, unambiguous amendment. Given the menu and both utterances, the
-model must produce the correct final order.
+## The problem
 
-**Simon Benigeri and Larry Birnbaum** · Northwestern University · Findings of EMNLP 2026
+How robust are large language models in the face of natural conversational
+behaviors? We chose to focus on one such behavior, **user-initiated amendments
+to previously stated information**, in the deliberately simple setting of fast-food
+order specification.
 
-[Benchmark website](https://simonbenigeri.com/amendmentbench/) · [Paper](https://aclanthology.org/2026.findings-emnlp.1380/) · [Evaluate your model](#evaluate-your-own-model) · [Prompts and menu](docs/PROMPTS.md) · [Quickstart](#offline-quickstart) · [Datasets](docs/DATA.md) · [Reproduce results](docs/REPRODUCTION.md) · [Archived predictions](https://zenodo.org/records/25101657) · [Cite](#citation)
+A user places a single standard order from a small fixed menu and then makes
+a single, unambiguous amendment. Given the full menu and both utterances,
+the model must produce the correct final order.
 
-## What size is the Sprite?
+```text
+Order      “I’ll have a cheeseburger, large fries, and a large Coca-Cola.”
+Amendment  “Wait, I’ll have a Sprite instead.”
+Output     [(cheeseburger, main, null, []),
+            (fries, side, large, []),
+            (Sprite, drink, large, [])]
+```
 
-> **Order** — I’ll have a cheeseburger, large fries, and a large Coca-Cola.
->
-> **Amendment** — Wait, I’ll have a Sprite instead.
+Interpreting an amendment often requires **pragmatic inference**. Here the
+model must infer that the Sprite substitutes for the Coca-Cola (the only
+drink) and that it is *large* because the speaker would have specified otherwise.
 
-The correct final order is a cheeseburger, large fries and a **large Sprite**.
-The user explicitly names the **new item**, Sprite, but leaves three
-components implicit.
+## What we test
 
-- **Amendment type.** “Instead” signals a substitution.
-- **Target item.** The user omits the item being replaced (zero anaphora).
-  The Coca-Cola is the only drink in the order.
-- **New item size.** The Sprite inherits its size from the Coca-Cola,
-  which serves as the anchor for this inference.
+Interpreting an amendment requires establishing whether a change is being
+made, the type of change, which aspects or parameters of the order are
+affected (items, attributes), and the updated values. Users may state
+these completely and explicitly, or incompletely or implicitly in various ways.
 
-Across **110 substitutions that require size inheritance**, seven flagship
-models averaged **79.9%** accuracy with standard prompting. Their average
-across all 720 targeted examples was **93.4%**.
+Both amendments below name the new item, a Sprite. The second leaves
+three components implicit.
 
-## What the benchmark measures
+| Component | “Replace my Coca-Cola with a large Sprite.” | “Wait, I’ll have a Sprite instead.” |
+|---|---|---|
+| Amendment type | “Replace” explicitly specifies a substitution. | “Instead” signals a substitution. |
+| Target item | “My Coca-Cola” names the item being replaced. | The item is omitted entirely (*zero anaphora*). |
+| New item size | “Large” specifies the size. | The Sprite inherits its size from the Coca-Cola. |
 
-The benchmark covers four types of amendment (addition, deletion,
-modification and substitution) and seven amendment components. We vary
-which components are implicit and how they are expressed. Unchanged
-orders serve as controls.
+**How a component is incompletely or implicitly specified determines the
+nature of the inferences required.** Identifying which item is being
+changed, for example, can require three different inferences.
 
-How a component is left implicit determines the inference required. For
-the same target item, “Make that a Sprite” requires deictic reference
-resolution and “Make my drink a Sprite” uses indirect reference. In
-“I’ll have a Sprite instead” the target is omitted entirely, requiring
-zero anaphora resolution. See [Section 1.2](https://aclanthology.org/2026.findings-emnlp.1380.pdf#page=1)
-and [Section 3.4](https://aclanthology.org/2026.findings-emnlp.1380.pdf#page=3) of the paper.
-
-The standard scorer checks the entire final order against a structured
-reference. A model that picks the right drink but loses its size gets
-that order wrong.
-
-| Research question | Where to start |
+| Amendment | Inference required to identify the target item |
 |---|---|
-| Can a model handle implicit references and carry details forward? | Evaluate standard prompting on the 720 targeted examples eligible for E1. |
-| Does the method change accuracy? | Compare two-step prompting (E2), simulated function calling (E3) and native tools (E5) on the same eligible IDs. |
-| When does a model ask for clarification? | Compare the 324-example clarification subset (E6) with 50 deliberately ambiguous cases (E7). |
-| How does targeted difficulty compare with broader coverage? | Replay the 711 historical broad examples using [archived labels](docs/DATA.md#broad-versions). |
+| “Make **that** a Sprite.” | Deictic reference resolution |
+| “Make **my drink** a Sprite.” | Indirect reference resolution |
+| “I’ll have a Sprite instead.” | Zero anaphora resolution |
 
-## Evaluate your own model
+Inferring the new item’s size from the replaced item’s is a type of
+*inheritance* inference, with the original item serving as the *anchor*.
+“Go up a size on the fries” requires *directional inference*. Given
+medium fries, the new size is large.
 
-Use any model, prompt or method. Start with the [offline setup](#offline-quickstart)
-and export 720 targeted requests with the paper’s system prompt and menu.
+We use structured templates to control which components are left implicit
+and how. We characterize each amendment along three dimensions
+([Table 1](https://aclanthology.org/2026.findings-emnlp.1380.pdf#page=4)).
 
-```bash
-python -m amendmentbench export --output results/my-inputs
-```
+- **Four operations** — deletion, addition, modification or substitution.
+- **Seven components** — amendment offer, amendment type, target item, target field,
+  target field value, new item and new item size.
+- **Five inference types** — deictic reference, indirect reference, zero anaphora,
+  inheritance and directional inference. A single amendment can require a
+  combination of inferences.
 
-Send each record’s `messages` from `results/my-inputs/messages.jsonl` to
-your model. For custom prompts, use `inputs.jsonl` and `prompts/menu.json`
-in that directory. Save one final order per ID following the
-[prediction format](docs/EVALUATION.md#3-save-one-prediction-per-example).
+## Key findings
 
-```bash
-python -m amendmentbench score --predictions predictions.jsonl --output results/my-report
-```
+We first evaluated 23 models on a **broad dataset** to identify empirically
+difficult inference patterns. We then evaluated 15 models on a **targeted
+dataset** with denser coverage of these patterns. With standard prompting,
+the same seven flagship models averaged **97.7%** accuracy on the 711 broad
+examples and **93.4%** on the 720 targeted examples (*k* = 5 runs per example).
+Accuracy measures the entire final order.
 
-Open `results/my-report/report.md` for accuracy and diagnostic results.
-For just the [five paper prompts and menu](docs/PROMPTS.md), [download the prompt kit](https://simonbenigeri.com/amendmentbench/food-orders-prompts.zip) or run
-`python -m amendmentbench prompts --output results/prompts`.
-The [evaluation guide](docs/EVALUATION.md) covers simulated and native
-function calling, two-step prompting, clarification and repeated runs.
+**The amendment type affects difficulty.** Consider two amendments in which
+“that” refers to a cheeseburger. Both require deictic reference resolution
+to identify the target item. One modifies the item and the other replaces it.
 
-## Findings from the paper
+| Example amendment | Operation | Targeted examples | Flagship accuracy |
+|---|---|---:|---:|
+| “Make that without pickles.” | Ingredient modification | 20 | 99.4% |
+| “Make that a Big Mac.” | Substitution | 50 | 80.7% |
 
-The study evaluated 23 models on the broad dataset and 15 on the targeted
-dataset. With standard prompting, the same seven flagship models averaged
-**97.7%** on the historical broad set and **93.4%** on the targeted set.
+On the 110 substitutions requiring size inheritance, as in the Sprite
+example, accuracy fell to **79.9%**. Errors cluster in specific combinations
+of amendment type, implicit component and inference type.
 
-[Compare models and methods](https://simonbenigeri.com/amendmentbench/#results)
-or [download the results CSV](https://simonbenigeri.com/amendmentbench/model-results.csv).
-The paper uses **k = 5 runs per example** unless marked. Pass@5 counts
-examples answered correctly at least once. Pass⁵ counts those answered
-correctly on every scored attempt. Llama 3.1 8B had four scored runs with
-native function calling. The temperature-zero comparison uses one run.
+**Does better prompting help?** In two-step prompting the model first
+generates the order, then interprets the amendment. In simulated function
+calling (FC) we supply the initial order and ask the model to specify a
+parameterized edit operation. A deterministic executor applies the edit.
 
-| Targeted examples | Standard | Two-step | Simulated function calling |
-|---|---:|---:|---:|
-| All 720 | 93.4% | 93.6% | 96.6% |
-| 110 substitutions with inherited size | 79.9% | 75.8% | 90.5% |
-| 50 substitutions with a reference like “that” | 80.7% | 69.7% | 87.5% |
+<p align="center"><img src="docs/img/methods.png" width="680" alt="Targeted accuracy (%) with standard, two-step and simulated function calling. Size inheritance in substitutions, 79.9, 75.8 and 90.5. Deictic reference in substitutions, 80.7, 69.7 and 87.5. Overall, 93.4, 93.6 and 96.6."></p>
 
-Two-step prompting changed overall accuracy very little, yet accuracy fell
-on both substitution groups. Simulated function calling, where the model
-specifies an edit for a deterministic executor, improved both. Native tool
-use was a separate comparison with five flagship models.
+Both methods make the current order explicit. Two-step prompting improved
+overall accuracy by **0.2 percentage points** and simulated FC by **3.2 points**.
+We attribute the larger gain to requiring the model to identify and
+parameterize the edit explicitly. For the Sprite example, it must select
+a substitution, identify the Coca-Cola as the target and specify a large
+Sprite. Neither method eliminated these failure modes.
 
-Allowing clarification improved accuracy by **5.4 percentage points** on the
-324 E6 examples compared with standard prompting on the same examples.
-The seven models asked a question in **11.0%** of E6 trials and **26.2%** of
-trials on the ambiguous E7 set.
+**Do models ask for clarification?** Allowing models to ask about implicit
+components improved accuracy by **5.4 percentage points** on a subset of
+324 difficult examples. When models asked, they identified implicit
+components with **90.2% precision**. Yet they asked in only **11.0%** of
+trials, and in just **26.2%** of trials on 50 genuinely ambiguous examples.
 
-See Tables 2, 4 and 5 of [*Characterizing and assessing robust conversational interaction: Amendments in order specification*](https://aclanthology.org/2026.findings-emnlp.1380.pdf)
-and the [reproduction notes](docs/REPRODUCTION.md).
+Given the task’s deliberate simplicity, these results illustrate the
+challenge of robustly performing the pragmatic inferences that real-world
+conversational interaction demands.
 
-### Scope and limitations
+[Compare models and methods](https://simonbenigeri.com/amendmentbench/#results) · [Tables 2–5](https://aclanthology.org/2026.findings-emnlp.1380.pdf#page=6) · [Table 17](https://aclanthology.org/2026.findings-emnlp.1380.pdf#page=30)
 
-The benchmark uses synthetic English conversations, a small fixed menu and
-at most one amendment per order. The results describe this setting. Longer
-dialogues and other domains require separate evaluation.
+## Contributions
 
-The diagnostic sets overlap. Report results by condition. Shuffled E4 is
-an optional [historical comparison](docs/DATA.md#why-e4-is-separate) because
-its examples differ from E1. The shipped broad v3 file supports descriptive
-counts. The paper's broad accuracy uses a different historical version.
-
-## Offline quickstart
-
-From the repository root, use Python 3.11 and Bash to check the executor and scorer
-on the targeted dataset. No model credentials or results download are needed for
-these tests. Setup installs one dependency, `tabulate`. The archive examples use
-`shasum`, `mktemp` and `tar`.
-
-```bash
-python3.11 -m venv .venv
-source .venv/bin/activate
-python -m pip install -r requirements-offline.txt
-python -m unittest discover -s tests -v
-```
-
-### Reproduce one archived score
-
-Download `food-order-amendments-results.tar.gz` (47 MB compressed) from [Zenodo](https://zenodo.org/records/25101657)
-and adjust `ARCHIVE` if needed. In the same shell, verify the checksum and replay
-the standard targeted experiment (E1) for GPT-5, run 0. This uses the shipped
-dataset. **Skip dataset generation** because the defaults can overwrite it with
-an incomplete file.
-
-```bash
-ARCHIVE="$HOME/Downloads/food-order-amendments-results.tar.gz"
-SHA256=8f5987a4ee171e9eb29da67f02db23897ac3ddc5109e6c5b39dddf77c8120736
-echo "$SHA256  $ARCHIVE" | shasum -a 256 -c - &&
-  WORK=$(mktemp -d) &&
-  tar -xzf "$ARCHIVE" -C "$WORK" results/hard_inference/model_outputs/gpt-5/menu_simple/hard_inference_dataset_predictions__run_0.jsonl &&
-  RESULTS="$WORK/results" &&
-  python -m evaluation.verify_e1 --results "$RESULTS" \
-    --ignore-csv exclusion_lists/hard_inference_blacklist_recency_only.csv
-```
-
-Expect **667/720 correct (92.64%)**, with 50 exclusions and zero errors. This is
-one model run. The paper's 93.4% targeted result averages seven flagship models
-over five runs each. See the [scoring details](docs/CODE.md#offline-e1-replay).
-
-### Check dataset versions and exclusions
-
-Run `python -m evaluation.verify_conditions` to check dataset versions, ID order
-and exclusions. See the [data guide](docs/DATA.md) for the full archive check.
-
-### Reproduce the paper's main comparison
-
-The [paper replay guide](docs/REPRODUCTION.md) shows how to rescore all 165
-Table 2 runs from the complete Zenodo archive. The report also checks
-Tables 4 and 5 against archived summaries and explains the secondary comparisons.
-
-## Optional live queries
-
-The [original provider scripts](docs/CODE.md#2-query-models) need additional
-dependencies and credentials. Live queries can incur costs. The offline
-export and scoring commands above never contact a provider.
+1. **A framework** that decomposes amendments into components and maps how each is expressed to the pragmatic inferences required to resolve them, together with a system for generating controlled test examples.
+2. **A broad evaluation** of 23 models showing that specific inferences remain disproportionately hard even on a deliberately simple task.
+3. **A comparison of prompting methods** showing that none eliminates these failure modes.
+4. **Evidence that models can ask effective clarification questions but rarely do so**, even when asking would clearly help, suggesting that improving this ability would directly benefit robustness.
 
 ## Layout
 
-Code and data sit side by side at the repository root, because scripts resolve paths
-relative to the working directory. **Run everything from the repository root.**
+Run scripts from the repository root. The original model outputs and analyses
+are archived separately on [Zenodo](https://zenodo.org/records/25101657).
 
 ```
 amendmentbench/      Offline input export and scoring for your own system
@@ -203,11 +148,9 @@ results/             Model outputs and analysis from Zenodo, downloaded separate
 
 ## Documentation
 
-- [Evaluation guide](docs/EVALUATION.md) — custom models and methods, prediction format and scoring
-- [Prompts and menu](docs/PROMPTS.md) — original prompts, turn order and tool schemas
-- [`docs/REPRODUCTION.md`](docs/REPRODUCTION.md) — offline replay and interpretation of the published results
-- [`docs/CODE.md`](docs/CODE.md) — offline E1 replay and historical workflows for E1–E7
-- [`docs/DATA.md`](docs/DATA.md) — dataset schemas, exclusion lists, `results/` layout
+- [Benchmark and reproduction guide](BENCHMARK.md) — evaluate your own model or reproduce the paper’s results.
+- [Prompts and menu](docs/PROMPTS.md) — the five prompting methods, turn order and tool definitions.
+- [Code](docs/CODE.md) and [data](docs/DATA.md) — experiments E1–E7, dataset versions and exclusion lists.
 
 ## Citation
 
